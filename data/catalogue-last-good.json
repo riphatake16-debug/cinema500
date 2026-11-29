@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": "6baab4af81452b5770e171ab13cc507592bc600a1da920bde7be8138c4afcc94",
+  "version": "6779cf6827e78c36c2ab608b7f750483b20afc148dd2f69e2545555a21e8bea6",
   "status": "ok",
-  "retrievedAt": "2026-11-28T00:27:57+00:00",
-  "checkedAt": "2026-11-28T00:27:57+00:00",
+  "retrievedAt": "2026-11-29T00:41:58+00:00",
+  "checkedAt": "2026-11-29T00:41:58+00:00",
   "refreshMinutes": 60,
   "source": {
     "provider": "imdb-public-chart-cache",
@@ -1785,30 +1785,9 @@
       }
     },
     {
-      "id": "tt0057012",
-      "type": "movie",
-      "rank": 86,
-      "title": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb",
-      "year": 1964,
-      "rating": 8.3,
-      "poster": "./posters/tt0057012.jpg",
-      "genres": [
-        "Comedy",
-        "War"
-      ],
-      "runtime": 95,
-      "fa": "دکتر استرنجلاو",
-      "summary": "یک فرماندهٔ سرکش دستور حملهٔ هسته‌ای می‌دهد. سیاست‌مداران و ژنرال‌ها در اتاق جنگ تلاش می‌کنند پیش از وقوع فاجعه، جلوی آن را بگیرند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q105702"
-      }
-    },
-    {
       "id": "tt33175825",
       "type": "movie",
-      "rank": 87,
+      "rank": 86,
       "title": "Attack on Titan: The Last Attack",
       "year": 2024,
       "rating": 8.9,
@@ -1827,6 +1806,27 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt33175825/"
+      }
+    },
+    {
+      "id": "tt0057012",
+      "type": "movie",
+      "rank": 87,
+      "title": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb",
+      "year": 1964,
+      "rating": 8.3,
+      "poster": "./posters/tt0057012.jpg",
+      "genres": [
+        "Comedy",
+        "War"
+      ],
+      "runtime": 95,
+      "fa": "دکتر استرنجلاو",
+      "summary": "یک فرماندهٔ سرکش دستور حملهٔ هسته‌ای می‌دهد. سیاست‌مداران و ژنرال‌ها در اتاق جنگ تلاش می‌کنند پیش از وقوع فاجعه، جلوی آن را بگیرند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q105702"
       }
     },
     {
@@ -3465,9 +3465,30 @@
       }
     },
     {
-      "id": "tt0055630",
+      "id": "tt0080678",
       "type": "movie",
       "rank": 164,
+      "title": "The Elephant Man",
+      "year": 1980,
+      "rating": 8.2,
+      "poster": "./posters/tt0080678.jpg",
+      "genres": [
+        "Biography",
+        "Drama"
+      ],
+      "runtime": 124,
+      "fa": "مرد فیلنما",
+      "summary": "جراحی در دوران ویکتوریا به مردی کمک می‌کند که به‌خاطر ظاهر متفاوتش در نمایش‌های خیابانی تحقیر می‌شود. آشنایی آن‌ها، مهربانی و شخصیت او را به دیگران نشان می‌دهد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q272860"
+      }
+    },
+    {
+      "id": "tt0055630",
+      "type": "movie",
+      "rank": 165,
       "title": "Yojimbo",
       "year": 1961,
       "rating": 8.2,
@@ -3484,27 +3505,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q20475"
-      }
-    },
-    {
-      "id": "tt0080678",
-      "type": "movie",
-      "rank": 165,
-      "title": "The Elephant Man",
-      "year": 1980,
-      "rating": 8.2,
-      "poster": "./posters/tt0080678.jpg",
-      "genres": [
-        "Biography",
-        "Drama"
-      ],
-      "runtime": 124,
-      "fa": "مرد فیلنما",
-      "summary": "جراحی در دوران ویکتوریا به مردی کمک می‌کند که به‌خاطر ظاهر متفاوتش در نمایش‌های خیابانی تحقیر می‌شود. آشنایی آن‌ها، مهربانی و شخصیت او را به دیگران نشان می‌دهد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q272860"
       }
     },
     {
@@ -3867,31 +3867,9 @@
       }
     },
     {
-      "id": "tt0050212",
-      "type": "movie",
-      "rank": 182,
-      "title": "The Bridge on the River Kwai",
-      "year": 1957,
-      "rating": 8.1,
-      "poster": "./posters/tt0050212.jpg",
-      "genres": [
-        "Adventure",
-        "Drama",
-        "War"
-      ],
-      "runtime": 161,
-      "fa": "پل رودخانه کوای",
-      "summary": "اسیران جنگی بریتانیایی برای نیروهای ژاپنی پلی بر رودخانهٔ کوای می‌سازند، بی‌خبر از آنکه متفقین برای نابودکردن همان پل نقشه دارند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q188718"
-      }
-    },
-    {
       "id": "tt0072684",
       "type": "movie",
-      "rank": 183,
+      "rank": 182,
       "title": "Barry Lyndon",
       "year": 1975,
       "rating": 8.1,
@@ -3913,7 +3891,7 @@
     {
       "id": "tt0042876",
       "type": "movie",
-      "rank": 184,
+      "rank": 183,
       "title": "Rashomon",
       "year": 1950,
       "rating": 8.1,
@@ -3930,6 +3908,28 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q135465"
+      }
+    },
+    {
+      "id": "tt0050212",
+      "type": "movie",
+      "rank": 184,
+      "title": "The Bridge on the River Kwai",
+      "year": 1957,
+      "rating": 8.1,
+      "poster": "./posters/tt0050212.jpg",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "War"
+      ],
+      "runtime": 161,
+      "fa": "پل رودخانه کوای",
+      "summary": "اسیران جنگی بریتانیایی برای نیروهای ژاپنی پلی بر رودخانهٔ کوای می‌سازند، بی‌خبر از آنکه متفقین برای نابودکردن همان پل نقشه دارند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q188718"
       }
     },
     {
@@ -7319,7 +7319,7 @@
       "rank": 89,
       "title": "My Mister",
       "year": 2018,
-      "rating": 9,
+      "rating": 8.9,
       "poster": "./posters/tt7923710.jpg",
       "genres": [
         "Drama"
@@ -8218,9 +8218,30 @@
       }
     },
     {
-      "id": "tt11280740",
+      "id": "tt5788792",
       "type": "tv",
       "rank": 129,
+      "title": "The Marvelous Mrs. Maisel",
+      "year": 2017,
+      "rating": 8.6,
+      "poster": "./posters/tt5788792.jpg",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "runtime": 60,
+      "fa": "خانم میزل شگفتانگیز",
+      "summary": "زنی خانه‌دار در دههٔ ۱۹۶۰ تصمیم می‌گیرد به کمدین استندآپ تبدیل شود.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q30634329"
+      }
+    },
+    {
+      "id": "tt11280740",
+      "type": "tv",
+      "rank": 130,
       "title": "Severance",
       "year": 2022,
       "rating": 8.6,
@@ -8238,27 +8259,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q101096725"
-      }
-    },
-    {
-      "id": "tt5788792",
-      "type": "tv",
-      "rank": 130,
-      "title": "The Marvelous Mrs. Maisel",
-      "year": 2017,
-      "rating": 8.6,
-      "poster": "./posters/tt5788792.jpg",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "runtime": 60,
-      "fa": "خانم میزل شگفتانگیز",
-      "summary": "زنی خانه‌دار در دههٔ ۱۹۶۰ تصمیم می‌گیرد به کمدین استندآپ تبدیل شود.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q30634329"
       }
     },
     {
@@ -8619,9 +8619,31 @@
       }
     },
     {
-      "id": "tt5290382",
+      "id": "tt0096639",
       "type": "tv",
       "rank": 148,
+      "title": "Lonesome Dove",
+      "year": 1989,
+      "rating": 8.6,
+      "poster": "./posters/tt0096639.jpg",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Western"
+      ],
+      "runtime": 90,
+      "fa": "کبوتر تنها (مینیسریال)",
+      "summary": "دو تکاور سابق تگزاس تصمیم می‌گیرند گله‌ای را با کمک چند نفر از اهالی شهر به مونتانا ببرند؛ سفری طولانی که دوباره آن‌ها را وارد ماجراجویی می‌کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q2547946"
+      }
+    },
+    {
+      "id": "tt5290382",
+      "type": "tv",
+      "rank": 149,
       "title": "Mindhunter",
       "year": 2017,
       "rating": 8.6,
@@ -8639,28 +8661,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q25340152"
-      }
-    },
-    {
-      "id": "tt0096639",
-      "type": "tv",
-      "rank": 149,
-      "title": "Lonesome Dove",
-      "year": 1989,
-      "rating": 8.6,
-      "poster": "./posters/tt0096639.jpg",
-      "genres": [
-        "Adventure",
-        "Drama",
-        "Western"
-      ],
-      "runtime": 90,
-      "fa": "کبوتر تنها (مینیسریال)",
-      "summary": "دو تکاور سابق تگزاس تصمیم می‌گیرند گله‌ای را با کمک چند نفر از اهالی شهر به مونتانا ببرند؛ سفری طولانی که دوباره آن‌ها را وارد ماجراجویی می‌کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q2547946"
       }
     },
     {
@@ -9894,31 +9894,9 @@
       }
     },
     {
-      "id": "tt0863046",
-      "type": "tv",
-      "rank": 205,
-      "title": "Flight of the Conchords",
-      "year": 2007,
-      "rating": 8.5,
-      "poster": "./posters/tt0863046.jpg",
-      "genres": [
-        "Comedy",
-        "Music",
-        "Musical"
-      ],
-      "runtime": 30,
-      "fa": "پرواز کنکوردها",
-      "summary": "برت و جِمین، اعضای گروه فولک‌راک فلایت آو د کانکوردز از نیوزیلند، در نیویورک به دنبال شهرت هستند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt0863046/"
-      }
-    },
-    {
       "id": "tt13868972",
       "type": "tv",
-      "rank": 206,
+      "rank": 205,
       "title": "Rocket Boys",
       "year": 2022,
       "rating": 8.8,
@@ -9935,6 +9913,28 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt13868972/"
+      }
+    },
+    {
+      "id": "tt0863046",
+      "type": "tv",
+      "rank": 206,
+      "title": "Flight of the Conchords",
+      "year": 2007,
+      "rating": 8.5,
+      "poster": "./posters/tt0863046.jpg",
+      "genres": [
+        "Comedy",
+        "Music",
+        "Musical"
+      ],
+      "runtime": 30,
+      "fa": "پرواز کنکوردها",
+      "summary": "برت و جِمین، اعضای گروه فولک‌راک فلایت آو د کانکوردز از نیوزیلند، در نیویورک به دنبال شهرت هستند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt0863046/"
       }
     },
     {
@@ -10784,31 +10784,9 @@
       }
     },
     {
-      "id": "tt3230854",
-      "type": "tv",
-      "rank": 246,
-      "title": "The Expanse",
-      "year": 2015,
-      "rating": 8.5,
-      "poster": "./posters/tt3230854.jpg",
-      "genres": [
-        "Drama",
-        "Mystery",
-        "Sci-Fi"
-      ],
-      "runtime": 60,
-      "fa": "گستره",
-      "summary": "در آینده، انسان‌ها در زمین، مریخ و کمربند سیارکی زندگی می‌کنند. ناپدیدشدن یک زن، یک کارآگاه، خدمهٔ سفینه‌ای و یک سیاست‌مدار را وارد توطئه‌ای مشترک می‌کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q18389644"
-      }
-    },
-    {
       "id": "tt2359704",
       "type": "tv",
-      "rank": 247,
+      "rank": 246,
       "title": "JoJo's Bizarre Adventure",
       "year": 2012,
       "rating": 8.6,
@@ -10829,6 +10807,28 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q28930028"
+      }
+    },
+    {
+      "id": "tt3230854",
+      "type": "tv",
+      "rank": 247,
+      "title": "The Expanse",
+      "year": 2015,
+      "rating": 8.5,
+      "poster": "./posters/tt3230854.jpg",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "runtime": 60,
+      "fa": "گستره",
+      "summary": "در آینده، انسان‌ها در زمین، مریخ و کمربند سیارکی زندگی می‌کنند. ناپدیدشدن یک زن، یک کارآگاه، خدمهٔ سفینه‌ای و یک سیاست‌مدار را وارد توطئه‌ای مشترک می‌کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q18389644"
       }
     },
     {
