@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": "6779cf6827e78c36c2ab608b7f750483b20afc148dd2f69e2545555a21e8bea6",
+  "version": "a6b7de385abb9ea27266e13f89be7fd50bb1f8e9c9fe8169269d1586fbe58b5b",
   "status": "ok",
-  "retrievedAt": "2026-11-29T00:41:58+00:00",
-  "checkedAt": "2026-11-29T00:41:58+00:00",
+  "retrievedAt": "2026-11-30T00:26:26+00:00",
+  "checkedAt": "2026-11-30T00:26:26+00:00",
   "refreshMinutes": 60,
   "source": {
     "provider": "imdb-public-chart-cache",
@@ -3824,30 +3824,9 @@
       }
     },
     {
-      "id": "tt0346336",
-      "type": "movie",
-      "rank": 180,
-      "title": "The Best of Youth",
-      "year": 2003,
-      "rating": 8.4,
-      "poster": "./posters/tt0346336.jpg",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "runtime": 374,
-      "fa": "بهترین دوران جوانی",
-      "summary": "زندگی دو برادر ایتالیایی از دههٔ ۱۹۶۰ تا آغاز قرن بیست‌ویکم دنبال می‌شود؛ مسیرهایی متفاوت که میان عشق، خانواده و دگرگونی‌های اجتماعی و سیاسی کشورشان بارها به هم می‌رسند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q1217941"
-      }
-    },
-    {
       "id": "tt5027774",
       "type": "movie",
-      "rank": 181,
+      "rank": 180,
       "title": "Three Billboards Outside Ebbing, Missouri",
       "year": 2017,
       "rating": 8.1,
@@ -3864,6 +3843,27 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q24053277"
+      }
+    },
+    {
+      "id": "tt0346336",
+      "type": "movie",
+      "rank": 181,
+      "title": "The Best of Youth",
+      "year": 2003,
+      "rating": 8.4,
+      "poster": "./posters/tt0346336.jpg",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "runtime": 374,
+      "fa": "بهترین دوران جوانی",
+      "summary": "زندگی دو برادر ایتالیایی از دههٔ ۱۹۶۰ تا آغاز قرن بیست‌ویکم دنبال می‌شود؛ مسیرهایی متفاوت که میان عشق، خانواده و دگرگونی‌های اجتماعی و سیاسی کشورشان بارها به هم می‌رسند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q1217941"
       }
     },
     {
@@ -5350,9 +5350,35 @@
       }
     },
     {
-      "id": "tt0019254",
+      "id": "tt20850406",
       "type": "movie",
       "rank": 249,
+      "title": "Sita Ramam",
+      "year": 2022,
+      "rating": 8.5,
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTZhYzViMWMtMjNhMi00ZGMwLWJhMGItNzUwYWJlMjJjNGI1XkEyXkFqcGc@._V1_.jpg",
+      "genres": [
+        "Action",
+        "Drama",
+        "Musical",
+        "Mystery",
+        "Romance"
+      ],
+      "runtime": 163,
+      "fa": "سیتا رامام",
+      "summary": "سیتا رامام (به انگلیسی: Sita Ramam) فیلمی هندی محصول سال ۲۰۲۲ و به کارگردانی هانا راغواپودی است. در این فیلم بازیگرانی همچون دولکوئر سلمان، مرونال تاکور، راشمیکا ماندانا، سومانت، ساچین خدکار، پراکاش راج، بومیکا چاولا، تینو آناند و جیشو سنگوپتا ایفای نقش کرده‌اند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q113455828",
+        "summarySource": "wikipedia-fa",
+        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D8%B3%DB%8C%D8%AA%D8%A7+%D8%B1%D8%A7%D9%85%D8%A7%D9%85&oldid=43483691"
+      }
+    },
+    {
+      "id": "tt0019254",
+      "type": "movie",
+      "rank": 250,
       "title": "The Passion of Joan of Arc",
       "year": 1928,
       "rating": 8.1,
@@ -5369,30 +5395,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q51520"
-      }
-    },
-    {
-      "id": "tt1954470",
-      "type": "movie",
-      "rank": 250,
-      "title": "Gangs of Wasseypur",
-      "year": 2012,
-      "rating": 8.2,
-      "poster": "./posters/tt1954470.jpg",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "runtime": 321,
-      "fa": "گنگ‌های پلیس، که توسط خبرچینان بی‌شمار هدایت می‌شدند،.",
-      "summary": "درگیری سلطان و شاهد خان به اخراج خان از واسپور می‌انجامد و دشمنی خونینی را شعله‌ور می‌کند که سه نسل ادامه می‌یابد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt1954470/"
       }
     },
     {
@@ -6148,9 +6150,31 @@
       }
     },
     {
-      "id": "tt33043892",
+      "id": "tt0098769",
       "type": "tv",
       "rank": 36,
+      "title": "The Civil War",
+      "year": 1990,
+      "rating": 9,
+      "poster": "./posters/tt0098769.jpg",
+      "genres": [
+        "Documentary",
+        "History",
+        "War"
+      ],
+      "runtime": 90,
+      "fa": "جنگ داخلی",
+      "summary": "مروری جامع بر جنگ داخلی آمریکا و رویدادهای آن.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q672443"
+      }
+    },
+    {
+      "id": "tt33043892",
+      "type": "tv",
+      "rank": 37,
       "title": "Dexter: Resurrection",
       "year": 2025,
       "rating": 9,
@@ -6168,28 +6192,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q127919404"
-      }
-    },
-    {
-      "id": "tt0098769",
-      "type": "tv",
-      "rank": 37,
-      "title": "The Civil War",
-      "year": 1990,
-      "rating": 9,
-      "poster": "./posters/tt0098769.jpg",
-      "genres": [
-        "Documentary",
-        "History",
-        "War"
-      ],
-      "runtime": 90,
-      "fa": "جنگ داخلی",
-      "summary": "مروری جامع بر جنگ داخلی آمریکا و رویدادهای آن.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q672443"
       }
     },
     {
@@ -6603,9 +6605,31 @@
       ]
     },
     {
-      "id": "tt7920978",
+      "id": "tt26471411",
       "type": "tv",
       "rank": 57,
+      "title": "When Life Gives You Tangerines",
+      "year": 2025,
+      "rating": 9,
+      "poster": "./posters/tt26471411.jpg",
+      "genres": [
+        "Drama",
+        "History",
+        "Romance"
+      ],
+      "runtime": 60,
+      "fa": "وقتی زندگی به تو نارنگی میدهد",
+      "summary": "در جزیرهٔ ججوی کره، دختر و پسری با شخصیت‌های متفاوت کنار هم بزرگ می‌شوند؛ داستان عشق و پایداری آن‌ها در گذر سال‌ها، با دشواری‌های زندگی و امید به آینده همراه است.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q117353211"
+      }
+    },
+    {
+      "id": "tt7920978",
+      "type": "tv",
+      "rank": 58,
       "title": "Persona",
       "year": 2018,
       "rating": 8.9,
@@ -6623,28 +6647,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q52152174"
-      }
-    },
-    {
-      "id": "tt26471411",
-      "type": "tv",
-      "rank": 58,
-      "title": "When Life Gives You Tangerines",
-      "year": 2025,
-      "rating": 9,
-      "poster": "./posters/tt26471411.jpg",
-      "genres": [
-        "Drama",
-        "History",
-        "Romance"
-      ],
-      "runtime": 60,
-      "fa": "وقتی زندگی به تو نارنگی میدهد",
-      "summary": "در جزیرهٔ ججوی کره، دختر و پسری با شخصیت‌های متفاوت کنار هم بزرگ می‌شوند؛ داستان عشق و پایداری آن‌ها در گذر سال‌ها، با دشواری‌های زندگی و امید به آینده همراه است.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q117353211"
       }
     },
     {
@@ -7656,9 +7658,34 @@
       }
     },
     {
-      "id": "tt0407362",
+      "id": "tt38268282",
       "type": "tv",
       "rank": 104,
+      "title": "Steel Ball Run: JoJo's Bizarre Adventure",
+      "year": 2026,
+      "rating": 9.3,
+      "poster": "./posters/tt38268282.jpg",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Drama",
+        "Fantasy"
+      ],
+      "runtime": null,
+      "fa": "دویدن با توپ فولادی: ماجراجویی عجیب جوجو",
+      "summary": "در آمریکای سال ۱۸۹۰، جانی جوستار، سوارکار سابقی که توان راه‌رفتن را از دست داده، با جیرو زپلی همراه می‌شود و در مسابقه‌ای خطرناک و رازآلود برای عبور از قاره شرکت می‌کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt38268282/"
+      }
+    },
+    {
+      "id": "tt0407362",
+      "type": "tv",
+      "rank": 105,
       "title": "Battlestar Galactica",
       "year": 2004,
       "rating": 8.7,
@@ -7681,7 +7708,7 @@
     {
       "id": "tt5687612",
       "type": "tv",
-      "rank": 105,
+      "rank": 106,
       "title": "Fleabag",
       "year": 2016,
       "rating": 8.7,
@@ -7702,7 +7729,7 @@
     {
       "id": "tt0092455",
       "type": "tv",
-      "rank": 106,
+      "rank": 107,
       "title": "Star Trek: The Next Generation",
       "year": 1987,
       "rating": 8.7,
@@ -7720,31 +7747,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q16290"
-      }
-    },
-    {
-      "id": "tt38268282",
-      "type": "tv",
-      "rank": 107,
-      "title": "Steel Ball Run: JoJo's Bizarre Adventure",
-      "year": 2026,
-      "rating": 9.3,
-      "poster": "./posters/tt38268282.jpg",
-      "genres": [
-        "Animation",
-        "Action",
-        "Adventure",
-        "Comedy",
-        "Drama",
-        "Fantasy"
-      ],
-      "runtime": null,
-      "fa": "دویدن با توپ فولادی: ماجراجویی عجیب جوجو",
-      "summary": "در آمریکای سال ۱۸۹۰، جانی جوستار، سوارکار سابقی که توان راه‌رفتن را از دست داده، با جیرو زپلی همراه می‌شود و در مسابقه‌ای خطرناک و رازآلود برای عبور از قاره شرکت می‌کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt38268282/"
       }
     },
     {
@@ -8556,9 +8558,29 @@
       }
     },
     {
-      "id": "tt4288182",
+      "id": "tt1518542",
       "type": "tv",
       "rank": 145,
+      "title": "Sarabhai V/S Sarabhai",
+      "year": 2004,
+      "rating": 8.8,
+      "poster": "./posters/tt1518542.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 30,
+      "fa": "سارابهای در مقابل سارابهای",
+      "summary": "ورود عروسی از خانواده‌ای با درآمد متوسط به یک خانوادهٔ بسیار ثروتمند در بمبئی، اختلاف سلیقه‌ها و عادت‌های آن‌ها را به ماجراهایی خنده‌دار تبدیل می‌کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt1518542/"
+      }
+    },
+    {
+      "id": "tt4288182",
+      "type": "tv",
+      "rank": 146,
       "title": "Atlanta",
       "year": 2016,
       "rating": 8.6,
@@ -8575,26 +8597,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q23016639"
-      }
-    },
-    {
-      "id": "tt1518542",
-      "type": "tv",
-      "rank": 146,
-      "title": "Sarabhai V/S Sarabhai",
-      "year": 2004,
-      "rating": 8.8,
-      "poster": "./posters/tt1518542.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 30,
-      "fa": "سارابهای در مقابل سارابهای",
-      "summary": "ورود عروسی از خانواده‌ای با درآمد متوسط به یک خانوادهٔ بسیار ثروتمند در بمبئی، اختلاف سلیقه‌ها و عادت‌های آن‌ها را به ماجراهایی خنده‌دار تبدیل می‌کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt1518542/"
       }
     },
     {
@@ -9475,30 +9477,9 @@
       ]
     },
     {
-      "id": "tt0380136",
-      "type": "tv",
-      "rank": 187,
-      "title": "QI",
-      "year": 2003,
-      "rating": 8.6,
-      "poster": "./posters/tt0380136.jpg",
-      "genres": [
-        "Comedy",
-        "Game-Show"
-      ],
-      "runtime": 30,
-      "fa": "کیوآی",
-      "summary": "در این مسابقهٔ طنز، کمدین‌ها به پرسش‌هایی دربارهٔ دانستنی‌های عجیب پاسخ می‌دهند. جواب‌های جالب و غافلگیرکننده گاهی بیشتر از پاسخ درست امتیاز می‌گیرند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q1286698"
-      }
-    },
-    {
       "id": "tt10802170",
       "type": "tv",
-      "rank": 188,
+      "rank": 187,
       "title": "The Rehearsal",
       "year": 2022,
       "rating": 8.5,
@@ -9517,9 +9498,52 @@
       }
     },
     {
-      "id": "tt0314979",
+      "id": "tt0380136",
+      "type": "tv",
+      "rank": 188,
+      "title": "QI",
+      "year": 2003,
+      "rating": 8.6,
+      "poster": "./posters/tt0380136.jpg",
+      "genres": [
+        "Comedy",
+        "Game-Show"
+      ],
+      "runtime": 30,
+      "fa": "کیوآی",
+      "summary": "در این مسابقهٔ طنز، کمدین‌ها به پرسش‌هایی دربارهٔ دانستنی‌های عجیب پاسخ می‌دهند. جواب‌های جالب و غافلگیرکننده گاهی بیشتر از پاسخ درست امتیاز می‌گیرند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q1286698"
+      }
+    },
+    {
+      "id": "tt2701582",
       "type": "tv",
       "rank": 189,
+      "title": "Endeavour",
+      "year": 2012,
+      "rating": 8.6,
+      "poster": "./posters/tt2701582.jpg",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "runtime": 90,
+      "fa": "اندور (سریال تلویزیونی)",
+      "summary": "در دههٔ ۱۹۶۰، اندور مورسِ جوان همراه با همکار باتجربه‌اش فرد ترزدی، در آغاز دوران خدمتش پرونده‌هایی را در آکسفورد بررسی می‌کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q2151914"
+      }
+    },
+    {
+      "id": "tt0314979",
+      "type": "tv",
+      "rank": 190,
       "title": "Battlestar Galactica",
       "year": 2003,
       "rating": 8.5,
@@ -9537,28 +9561,6 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt0314979/"
-      }
-    },
-    {
-      "id": "tt2701582",
-      "type": "tv",
-      "rank": 190,
-      "title": "Endeavour",
-      "year": 2012,
-      "rating": 8.6,
-      "poster": "./posters/tt2701582.jpg",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "runtime": 90,
-      "fa": "اندور (سریال تلویزیونی)",
-      "summary": "در دههٔ ۱۹۶۰، اندور مورسِ جوان همراه با همکار باتجربه‌اش فرد ترزدی، در آغاز دوران خدمتش پرونده‌هایی را در آکسفورد بررسی می‌کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q2151914"
       }
     },
     {
@@ -9664,29 +9666,9 @@
       }
     },
     {
-      "id": "tt0086831",
-      "type": "tv",
-      "rank": 195,
-      "title": "Yes, Prime Minister",
-      "year": 1986,
-      "rating": 8.6,
-      "poster": "./posters/tt0086831.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 30,
-      "fa": "بله، نخست وزیر.",
-      "summary": "جیمز هکر حالا نخست‌وزیر بریتانیاست، اما رسیدن به این مقام به معنی خلاص‌شدن از بازی‌های سیاسی و مانع‌تراشی اطرافیان نیست.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt0086831/"
-      }
-    },
-    {
       "id": "tt7908628",
       "type": "tv",
-      "rank": 196,
+      "rank": 195,
       "title": "What We Do in the Shadows",
       "year": 2019,
       "rating": 8.5,
@@ -9703,6 +9685,26 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q55637582"
+      }
+    },
+    {
+      "id": "tt0086831",
+      "type": "tv",
+      "rank": 196,
+      "title": "Yes, Prime Minister",
+      "year": 1986,
+      "rating": 8.6,
+      "poster": "./posters/tt0086831.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 30,
+      "fa": "بله، نخست وزیر.",
+      "summary": "جیمز هکر حالا نخست‌وزیر بریتانیاست، اما رسیدن به این مقام به معنی خلاص‌شدن از بازی‌های سیاسی و مانع‌تراشی اطرافیان نیست.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt0086831/"
       }
     },
     {
@@ -10442,32 +10444,9 @@
       }
     },
     {
-      "id": "tt0112159",
-      "type": "tv",
-      "rank": 230,
-      "title": "Neon Genesis Evangelion",
-      "year": 1995,
-      "rating": 8.5,
-      "poster": "./posters/tt0112159.jpg",
-      "genres": [
-        "Animation",
-        "Action",
-        "Drama",
-        "Sci-Fi"
-      ],
-      "runtime": 24,
-      "fa": "نئون جنسیس اونگلیون",
-      "summary": "نوجوانی به درخواست پدرش به گروهی نخبه از خلبانان می‌پیوندد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q662"
-      }
-    },
-    {
       "id": "tt27446493",
       "type": "tv",
-      "rank": 231,
+      "rank": 230,
       "title": "Twinkling Watermelon",
       "year": 2023,
       "rating": 8.8,
@@ -10486,6 +10465,29 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q118869205"
+      }
+    },
+    {
+      "id": "tt0112159",
+      "type": "tv",
+      "rank": 231,
+      "title": "Neon Genesis Evangelion",
+      "year": 1995,
+      "rating": 8.5,
+      "poster": "./posters/tt0112159.jpg",
+      "genres": [
+        "Animation",
+        "Action",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "runtime": 24,
+      "fa": "نئون جنسیس اونگلیون",
+      "summary": "نوجوانی به درخواست پدرش به گروهی نخبه از خلبانان می‌پیوندد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q662"
       }
     },
     {
@@ -10529,9 +10531,29 @@
       }
     },
     {
-      "id": "tt1190634",
+      "id": "tt0075537",
       "type": "tv",
       "rank": 234,
+      "title": "Mind Your Language",
+      "year": 1977,
+      "rating": 8.6,
+      "poster": "./posters/tt0075537.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 30,
+      "fa": "حواست به حرفات باشه",
+      "summary": "جرمی براون به گروهی از مهاجران انگلیسی یاد می‌دهد. تفاوت زبان‌ها و فرهنگ‌های شاگردان، کلاس او را پر از سوءتفاهم و اتفاق‌های خنده‌دار می‌کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q2512029"
+      }
+    },
+    {
+      "id": "tt1190634",
+      "type": "tv",
+      "rank": 235,
       "title": "The Boys",
       "year": 2019,
       "rating": 8.5,
@@ -10549,26 +10571,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q48796994"
-      }
-    },
-    {
-      "id": "tt0075537",
-      "type": "tv",
-      "rank": 235,
-      "title": "Mind Your Language",
-      "year": 1977,
-      "rating": 8.6,
-      "poster": "./posters/tt0075537.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 30,
-      "fa": "حواست به حرفات باشه",
-      "summary": "جرمی براون به گروهی از مهاجران انگلیسی یاد می‌دهد. تفاوت زبان‌ها و فرهنگ‌های شاگردان، کلاس او را پر از سوءتفاهم و اتفاق‌های خنده‌دار می‌کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q2512029"
       }
     },
     {
@@ -11064,32 +11066,6 @@
       "summaryLanguage": "fa"
     },
     {
-      "id": "tt20850406",
-      "type": "movie",
-      "rank": null,
-      "title": "Sita Ramam",
-      "year": 2022,
-      "rating": 8.5,
-      "poster": "https://m.media-amazon.com/images/M/MV5BMTZhYzViMWMtMjNhMi00ZGMwLWJhMGItNzUwYWJlMjJjNGI1XkEyXkFqcGc@._V1_.jpg",
-      "genres": [
-        "Action",
-        "Drama",
-        "Musical",
-        "Mystery",
-        "Romance"
-      ],
-      "runtime": 163,
-      "fa": "سیتا رامام",
-      "summary": "سیتا رامام (به انگلیسی: Sita Ramam) فیلمی هندی محصول سال ۲۰۲۲ و به کارگردانی هانا راغواپودی است. در این فیلم بازیگرانی همچون دولکوئر سلمان، مرونال تاکور، راشمیکا ماندانا، سومانت، ساچین خدکار، پراکاش راج، بومیکا چاولا، تینو آناند و جیشو سنگوپتا ایفای نقش کرده‌اند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q113455828",
-        "summarySource": "wikipedia-fa",
-        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D8%B3%DB%8C%D8%AA%D8%A7+%D8%B1%D8%A7%D9%85%D8%A7%D9%85&oldid=43483691"
-      }
-    },
-    {
       "id": "tt3212600",
       "type": "tv",
       "rank": null,
@@ -11160,6 +11136,24 @@
         "summarySource": "wikipedia-fa",
         "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%DA%A9%D9%84%DA%A9+%28%D9%81%DB%8C%D9%84%D9%85+%DB%B2%DB%B0%DB%B0%DB%B0%29&oldid=44720071"
       }
+    },
+    {
+      "id": "tt1954470",
+      "type": "movie",
+      "rank": null,
+      "title": "Gangs of Wasseypur",
+      "year": 2012,
+      "rating": 8.2,
+      "poster": "./posters/tt1954470.jpg",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "runtime": 321,
+      "fa": "",
+      "summary": "درگیری سلطان و شاهد خان به اخراج خان از واسپور می‌انجامد و دشمنی خونینی را شعله‌ور می‌کند که سه نسل ادامه می‌یابد.",
+      "summaryLanguage": "fa"
     }
   ]
 }
