@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": "a6b7de385abb9ea27266e13f89be7fd50bb1f8e9c9fe8169269d1586fbe58b5b",
+  "version": "74162a4bb754cc15df31fd1f2b704e884f6ae528939c07d8012b1a3be17221d4",
   "status": "ok",
-  "retrievedAt": "2026-11-30T00:26:26+00:00",
-  "checkedAt": "2026-11-30T00:26:26+00:00",
+  "retrievedAt": "2026-12-01T16:15:28+00:00",
+  "checkedAt": "2026-12-01T16:15:28+00:00",
   "refreshMinutes": 60,
   "source": {
     "provider": "imdb-public-chart-cache",
@@ -1426,9 +1426,32 @@
       }
     },
     {
-      "id": "tt0090605",
+      "id": "tt0057565",
       "type": "movie",
       "rank": 70,
+      "title": "High and Low",
+      "year": 1963,
+      "rating": 8.4,
+      "poster": "./posters/tt0057565.jpg",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "runtime": 143,
+      "fa": "بهشت و دوزخ",
+      "summary": "یکی از مدیران شرکت کفش‌سازی، پس از ربوده‌شدن پسر راننده‌اش، هدف اخاذی قرار می‌گیرد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q244878"
+      }
+    },
+    {
+      "id": "tt0090605",
+      "type": "movie",
+      "rank": 71,
       "title": "Aliens",
       "year": 1986,
       "rating": 8.4,
@@ -1447,29 +1470,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q104814"
-      }
-    },
-    {
-      "id": "tt0057565",
-      "type": "movie",
-      "rank": 71,
-      "title": "High and Low",
-      "year": 1963,
-      "rating": 8.4,
-      "poster": "./posters/tt0057565.jpg",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery",
-        "Thriller"
-      ],
-      "runtime": 143,
-      "fa": "بهشت و دوزخ",
-      "summary": "یکی از مدیران شرکت کفش‌سازی، پس از ربوده‌شدن پسر راننده‌اش، هدف اخاذی قرار می‌گیرد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q244878"
       }
     },
     {
@@ -1762,32 +1762,9 @@
       }
     },
     {
-      "id": "tt0364569",
-      "type": "movie",
-      "rank": 85,
-      "title": "Oldboy",
-      "year": 2003,
-      "rating": 8.3,
-      "poster": "./posters/tt0364569.jpg",
-      "genres": [
-        "Action",
-        "Drama",
-        "Mystery",
-        "Thriller"
-      ],
-      "runtime": 120,
-      "fa": "همکلاسی قدیمی",
-      "summary": "اوه دائه‌سو پس از پانزده سال اسارت آزاد می‌شود، اما می‌فهمد تنها پنج روز فرصت دارد هویت کسی را که زندانی‌اش کرده پیدا کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q475693"
-      }
-    },
-    {
       "id": "tt33175825",
       "type": "movie",
-      "rank": 86,
+      "rank": 85,
       "title": "Attack on Titan: The Last Attack",
       "year": 2024,
       "rating": 8.9,
@@ -1806,6 +1783,29 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt33175825/"
+      }
+    },
+    {
+      "id": "tt0364569",
+      "type": "movie",
+      "rank": 86,
+      "title": "Oldboy",
+      "year": 2003,
+      "rating": 8.3,
+      "poster": "./posters/tt0364569.jpg",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "runtime": 120,
+      "fa": "همکلاسی قدیمی",
+      "summary": "اوه دائه‌سو پس از پانزده سال اسارت آزاد می‌شود، اما می‌فهمد تنها پنج روز فرصت دارد هویت کسی را که زندانی‌اش کرده پیدا کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q475693"
       }
     },
     {
@@ -2920,30 +2920,9 @@
       }
     },
     {
-      "id": "tt0058625",
-      "type": "movie",
-      "rank": 139,
-      "title": "Woman in the Dunes",
-      "year": 1964,
-      "rating": 8.4,
-      "poster": "./posters/tt0058625.jpg",
-      "genres": [
-        "Drama",
-        "Thriller"
-      ],
-      "runtime": 147,
-      "fa": "زن در ریگ روان",
-      "summary": "پژوهشگری که برای بررسی حشره‌ها سفر کرده، به دست روستاییان در خانهٔ زنی میان تپه‌های ماسه گرفتار می‌شود. آن دو باید هر روز شن‌های اطراف خانه را بیرون بریزند تا زیر آن دفن نشوند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q1207936"
-      }
-    },
-    {
       "id": "tt0059578",
       "type": "movie",
-      "rank": 140,
+      "rank": 139,
       "title": "For a Few Dollars More",
       "year": 1965,
       "rating": 8.2,
@@ -2959,6 +2938,27 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q153677"
+      }
+    },
+    {
+      "id": "tt0058625",
+      "type": "movie",
+      "rank": 140,
+      "title": "Woman in the Dunes",
+      "year": 1964,
+      "rating": 8.4,
+      "poster": "./posters/tt0058625.jpg",
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "runtime": 147,
+      "fa": "زن در ریگ روان",
+      "summary": "پژوهشگری که برای بررسی حشره‌ها سفر کرده، به دست روستاییان در خانهٔ زنی میان تپه‌های ماسه گرفتار می‌شود. آن دو باید هر روز شن‌های اطراف خانه را بیرون بریزند تا زیر آن دفن نشوند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q1207936"
       }
     },
     {
@@ -4597,7 +4597,7 @@
         "Comedy",
         "Romance"
       ],
-      "runtime": 45,
+      "runtime": 44,
       "fa": "شرلوک جونیور",
       "summary": "آپاراتچی جوانی آرزو دارد کارآگاه شود. وقتی رقیبش او را به دزدی متهم می‌کند، تلاش می‌کند بی‌گناهی‌اش را ثابت کند و در رؤیا خودش را کارآگاهی حرفه‌ای می‌بیند.",
       "summaryLanguage": "fa",
@@ -5350,35 +5350,9 @@
       }
     },
     {
-      "id": "tt20850406",
-      "type": "movie",
-      "rank": 249,
-      "title": "Sita Ramam",
-      "year": 2022,
-      "rating": 8.5,
-      "poster": "https://m.media-amazon.com/images/M/MV5BMTZhYzViMWMtMjNhMi00ZGMwLWJhMGItNzUwYWJlMjJjNGI1XkEyXkFqcGc@._V1_.jpg",
-      "genres": [
-        "Action",
-        "Drama",
-        "Musical",
-        "Mystery",
-        "Romance"
-      ],
-      "runtime": 163,
-      "fa": "سیتا رامام",
-      "summary": "سیتا رامام (به انگلیسی: Sita Ramam) فیلمی هندی محصول سال ۲۰۲۲ و به کارگردانی هانا راغواپودی است. در این فیلم بازیگرانی همچون دولکوئر سلمان، مرونال تاکور، راشمیکا ماندانا، سومانت، ساچین خدکار، پراکاش راج، بومیکا چاولا، تینو آناند و جیشو سنگوپتا ایفای نقش کرده‌اند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q113455828",
-        "summarySource": "wikipedia-fa",
-        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D8%B3%DB%8C%D8%AA%D8%A7+%D8%B1%D8%A7%D9%85%D8%A7%D9%85&oldid=43483691"
-      }
-    },
-    {
       "id": "tt0019254",
       "type": "movie",
-      "rank": 250,
+      "rank": 249,
       "title": "The Passion of Joan of Arc",
       "year": 1928,
       "rating": 8.1,
@@ -5395,6 +5369,30 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q51520"
+      }
+    },
+    {
+      "id": "tt1954470",
+      "type": "movie",
+      "rank": 250,
+      "title": "Gangs of Wasseypur",
+      "year": 2012,
+      "rating": 8.2,
+      "poster": "./posters/tt1954470.jpg",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "runtime": 321,
+      "fa": "گنگ‌های پلیس، که توسط خبرچینان بی‌شمار هدایت می‌شدند،.",
+      "summary": "درگیری سلطان و شاهد خان به اخراج خان از واسپور می‌انجامد و دشمنی خونینی را شعله‌ور می‌کند که سه نسل ادامه می‌یابد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt1954470/"
       }
     },
     {
@@ -5890,9 +5888,26 @@
       "summaryLanguage": "fa"
     },
     {
-      "id": "tt0103359",
+      "id": "tt3032476",
       "type": "tv",
       "rank": 24,
+      "title": "Better Call Saul",
+      "year": 2015,
+      "rating": 9,
+      "poster": "./posters/tt3032476.jpg",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "runtime": 45,
+      "fa": "بهتره با ساول تماس بگیری",
+      "summary": "داستان جیمی مک‌گیل، وکیلی که برای پیدا کردن جایگاهش تلاش می‌کند و رفته‌رفته به ساول گودمن تبدیل می‌شود.",
+      "summaryLanguage": "fa"
+    },
+    {
+      "id": "tt0103359",
+      "type": "tv",
+      "rank": 25,
       "title": "Batman: The Animated Series",
       "year": 1992,
       "rating": 9,
@@ -5914,23 +5929,6 @@
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q673517"
       }
-    },
-    {
-      "id": "tt3032476",
-      "type": "tv",
-      "rank": 25,
-      "title": "Better Call Saul",
-      "year": 2015,
-      "rating": 9,
-      "poster": "./posters/tt3032476.jpg",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "runtime": 45,
-      "fa": "بهتره با ساول تماس بگیری",
-      "summary": "داستان جیمی مک‌گیل، وکیلی که برای پیدا کردن جایگاهش تلاش می‌کند و رفته‌رفته به ساول گودمن تبدیل می‌شود.",
-      "summaryLanguage": "fa"
     },
     {
       "id": "tt0386676",
@@ -6195,29 +6193,9 @@
       }
     },
     {
-      "id": "tt13675832",
-      "type": "tv",
-      "rank": 38,
-      "title": "As If",
-      "year": 2021,
-      "rating": 9,
-      "poster": "./posters/tt13675832.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 30,
-      "fa": "مثل اینکه",
-      "summary": "ییلماز، ایلکان و دوستانشان با اتفاق‌های کوچک و عجیب زندگی روزمره درگیر می‌شوند؛ سوءتفاهم‌ها و بحث‌های پایان‌ناپذیری که هر بار مسئله‌ای ساده را به بحرانی خنده‌دار تبدیل می‌کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt13675832/"
-      }
-    },
-    {
       "id": "tt1865718",
       "type": "tv",
-      "rank": 39,
+      "rank": 38,
       "title": "Gravity Falls",
       "year": 2012,
       "rating": 8.9,
@@ -6241,7 +6219,7 @@
     {
       "id": "tt31938062",
       "type": "tv",
-      "rank": 40,
+      "rank": 39,
       "title": "The Pitt",
       "year": 2025,
       "rating": 8.9,
@@ -6256,6 +6234,26 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt31938062/"
+      }
+    },
+    {
+      "id": "tt13675832",
+      "type": "tv",
+      "rank": 40,
+      "title": "As If",
+      "year": 2021,
+      "rating": 9,
+      "poster": "./posters/tt13675832.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 30,
+      "fa": "مثل اینکه",
+      "summary": "ییلماز، ایلکان و دوستانشان با اتفاق‌های کوچک و عجیب زندگی روزمره درگیر می‌شوند؛ سوءتفاهم‌ها و بحث‌های پایان‌ناپذیری که هر بار مسئله‌ای ساده را به بحرانی خنده‌دار تبدیل می‌کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt13675832/"
       }
     },
     {
@@ -6410,28 +6408,9 @@
       "summaryLanguage": "fa"
     },
     {
-      "id": "tt2356777",
-      "type": "tv",
-      "rank": 48,
-      "title": "True Detective",
-      "year": 2014,
-      "rating": 8.8,
-      "poster": "./posters/tt2356777.jpg",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery",
-        "Thriller"
-      ],
-      "runtime": 60,
-      "fa": "کارآگاه حقیقی",
-      "summary": "هر فصل پروندهٔ جنایی تازه‌ای را دنبال می‌کند. با پیشرفت تحقیقات، رازهای زندگی کارآگاهان و آدم‌های درگیر پرونده هم آشکار می‌شود.",
-      "summaryLanguage": "fa"
-    },
-    {
       "id": "tt0213338",
       "type": "tv",
-      "rank": 49,
+      "rank": 48,
       "title": "Cowboy Bebop",
       "year": 1998,
       "rating": 8.9,
@@ -6452,6 +6431,25 @@
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q101244908"
       }
+    },
+    {
+      "id": "tt2356777",
+      "type": "tv",
+      "rank": 49,
+      "title": "True Detective",
+      "year": 2014,
+      "rating": 8.8,
+      "poster": "./posters/tt2356777.jpg",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "runtime": 60,
+      "fa": "کارآگاه حقیقی",
+      "summary": "هر فصل پروندهٔ جنایی تازه‌ای را دنبال می‌کند. با پیشرفت تحقیقات، رازهای زندگی کارآگاهان و آدم‌های درگیر پرونده هم آشکار می‌شود.",
+      "summaryLanguage": "fa"
     },
     {
       "id": "tt0092337",
@@ -7222,30 +7220,9 @@
       }
     },
     {
-      "id": "tt0121955",
-      "type": "tv",
-      "rank": 85,
-      "title": "South Park",
-      "year": 1997,
-      "rating": 8.7,
-      "poster": "./posters/tt0121955.jpg",
-      "genres": [
-        "Animation",
-        "Comedy"
-      ],
-      "runtime": 22,
-      "fa": "ساوت پارک",
-      "summary": "چهار دانش‌آموز در ساوت پارکِ کلرادو، با ماجراهای عجیب شهر و رفتارهای بزرگ‌ترها درگیر می‌شوند و معمولاً خودشان هم دردسر درست می‌کنند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q16538"
-      }
-    },
-    {
       "id": "tt0318871",
       "type": "tv",
-      "rank": 86,
+      "rank": 85,
       "title": "Berserk",
       "year": 1997,
       "rating": 8.8,
@@ -7266,6 +7243,27 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q18559016"
+      }
+    },
+    {
+      "id": "tt0121955",
+      "type": "tv",
+      "rank": 86,
+      "title": "South Park",
+      "year": 1997,
+      "rating": 8.7,
+      "poster": "./posters/tt0121955.jpg",
+      "genres": [
+        "Animation",
+        "Comedy"
+      ],
+      "runtime": 22,
+      "fa": "ساوت پارک",
+      "summary": "چهار دانش‌آموز در ساوت پارکِ کلرادو، با ماجراهای عجیب شهر و رفتارهای بزرگ‌ترها درگیر می‌شوند و معمولاً خودشان هم دردسر درست می‌کنند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q16538"
       }
     },
     {
@@ -7321,7 +7319,7 @@
       "rank": 89,
       "title": "My Mister",
       "year": 2018,
-      "rating": 8.9,
+      "rating": 9,
       "poster": "./posters/tt7923710.jpg",
       "genres": [
         "Drama"
@@ -7971,31 +7969,9 @@
       }
     },
     {
-      "id": "tt0086661",
-      "type": "tv",
-      "rank": 118,
-      "title": "The Adventures of Sherlock Holmes",
-      "year": 1984,
-      "rating": 8.7,
-      "poster": "./posters/tt0086661.jpg",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "runtime": 60,
-      "fa": "ماجراهای شرلوک هلمز",
-      "summary": "شرلوک هولمز و دکتر واتسون مجموعه‌ای از معماها و پرونده‌های دشوار را با مشاهده و استدلال حل می‌کنند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q387306"
-      }
-    },
-    {
       "id": "tt0481256",
       "type": "tv",
-      "rank": 119,
+      "rank": 118,
       "title": "Fighting Spirit",
       "year": 2000,
       "rating": 8.8,
@@ -8013,6 +7989,28 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt0481256/"
+      }
+    },
+    {
+      "id": "tt0086661",
+      "type": "tv",
+      "rank": 119,
+      "title": "The Adventures of Sherlock Holmes",
+      "year": 1984,
+      "rating": 8.7,
+      "poster": "./posters/tt0086661.jpg",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "runtime": 60,
+      "fa": "ماجراهای شرلوک هلمز",
+      "summary": "شرلوک هولمز و دکتر واتسون مجموعه‌ای از معماها و پرونده‌های دشوار را با مشاهده و استدلال حل می‌کنند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q387306"
       }
     },
     {
@@ -8842,9 +8840,30 @@
       }
     },
     {
-      "id": "tt8111088",
+      "id": "tt0229889",
       "type": "tv",
       "rank": 158,
+      "title": "El Chavo",
+      "year": 1972,
+      "rating": 8.7,
+      "poster": "./posters/tt0229889.jpg",
+      "genres": [
+        "Comedy",
+        "Family"
+      ],
+      "runtime": 30,
+      "fa": "کودک هشت",
+      "summary": "ماجراهای پسربچه‌ای فقیر، بی‌خانمان و دست‌وپاچلفتی و دوستانش در محله‌ای ساده روایت می‌شود.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q1323981"
+      }
+    },
+    {
+      "id": "tt8111088",
+      "type": "tv",
+      "rank": 159,
       "title": "The Mandalorian",
       "year": 2019,
       "rating": 8.6,
@@ -8862,27 +8881,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q56876444"
-      }
-    },
-    {
-      "id": "tt0229889",
-      "type": "tv",
-      "rank": 159,
-      "title": "El Chavo",
-      "year": 1972,
-      "rating": 8.7,
-      "poster": "./posters/tt0229889.jpg",
-      "genres": [
-        "Comedy",
-        "Family"
-      ],
-      "runtime": 30,
-      "fa": "کودک هشت",
-      "summary": "ماجراهای پسربچه‌ای فقیر، بی‌خانمان و دست‌وپاچلفتی و دوستانش در محله‌ای ساده روایت می‌شود.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q1323981"
       }
     },
     {
@@ -9666,9 +9664,29 @@
       }
     },
     {
-      "id": "tt7908628",
+      "id": "tt0086831",
       "type": "tv",
       "rank": 195,
+      "title": "Yes, Prime Minister",
+      "year": 1986,
+      "rating": 8.6,
+      "poster": "./posters/tt0086831.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 30,
+      "fa": "بله، نخست وزیر.",
+      "summary": "جیمز هکر حالا نخست‌وزیر بریتانیاست، اما رسیدن به این مقام به معنی خلاص‌شدن از بازی‌های سیاسی و مانع‌تراشی اطرافیان نیست.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt0086831/"
+      }
+    },
+    {
+      "id": "tt7908628",
+      "type": "tv",
+      "rank": 196,
       "title": "What We Do in the Shadows",
       "year": 2019,
       "rating": 8.5,
@@ -9685,26 +9703,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q55637582"
-      }
-    },
-    {
-      "id": "tt0086831",
-      "type": "tv",
-      "rank": 196,
-      "title": "Yes, Prime Minister",
-      "year": 1986,
-      "rating": 8.6,
-      "poster": "./posters/tt0086831.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 30,
-      "fa": "بله، نخست وزیر.",
-      "summary": "جیمز هکر حالا نخست‌وزیر بریتانیاست، اما رسیدن به این مقام به معنی خلاص‌شدن از بازی‌های سیاسی و مانع‌تراشی اطرافیان نیست.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt0086831/"
       }
     },
     {
@@ -9940,31 +9938,9 @@
       }
     },
     {
-      "id": "tt4158110",
-      "type": "tv",
-      "rank": 207,
-      "title": "Mr. Robot",
-      "year": 2015,
-      "rating": 8.5,
-      "poster": "./posters/tt4158110.jpg",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "runtime": 45,
-      "fa": "آقای ربات",
-      "summary": "الیوت، کارشناس امنیت سایبری و هکر، به گروهی مخفی می‌پیوندد تا با یک شرکت بزرگ و فاسد مقابله کند؛ در حالی که زندگی و ذهن آشفتهٔ خودش هم برایش دردسر می‌سازند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q18844729"
-      }
-    },
-    {
       "id": "tt6108262",
       "type": "tv",
-      "rank": 208,
+      "rank": 207,
       "title": "Black Sun",
       "year": 2017,
       "rating": 8.8,
@@ -9981,6 +9957,28 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt6108262/"
+      }
+    },
+    {
+      "id": "tt4158110",
+      "type": "tv",
+      "rank": 208,
+      "title": "Mr. Robot",
+      "year": 2015,
+      "rating": 8.5,
+      "poster": "./posters/tt4158110.jpg",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "runtime": 45,
+      "fa": "آقای ربات",
+      "summary": "الیوت، کارشناس امنیت سایبری و هکر، به گروهی مخفی می‌پیوندد تا با یک شرکت بزرگ و فاسد مقابله کند؛ در حالی که زندگی و ذهن آشفتهٔ خودش هم برایش دردسر می‌سازند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q18844729"
       }
     },
     {
@@ -10159,31 +10157,9 @@
       }
     },
     {
-      "id": "tt1534360",
-      "type": "tv",
-      "rank": 217,
-      "title": "Ezel",
-      "year": 2009,
-      "rating": 8.6,
-      "poster": "./posters/tt1534360.jpg",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "runtime": 90,
-      "fa": "ایزل",
-      "summary": "عمر اوچار پس از خیانت دوستان مورد اعتمادش و زنی که دوست داشت، با هویت ازل بازمی‌گردد تا انتقام بگیرد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q840657"
-      }
-    },
-    {
       "id": "tt20859920",
       "type": "tv",
-      "rank": 218,
+      "rank": 217,
       "title": "Alchemy of Souls",
       "year": 2022,
       "rating": 8.7,
@@ -10202,6 +10178,28 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q110890248"
+      }
+    },
+    {
+      "id": "tt1534360",
+      "type": "tv",
+      "rank": 218,
+      "title": "Ezel",
+      "year": 2009,
+      "rating": 8.6,
+      "poster": "./posters/tt1534360.jpg",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "runtime": 90,
+      "fa": "ایزل",
+      "summary": "عمر اوچار پس از خیانت دوستان مورد اعتمادش و زنی که دوست داشت، با هویت ازل بازمی‌گردد تا انتقام بگیرد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q840657"
       }
     },
     {
@@ -10877,28 +10875,25 @@
       ]
     },
     {
-      "id": "tt0310455",
+      "id": "tt2244495",
       "type": "tv",
       "rank": 250,
-      "title": "Foyle's War",
-      "year": 2002,
-      "rating": 8.6,
-      "poster": "https://m.media-amazon.com/images/M/MV5BNjExMDJlZWUtNzQxMS00ZGI4LTg1N2QtMmU3NTkyN2Q4NzYyXkEyXkFqcGc@._V1_.jpg",
+      "title": "The Eric Andre Show",
+      "year": 2012,
+      "rating": 8.5,
+      "poster": "./posters/tt2244495.jpg",
       "genres": [
-        "Crime",
-        "Drama",
-        "Mystery",
-        "War"
+        "Comedy",
+        "Reality-TV",
+        "Talk-Show"
       ],
-      "runtime": 90,
-      "fa": "بازرس فویل",
-      "summary": "بازرس فویل (انگلیسی: Foyle's War) یک سریال قسمت-محور در ژانر جنایی – درام محصول انگلستان است. داستان سریال در زمان جنگ دوم جهانی در انگلستان واقع است و در هر قسمت حوادث جنایی رخ می‌دهد که بازرس فویل به بررسی علت وقوع جنایت و دستگیری عاملان می‌پردازد.",
+      "runtime": 11,
+      "fa": "برنامه اریک آندره",
+      "summary": "اریک آندره در فضایی عجیب تلاش می‌کند یک برنامهٔ گفت‌وگومحور اجرا کند؛ گاهی طراح شوخی‌هاست و گاهی خودش قربانی آن‌ها می‌شود.",
       "summaryLanguage": "fa",
       "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q2377188",
-        "summarySource": "wikipedia-fa",
-        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D8%A8%D8%A7%D8%B2%D8%B1%D8%B3+%D9%81%D9%88%DB%8C%D9%84&oldid=40508712"
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt2244495/"
       }
     }
   ],
@@ -11048,24 +11043,6 @@
       "summarySource": "https://v3-cinemeta.strem.io/meta/movie/tt10431500.json"
     },
     {
-      "id": "tt2244495",
-      "type": "tv",
-      "rank": null,
-      "title": "The Eric Andre Show",
-      "year": 2012,
-      "rating": 8.5,
-      "poster": "./posters/tt2244495.jpg",
-      "genres": [
-        "Comedy",
-        "Reality-TV",
-        "Talk-Show"
-      ],
-      "runtime": 11,
-      "fa": "",
-      "summary": "اریک آندره در فضایی عجیب تلاش می‌کند یک برنامهٔ گفت‌وگومحور اجرا کند؛ گاهی طراح شوخی‌هاست و گاهی خودش قربانی آن‌ها می‌شود.",
-      "summaryLanguage": "fa"
-    },
-    {
       "id": "tt3212600",
       "type": "tv",
       "rank": null,
@@ -11138,22 +11115,55 @@
       }
     },
     {
-      "id": "tt1954470",
+      "id": "tt20850406",
       "type": "movie",
       "rank": null,
-      "title": "Gangs of Wasseypur",
-      "year": 2012,
-      "rating": 8.2,
-      "poster": "./posters/tt1954470.jpg",
+      "title": "Sita Ramam",
+      "year": 2022,
+      "rating": 8.5,
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTZhYzViMWMtMjNhMi00ZGMwLWJhMGItNzUwYWJlMjJjNGI1XkEyXkFqcGc@._V1_.jpg",
       "genres": [
         "Action",
-        "Comedy",
-        "Crime"
+        "Drama",
+        "Musical",
+        "Mystery",
+        "Romance"
       ],
-      "runtime": 321,
-      "fa": "",
-      "summary": "درگیری سلطان و شاهد خان به اخراج خان از واسپور می‌انجامد و دشمنی خونینی را شعله‌ور می‌کند که سه نسل ادامه می‌یابد.",
-      "summaryLanguage": "fa"
+      "runtime": 163,
+      "fa": "سیتا رامام",
+      "summary": "سیتا رامام (به انگلیسی: Sita Ramam) فیلمی هندی محصول سال ۲۰۲۲ و به کارگردانی هانا راغواپودی است. در این فیلم بازیگرانی همچون دولکوئر سلمان، مرونال تاکور، راشمیکا ماندانا، سومانت، ساچین خدکار، پراکاش راج، بومیکا چاولا، تینو آناند و جیشو سنگوپتا ایفای نقش کرده‌اند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q113455828",
+        "summarySource": "wikipedia-fa",
+        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D8%B3%DB%8C%D8%AA%D8%A7+%D8%B1%D8%A7%D9%85%D8%A7%D9%85&oldid=43483691"
+      }
+    },
+    {
+      "id": "tt0310455",
+      "type": "tv",
+      "rank": null,
+      "title": "Foyle's War",
+      "year": 2002,
+      "rating": 8.6,
+      "poster": "https://m.media-amazon.com/images/M/MV5BNjExMDJlZWUtNzQxMS00ZGI4LTg1N2QtMmU3NTkyN2Q4NzYyXkEyXkFqcGc@._V1_.jpg",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery",
+        "War"
+      ],
+      "runtime": 90,
+      "fa": "بازرس فویل",
+      "summary": "بازرس فویل (انگلیسی: Foyle's War) یک سریال قسمت-محور در ژانر جنایی – درام محصول انگلستان است. داستان سریال در زمان جنگ دوم جهانی در انگلستان واقع است و در هر قسمت حوادث جنایی رخ می‌دهد که بازرس فویل به بررسی علت وقوع جنایت و دستگیری عاملان می‌پردازد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q2377188",
+        "summarySource": "wikipedia-fa",
+        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D8%A8%D8%A7%D8%B2%D8%B1%D8%B3+%D9%81%D9%88%DB%8C%D9%84&oldid=40508712"
+      }
     }
   ]
 }
