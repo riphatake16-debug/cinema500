@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": "74162a4bb754cc15df31fd1f2b704e884f6ae528939c07d8012b1a3be17221d4",
+  "version": "736bb44492ccd2696860c2f3809bb3c56a2f82d4324967c6053f27d34cee48c8",
   "status": "ok",
-  "retrievedAt": "2026-12-01T16:15:28+00:00",
-  "checkedAt": "2026-12-01T16:15:28+00:00",
+  "retrievedAt": "2026-12-02T13:58:56+00:00",
+  "checkedAt": "2026-12-02T13:58:56+00:00",
   "refreshMinutes": 60,
   "source": {
     "provider": "imdb-public-chart-cache",
@@ -1830,9 +1830,29 @@
       }
     },
     {
-      "id": "tt33764258",
+      "id": "tt0169547",
       "type": "movie",
       "rank": 88,
+      "title": "American Beauty",
+      "year": 1999,
+      "rating": 8.3,
+      "poster": "./posters/tt0169547.jpg",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": 122,
+      "fa": "زیبایی آمریکایی",
+      "summary": "پدری ساکن حومهٔ شهر، پس از شیفتگی به دوست صمیمی دخترش، با بحران میانسالی روبه‌رو می‌شود.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q25139"
+      }
+    },
+    {
+      "id": "tt33764258",
+      "type": "movie",
+      "rank": 89,
       "title": "The Odyssey",
       "year": 2026,
       "rating": 8.3,
@@ -1850,26 +1870,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q131547207"
-      }
-    },
-    {
-      "id": "tt0169547",
-      "type": "movie",
-      "rank": 89,
-      "title": "American Beauty",
-      "year": 1999,
-      "rating": 8.3,
-      "poster": "./posters/tt0169547.jpg",
-      "genres": [
-        "Drama"
-      ],
-      "runtime": 122,
-      "fa": "زیبایی آمریکایی",
-      "summary": "پدری ساکن حومهٔ شهر، پس از شیفتگی به دوست صمیمی دخترش، با بحران میانسالی روبه‌رو می‌شود.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q25139"
       }
     },
     {
@@ -5155,30 +5155,9 @@
       }
     },
     {
-      "id": "tt0091763",
-      "type": "movie",
-      "rank": 240,
-      "title": "Platoon",
-      "year": 1986,
-      "rating": 8,
-      "poster": "./posters/tt0091763.jpg",
-      "genres": [
-        "Drama",
-        "War"
-      ],
-      "runtime": 120,
-      "fa": "جوخه",
-      "summary": "سربازی جوان در جنگ ویتنام، هم با خشونت دشمن روبه‌رو می‌شود و هم با اختلاف و رفتارهای هم‌رزمانش؛ تجربه‌ای که باورهایش را زیر سؤال می‌برد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q190643"
-      }
-    },
-    {
       "id": "tt0395169",
       "type": "movie",
-      "rank": 241,
+      "rank": 240,
       "title": "Hotel Rwanda",
       "year": 2004,
       "rating": 8.1,
@@ -5199,9 +5178,51 @@
       }
     },
     {
-      "id": "tt1979320",
+      "id": "tt0091763",
+      "type": "movie",
+      "rank": 241,
+      "title": "Platoon",
+      "year": 1986,
+      "rating": 8,
+      "poster": "./posters/tt0091763.jpg",
+      "genres": [
+        "Drama",
+        "War"
+      ],
+      "runtime": 120,
+      "fa": "جوخه",
+      "summary": "سربازی جوان در جنگ ویتنام، هم با خشونت دشمن روبه‌رو می‌شود و هم با اختلاف و رفتارهای هم‌رزمانش؛ تجربه‌ای که باورهایش را زیر سؤال می‌برد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q190643"
+      }
+    },
+    {
+      "id": "tt0058946",
       "type": "movie",
       "rank": 242,
+      "title": "The Battle of Algiers",
+      "year": 1966,
+      "rating": 8.1,
+      "poster": "./posters/tt0058946.jpg",
+      "genres": [
+        "Drama",
+        "War"
+      ],
+      "runtime": 121,
+      "fa": "نبرد الجزیره",
+      "summary": "در الجزیرهٔ دههٔ ۱۹۵۰، مبارزه برای استقلال از فرانسه شدت می‌گیرد. خشونت میان مبارزان و نیروهای نظامی، زندگی مردم شهر را هم تحت تأثیر قرار می‌دهد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q784812"
+      }
+    },
+    {
+      "id": "tt1979320",
+      "type": "movie",
+      "rank": 243,
       "title": "Rush",
       "year": 2013,
       "rating": 8.1,
@@ -5218,27 +5239,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q1768437"
-      }
-    },
-    {
-      "id": "tt0058946",
-      "type": "movie",
-      "rank": 243,
-      "title": "The Battle of Algiers",
-      "year": 1966,
-      "rating": 8.1,
-      "poster": "./posters/tt0058946.jpg",
-      "genres": [
-        "Drama",
-        "War"
-      ],
-      "runtime": 121,
-      "fa": "نبرد الجزیره",
-      "summary": "در الجزیرهٔ دههٔ ۱۹۵۰، مبارزه برای استقلال از فرانسه شدت می‌گیرد. خشونت میان مبارزان و نیروهای نظامی، زندگی مردم شهر را هم تحت تأثیر قرار می‌دهد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q784812"
       }
     },
     {
@@ -5350,31 +5350,9 @@
       }
     },
     {
-      "id": "tt0019254",
-      "type": "movie",
-      "rank": 249,
-      "title": "The Passion of Joan of Arc",
-      "year": 1928,
-      "rating": 8.1,
-      "poster": "./posters/tt0019254.jpg",
-      "genres": [
-        "Biography",
-        "Drama",
-        "History"
-      ],
-      "runtime": 114,
-      "fa": "مصائب ژاندارک",
-      "summary": "ژاندارک در سال ۱۴۳۱ در دادگاهی مذهبی محاکمه می‌شود. قاضی‌ها از او می‌خواهند حرفش را دربارهٔ دریافت پیام‌های الهی پس بگیرد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q51520"
-      }
-    },
-    {
       "id": "tt1954470",
       "type": "movie",
-      "rank": 250,
+      "rank": 249,
       "title": "Gangs of Wasseypur",
       "year": 2012,
       "rating": 8.2,
@@ -5393,6 +5371,28 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt1954470/"
+      }
+    },
+    {
+      "id": "tt0019254",
+      "type": "movie",
+      "rank": 250,
+      "title": "The Passion of Joan of Arc",
+      "year": 1928,
+      "rating": 8.1,
+      "poster": "./posters/tt0019254.jpg",
+      "genres": [
+        "Biography",
+        "Drama",
+        "History"
+      ],
+      "runtime": 114,
+      "fa": "مصائب ژاندارک",
+      "summary": "ژاندارک در سال ۱۴۳۱ در دادگاهی مذهبی محاکمه می‌شود. قاضی‌ها از او می‌خواهند حرفش را دربارهٔ دریافت پیام‌های الهی پس بگیرد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q51520"
       }
     },
     {
@@ -7319,7 +7319,7 @@
       "rank": 89,
       "title": "My Mister",
       "year": 2018,
-      "rating": 9,
+      "rating": 8.9,
       "poster": "./posters/tt7923710.jpg",
       "genres": [
         "Drama"
@@ -8840,30 +8840,9 @@
       }
     },
     {
-      "id": "tt0229889",
-      "type": "tv",
-      "rank": 158,
-      "title": "El Chavo",
-      "year": 1972,
-      "rating": 8.7,
-      "poster": "./posters/tt0229889.jpg",
-      "genres": [
-        "Comedy",
-        "Family"
-      ],
-      "runtime": 30,
-      "fa": "کودک هشت",
-      "summary": "ماجراهای پسربچه‌ای فقیر، بی‌خانمان و دست‌وپاچلفتی و دوستانش در محله‌ای ساده روایت می‌شود.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q1323981"
-      }
-    },
-    {
       "id": "tt8111088",
       "type": "tv",
-      "rank": 159,
+      "rank": 158,
       "title": "The Mandalorian",
       "year": 2019,
       "rating": 8.6,
@@ -8881,6 +8860,27 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q56876444"
+      }
+    },
+    {
+      "id": "tt0229889",
+      "type": "tv",
+      "rank": 159,
+      "title": "El Chavo",
+      "year": 1972,
+      "rating": 8.7,
+      "poster": "./posters/tt0229889.jpg",
+      "genres": [
+        "Comedy",
+        "Family"
+      ],
+      "runtime": 30,
+      "fa": "کودک هشت",
+      "summary": "ماجراهای پسربچه‌ای فقیر، بی‌خانمان و دست‌وپاچلفتی و دوستانش در محله‌ای ساده روایت می‌شود.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q1323981"
       }
     },
     {
@@ -9517,31 +9517,9 @@
       }
     },
     {
-      "id": "tt2701582",
-      "type": "tv",
-      "rank": 189,
-      "title": "Endeavour",
-      "year": 2012,
-      "rating": 8.6,
-      "poster": "./posters/tt2701582.jpg",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "runtime": 90,
-      "fa": "اندور (سریال تلویزیونی)",
-      "summary": "در دههٔ ۱۹۶۰، اندور مورسِ جوان همراه با همکار باتجربه‌اش فرد ترزدی، در آغاز دوران خدمتش پرونده‌هایی را در آکسفورد بررسی می‌کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q2151914"
-      }
-    },
-    {
       "id": "tt0314979",
       "type": "tv",
-      "rank": 190,
+      "rank": 189,
       "title": "Battlestar Galactica",
       "year": 2003,
       "rating": 8.5,
@@ -9559,6 +9537,28 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt0314979/"
+      }
+    },
+    {
+      "id": "tt2701582",
+      "type": "tv",
+      "rank": 190,
+      "title": "Endeavour",
+      "year": 2012,
+      "rating": 8.6,
+      "poster": "./posters/tt2701582.jpg",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "runtime": 90,
+      "fa": "اندور (سریال تلویزیونی)",
+      "summary": "در دههٔ ۱۹۶۰، اندور مورسِ جوان همراه با همکار باتجربه‌اش فرد ترزدی، در آغاز دوران خدمتش پرونده‌هایی را در آکسفورد بررسی می‌کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q2151914"
       }
     },
     {
@@ -10529,23 +10529,23 @@
       }
     },
     {
-      "id": "tt0075537",
+      "id": "tt7278862",
       "type": "tv",
       "rank": 234,
-      "title": "Mind Your Language",
-      "year": 1977,
+      "title": "My Brilliant Friend",
+      "year": 2018,
       "rating": 8.6,
-      "poster": "./posters/tt0075537.jpg",
+      "poster": "./posters/tt7278862.jpg",
       "genres": [
-        "Comedy"
+        "Drama"
       ],
-      "runtime": 30,
-      "fa": "حواست به حرفات باشه",
-      "summary": "جرمی براون به گروهی از مهاجران انگلیسی یاد می‌دهد. تفاوت زبان‌ها و فرهنگ‌های شاگردان، کلاس او را پر از سوءتفاهم و اتفاق‌های خنده‌دار می‌کند.",
+      "runtime": 60,
+      "fa": "دوست نابغه من",
+      "summary": "زنی در مرور خاطراتش، دوستی پیچیده و طولانی با هم‌کلاسی دوران کودکی‌اش در ناپل را روایت می‌کند؛ رابطه‌ای میان صمیمیت، رقابت و تلاش برای ساختن زندگی‌ای متفاوت.",
       "summaryLanguage": "fa",
       "localization": {
         "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q2512029"
+        "faUrl": "https://www.wikidata.org/entity/Q56411652"
       }
     },
     {
@@ -10572,23 +10572,23 @@
       }
     },
     {
-      "id": "tt7278862",
+      "id": "tt0075537",
       "type": "tv",
       "rank": 236,
-      "title": "My Brilliant Friend",
-      "year": 2018,
+      "title": "Mind Your Language",
+      "year": 1977,
       "rating": 8.6,
-      "poster": "./posters/tt7278862.jpg",
+      "poster": "./posters/tt0075537.jpg",
       "genres": [
-        "Drama"
+        "Comedy"
       ],
-      "runtime": 60,
-      "fa": "دوست نابغه من",
-      "summary": "زنی در مرور خاطراتش، دوستی پیچیده و طولانی با هم‌کلاسی دوران کودکی‌اش در ناپل را روایت می‌کند؛ رابطه‌ای میان صمیمیت، رقابت و تلاش برای ساختن زندگی‌ای متفاوت.",
+      "runtime": 30,
+      "fa": "حواست به حرفات باشه",
+      "summary": "جرمی براون به گروهی از مهاجران انگلیسی یاد می‌دهد. تفاوت زبان‌ها و فرهنگ‌های شاگردان، کلاس او را پر از سوءتفاهم و اتفاق‌های خنده‌دار می‌کند.",
       "summaryLanguage": "fa",
       "localization": {
         "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q56411652"
+        "faUrl": "https://www.wikidata.org/entity/Q2512029"
       }
     },
     {
@@ -10875,25 +10875,28 @@
       ]
     },
     {
-      "id": "tt2244495",
+      "id": "tt0310455",
       "type": "tv",
       "rank": 250,
-      "title": "The Eric Andre Show",
-      "year": 2012,
-      "rating": 8.5,
-      "poster": "./posters/tt2244495.jpg",
+      "title": "Foyle's War",
+      "year": 2002,
+      "rating": 8.6,
+      "poster": "https://m.media-amazon.com/images/M/MV5BNjExMDJlZWUtNzQxMS00ZGI4LTg1N2QtMmU3NTkyN2Q4NzYyXkEyXkFqcGc@._V1_.jpg",
       "genres": [
-        "Comedy",
-        "Reality-TV",
-        "Talk-Show"
+        "Crime",
+        "Drama",
+        "Mystery",
+        "War"
       ],
-      "runtime": 11,
-      "fa": "برنامه اریک آندره",
-      "summary": "اریک آندره در فضایی عجیب تلاش می‌کند یک برنامهٔ گفت‌وگومحور اجرا کند؛ گاهی طراح شوخی‌هاست و گاهی خودش قربانی آن‌ها می‌شود.",
+      "runtime": 90,
+      "fa": "بازرس فویل",
+      "summary": "بازرس فویل (انگلیسی: Foyle's War) یک سریال قسمت-محور در ژانر جنایی – درام محصول انگلستان است. داستان سریال در زمان جنگ دوم جهانی در انگلستان واقع است و در هر قسمت حوادث جنایی رخ می‌دهد که بازرس فویل به بررسی علت وقوع جنایت و دستگیری عاملان می‌پردازد.",
       "summaryLanguage": "fa",
       "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt2244495/"
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q2377188",
+        "summarySource": "wikipedia-fa",
+        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D8%A8%D8%A7%D8%B2%D8%B1%D8%B3+%D9%81%D9%88%DB%8C%D9%84&oldid=40508712"
       }
     }
   ],
@@ -11141,29 +11144,22 @@
       }
     },
     {
-      "id": "tt0310455",
+      "id": "tt2244495",
       "type": "tv",
       "rank": null,
-      "title": "Foyle's War",
-      "year": 2002,
-      "rating": 8.6,
-      "poster": "https://m.media-amazon.com/images/M/MV5BNjExMDJlZWUtNzQxMS00ZGI4LTg1N2QtMmU3NTkyN2Q4NzYyXkEyXkFqcGc@._V1_.jpg",
+      "title": "The Eric Andre Show",
+      "year": 2012,
+      "rating": 8.5,
+      "poster": "./posters/tt2244495.jpg",
       "genres": [
-        "Crime",
-        "Drama",
-        "Mystery",
-        "War"
+        "Comedy",
+        "Reality-TV",
+        "Talk-Show"
       ],
-      "runtime": 90,
-      "fa": "بازرس فویل",
-      "summary": "بازرس فویل (انگلیسی: Foyle's War) یک سریال قسمت-محور در ژانر جنایی – درام محصول انگلستان است. داستان سریال در زمان جنگ دوم جهانی در انگلستان واقع است و در هر قسمت حوادث جنایی رخ می‌دهد که بازرس فویل به بررسی علت وقوع جنایت و دستگیری عاملان می‌پردازد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q2377188",
-        "summarySource": "wikipedia-fa",
-        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D8%A8%D8%A7%D8%B2%D8%B1%D8%B3+%D9%81%D9%88%DB%8C%D9%84&oldid=40508712"
-      }
+      "runtime": 11,
+      "fa": "",
+      "summary": "اریک آندره در فضایی عجیب تلاش می‌کند یک برنامهٔ گفت‌وگومحور اجرا کند؛ گاهی طراح شوخی‌هاست و گاهی خودش قربانی آن‌ها می‌شود.",
+      "summaryLanguage": "fa"
     }
   ]
 }
