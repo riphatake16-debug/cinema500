@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": "736bb44492ccd2696860c2f3809bb3c56a2f82d4324967c6053f27d34cee48c8",
+  "version": "78326f486b13ea6068bdb832e739060363ef3ba1144527783117b640755b0b37",
   "status": "ok",
-  "retrievedAt": "2026-12-02T13:58:56+00:00",
-  "checkedAt": "2026-12-02T13:58:56+00:00",
+  "retrievedAt": "2026-12-03T16:41:01+00:00",
+  "checkedAt": "2026-12-03T16:41:01+00:00",
   "refreshMinutes": 60,
   "source": {
     "provider": "imdb-public-chart-cache",
@@ -1426,32 +1426,9 @@
       }
     },
     {
-      "id": "tt0057565",
-      "type": "movie",
-      "rank": 70,
-      "title": "High and Low",
-      "year": 1963,
-      "rating": 8.4,
-      "poster": "./posters/tt0057565.jpg",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery",
-        "Thriller"
-      ],
-      "runtime": 143,
-      "fa": "بهشت و دوزخ",
-      "summary": "یکی از مدیران شرکت کفش‌سازی، پس از ربوده‌شدن پسر راننده‌اش، هدف اخاذی قرار می‌گیرد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q244878"
-      }
-    },
-    {
       "id": "tt0090605",
       "type": "movie",
-      "rank": 71,
+      "rank": 70,
       "title": "Aliens",
       "year": 1986,
       "rating": 8.4,
@@ -1470,6 +1447,29 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q104814"
+      }
+    },
+    {
+      "id": "tt0057565",
+      "type": "movie",
+      "rank": 71,
+      "title": "High and Low",
+      "year": 1963,
+      "rating": 8.4,
+      "poster": "./posters/tt0057565.jpg",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "runtime": 143,
+      "fa": "بهشت و دوزخ",
+      "summary": "یکی از مدیران شرکت کفش‌سازی، پس از ربوده‌شدن پسر راننده‌اش، هدف اخاذی قرار می‌گیرد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q244878"
       }
     },
     {
@@ -1738,33 +1738,9 @@
       }
     },
     {
-      "id": "tt2056785",
-      "type": "movie",
-      "rank": 84,
-      "title": "Wildwood",
-      "year": 2026,
-      "rating": 8.6,
-      "poster": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_.jpg",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Fantasy"
-      ],
-      "runtime": 130,
-      "fa": "وایلدوود (فیلم)",
-      "summary": "وایلدوود (به انگلیسی: Wildwood) یک فیلم پویانمایی استاپ‌موشن آمریکایی محصول ۲۰۲۶ در ژانر فانتزی تاریک حماسی به کارگردانی تراویس نایت و نویسندگی کریس باتلر است که بر اساس رمانی به همین نام اثر کالین ملوی و کارسون الیس ساخته شده است. این انیمیشن توسط لایکا تولید شده که ششمین پویانمایی استاپ‌موشن خود را می‌سازد. در این فیلم کری مولیگان، پیتون الیزابت لی، جیکوب ترمبلی، ریچارد ئی. گرانت، آکوافینا، آماندلا استنبرگ، تام ویتس، چارلی دی، بلایث دانر، آرتور نایت، آنجلا باست و ماهرشالا علی. صداپیشگی می‌کنند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q123058740",
-        "summarySource": "wikipedia-fa",
-        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%88%D8%A7%DB%8C%D9%84%D8%AF%D9%88%D9%88%D8%AF+%28%D9%81%DB%8C%D9%84%D9%85%29&oldid=44851306"
-      }
-    },
-    {
       "id": "tt33175825",
       "type": "movie",
-      "rank": 85,
+      "rank": 84,
       "title": "Attack on Titan: The Last Attack",
       "year": 2024,
       "rating": 8.9,
@@ -1783,6 +1759,30 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt33175825/"
+      }
+    },
+    {
+      "id": "tt2056785",
+      "type": "movie",
+      "rank": 85,
+      "title": "Wildwood",
+      "year": 2026,
+      "rating": 8.6,
+      "poster": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_.jpg",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "runtime": 130,
+      "fa": "وایلدوود (فیلم)",
+      "summary": "وایلدوود (به انگلیسی: Wildwood) یک فیلم پویانمایی استاپ‌موشن آمریکایی محصول ۲۰۲۶ در ژانر فانتزی تاریک حماسی به کارگردانی تراویس نایت و نویسندگی کریس باتلر است که بر اساس رمانی به همین نام اثر کالین ملوی و کارسون الیس ساخته شده است. این انیمیشن توسط لایکا تولید شده که ششمین پویانمایی استاپ‌موشن خود را می‌سازد. در این فیلم کری مولیگان، پیتون الیزابت لی، جیکوب ترمبلی، ریچارد ئی. گرانت، آکوافینا، آماندلا استنبرگ، تام ویتس، چارلی دی، بلایث دانر، آرتور نایت، آنجلا باست و ماهرشالا علی. صداپیشگی می‌کنند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q123058740",
+        "summarySource": "wikipedia-fa",
+        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%88%D8%A7%DB%8C%D9%84%D8%AF%D9%88%D9%88%D8%AF+%28%D9%81%DB%8C%D9%84%D9%85%29&oldid=44851306"
       }
     },
     {
@@ -3200,30 +3200,9 @@
       }
     },
     {
-      "id": "tt0112641",
-      "type": "movie",
-      "rank": 152,
-      "title": "Casino",
-      "year": 1995,
-      "rating": 8.2,
-      "poster": "./posters/tt0112641.jpg",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "runtime": 178,
-      "fa": "کازینو",
-      "summary": "دو دوست در دنیای کازینوهای لاس‌وگاس، بر سر پول، قدرت و عشق با هم درگیر می‌شوند. طمع و خیانت، رابطهٔ آن‌ها و کسب‌وکارشان را به خطر می‌اندازد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q220910"
-      }
-    },
-    {
       "id": "tt0477348",
       "type": "movie",
-      "rank": 153,
+      "rank": 152,
       "title": "No Country for Old Men",
       "year": 2007,
       "rating": 8.2,
@@ -3240,6 +3219,27 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q183081"
+      }
+    },
+    {
+      "id": "tt0112641",
+      "type": "movie",
+      "rank": 153,
+      "title": "Casino",
+      "year": 1995,
+      "rating": 8.2,
+      "poster": "./posters/tt0112641.jpg",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "runtime": 178,
+      "fa": "کازینو",
+      "summary": "دو دوست در دنیای کازینوهای لاس‌وگاس، بر سر پول، قدرت و عشق با هم درگیر می‌شوند. طمع و خیانت، رابطهٔ آن‌ها و کسب‌وکارشان را به خطر می‌اندازد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q220910"
       }
     },
     {
@@ -3889,31 +3889,9 @@
       }
     },
     {
-      "id": "tt0042876",
-      "type": "movie",
-      "rank": 183,
-      "title": "Rashomon",
-      "year": 1950,
-      "rating": 8.1,
-      "poster": "./posters/tt0042876.jpg",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "runtime": 88,
-      "fa": "راشومون",
-      "summary": "ماجرای تعرض به زنی و قتل همسر سامورایی او، از دید یک راهزن، زن، روح سامورایی و یک هیزم‌شکن بازگو می‌شود.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q135465"
-      }
-    },
-    {
       "id": "tt0050212",
       "type": "movie",
-      "rank": 184,
+      "rank": 183,
       "title": "The Bridge on the River Kwai",
       "year": 1957,
       "rating": 8.1,
@@ -3930,6 +3908,28 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q188718"
+      }
+    },
+    {
+      "id": "tt0042876",
+      "type": "movie",
+      "rank": 184,
+      "title": "Rashomon",
+      "year": 1950,
+      "rating": 8.1,
+      "poster": "./posters/tt0042876.jpg",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "runtime": 88,
+      "fa": "راشومون",
+      "summary": "ماجرای تعرض به زنی و قتل همسر سامورایی او، از دید یک راهزن، زن، روح سامورایی و یک هیزم‌شکن بازگو می‌شود.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q135465"
       }
     },
     {
@@ -5155,9 +5155,30 @@
       }
     },
     {
-      "id": "tt0395169",
+      "id": "tt0091763",
       "type": "movie",
       "rank": 240,
+      "title": "Platoon",
+      "year": 1986,
+      "rating": 8,
+      "poster": "./posters/tt0091763.jpg",
+      "genres": [
+        "Drama",
+        "War"
+      ],
+      "runtime": 120,
+      "fa": "جوخه",
+      "summary": "سربازی جوان در جنگ ویتنام، هم با خشونت دشمن روبه‌رو می‌شود و هم با اختلاف و رفتارهای هم‌رزمانش؛ تجربه‌ای که باورهایش را زیر سؤال می‌برد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q190643"
+      }
+    },
+    {
+      "id": "tt0395169",
+      "type": "movie",
+      "rank": 241,
       "title": "Hotel Rwanda",
       "year": 2004,
       "rating": 8.1,
@@ -5175,27 +5196,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q223884"
-      }
-    },
-    {
-      "id": "tt0091763",
-      "type": "movie",
-      "rank": 241,
-      "title": "Platoon",
-      "year": 1986,
-      "rating": 8,
-      "poster": "./posters/tt0091763.jpg",
-      "genres": [
-        "Drama",
-        "War"
-      ],
-      "runtime": 120,
-      "fa": "جوخه",
-      "summary": "سربازی جوان در جنگ ویتنام، هم با خشونت دشمن روبه‌رو می‌شود و هم با اختلاف و رفتارهای هم‌رزمانش؛ تجربه‌ای که باورهایش را زیر سؤال می‌برد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q190643"
       }
     },
     {
@@ -5350,33 +5350,9 @@
       }
     },
     {
-      "id": "tt1954470",
-      "type": "movie",
-      "rank": 249,
-      "title": "Gangs of Wasseypur",
-      "year": 2012,
-      "rating": 8.2,
-      "poster": "./posters/tt1954470.jpg",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "runtime": 321,
-      "fa": "گنگ‌های پلیس، که توسط خبرچینان بی‌شمار هدایت می‌شدند،.",
-      "summary": "درگیری سلطان و شاهد خان به اخراج خان از واسپور می‌انجامد و دشمنی خونینی را شعله‌ور می‌کند که سه نسل ادامه می‌یابد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt1954470/"
-      }
-    },
-    {
       "id": "tt0019254",
       "type": "movie",
-      "rank": 250,
+      "rank": 249,
       "title": "The Passion of Joan of Arc",
       "year": 1928,
       "rating": 8.1,
@@ -5393,6 +5369,29 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q51520"
+      }
+    },
+    {
+      "id": "tt21626284",
+      "type": "movie",
+      "rank": 250,
+      "title": "Lost Ladies",
+      "year": 2023,
+      "rating": 8.3,
+      "poster": "https://m.media-amazon.com/images/M/MV5BZGI5NzVmNDktZWY2Ni00ZGMwLTlhMzctNzJhYTgzZmQ2ZjNjXkEyXkFqcGc@._V1_.jpg",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "runtime": 122,
+      "fa": "لااپاتا خانمها",
+      "summary": "لااپاتا خانم‌ها (به انگلیسی: Laapataa Ladies) که خانم‌های گمشده نیز شناخته می‌شود. یک فیلم کمدی-درام به کارگردانی کیران رائو محصول ۲۰۲۴ است. و تولید شده توسط رائو، عامر خان و جیوتی دشپنده. با بازی نیتانشی گوئل، پراتیبا رانتا، اسپارش شریواستاو، چهایا کادام و راوی کیشان می‌گوید. داستان دو عروس جوان که در حین قطار سواری به خانه شوهرشان رد و بدل می‌شوند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q124714626",
+        "summarySource": "wikipedia-fa",
+        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%84%D8%A7%D8%A7%D9%BE%D8%A7%D8%AA%D8%A7+%D8%AE%D8%A7%D9%86%D9%85%E2%80%8C%D9%87%D8%A7&oldid=44210686"
       }
     },
     {
@@ -6562,29 +6561,9 @@
       }
     },
     {
-      "id": "tt0200276",
-      "type": "tv",
-      "rank": 55,
-      "title": "The West Wing",
-      "year": 1999,
-      "rating": 8.9,
-      "poster": "./posters/tt0200276.jpg",
-      "genres": [
-        "Drama"
-      ],
-      "runtime": 42,
-      "fa": "بال غربی",
-      "summary": "کارکنان کاخ سفید در کنار رئیس‌جمهور، با تصمیم‌های سیاسی، بحران‌های روز و مشکلات زندگی شخصی‌شان درگیر می‌شوند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q3577037"
-      }
-    },
-    {
       "id": "tt5622316",
       "type": "tv",
-      "rank": 56,
+      "rank": 55,
       "title": "The Chosen",
       "year": 2017,
       "rating": 9.1,
@@ -6601,6 +6580,26 @@
       "aliases": [
         "برگزیده"
       ]
+    },
+    {
+      "id": "tt0200276",
+      "type": "tv",
+      "rank": 56,
+      "title": "The West Wing",
+      "year": 1999,
+      "rating": 8.9,
+      "poster": "./posters/tt0200276.jpg",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": 42,
+      "fa": "بال غربی",
+      "summary": "کارکنان کاخ سفید در کنار رئیس‌جمهور، با تصمیم‌های سیاسی، بحران‌های روز و مشکلات زندگی شخصی‌شان درگیر می‌شوند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q3577037"
+      }
     },
     {
       "id": "tt26471411",
@@ -8014,9 +8013,34 @@
       }
     },
     {
-      "id": "tt2303687",
+      "id": "tt0268093",
       "type": "tv",
       "rank": 120,
+      "title": "Ramayan",
+      "year": 1987,
+      "rating": 9,
+      "poster": "./posters/tt0268093.jpg",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Family",
+        "Fantasy",
+        "Musical",
+        "War"
+      ],
+      "runtime": 30,
+      "fa": "رامایان",
+      "summary": "شاهزاده رام به خواست نامادری‌اش از آیودهیا تبعید می‌شود و برادر وفادارش لاکشمانا و همسرش سیتا، او را در سفر به جنگل همراهی می‌کنند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt0268093/"
+      }
+    },
+    {
+      "id": "tt2303687",
+      "type": "tv",
+      "rank": 121,
       "title": "Line of Duty",
       "year": 2012,
       "rating": 8.7,
@@ -8039,7 +8063,7 @@
     {
       "id": "tt1628033",
       "type": "tv",
-      "rank": 121,
+      "rank": 122,
       "title": "Top Gear",
       "year": 2002,
       "rating": 8.7,
@@ -8057,31 +8081,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q33162"
-      }
-    },
-    {
-      "id": "tt0268093",
-      "type": "tv",
-      "rank": 122,
-      "title": "Ramayan",
-      "year": 1987,
-      "rating": 9,
-      "poster": "./posters/tt0268093.jpg",
-      "genres": [
-        "Adventure",
-        "Drama",
-        "Family",
-        "Fantasy",
-        "Musical",
-        "War"
-      ],
-      "runtime": 30,
-      "fa": "رامایان",
-      "summary": "شاهزاده رام به خواست نامادری‌اش از آیودهیا تبعید می‌شود و برادر وفادارش لاکشمانا و همسرش سیتا، او را در سفر به جنگل همراهی می‌کنند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt0268093/"
       }
     },
     {
@@ -8283,29 +8282,9 @@
       }
     },
     {
-      "id": "tt0111958",
-      "type": "tv",
-      "rank": 132,
-      "title": "Father Ted",
-      "year": 1995,
-      "rating": 8.6,
-      "poster": "./posters/tt0111958.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 25,
-      "fa": "پدر تد",
-      "summary": "سه کشیش نامتعارف و خدمتکارشان در جزیرهٔ کراگی زندگی می‌کنند؛ جایی که برخلاف ظاهرش، چندان آرام و بی‌دردسر نیست.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt0111958/"
-      }
-    },
-    {
       "id": "tt14392248",
       "type": "tv",
-      "rank": 133,
+      "rank": 132,
       "title": "Aspirants",
       "year": 2021,
       "rating": 9.1,
@@ -8320,6 +8299,26 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt14392248/"
+      }
+    },
+    {
+      "id": "tt0111958",
+      "type": "tv",
+      "rank": 133,
+      "title": "Father Ted",
+      "year": 1995,
+      "rating": 8.6,
+      "poster": "./posters/tt0111958.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 25,
+      "fa": "پدر تد",
+      "summary": "سه کشیش نامتعارف و خدمتکارشان در جزیرهٔ کراگی زندگی می‌کنند؛ جایی که برخلاف ظاهرش، چندان آرام و بی‌دردسر نیست.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt0111958/"
       }
     },
     {
@@ -8598,30 +8597,9 @@
       }
     },
     {
-      "id": "tt0096657",
-      "type": "tv",
-      "rank": 147,
-      "title": "Mr. Bean",
-      "year": 1990,
-      "rating": 8.6,
-      "poster": "./posters/tt0096657.jpg",
-      "genres": [
-        "Comedy",
-        "Family"
-      ],
-      "runtime": 25,
-      "fa": "مستر بین",
-      "summary": "مستر بین برای انجام ساده‌ترین کارهای روزمره به دردسر می‌افتد و با راه‌حل‌های عجیبش، معمولاً دردسر بزرگ‌تری درست می‌کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q484020"
-      }
-    },
-    {
       "id": "tt0096639",
       "type": "tv",
-      "rank": 148,
+      "rank": 147,
       "title": "Lonesome Dove",
       "year": 1989,
       "rating": 8.6,
@@ -8638,6 +8616,27 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q2547946"
+      }
+    },
+    {
+      "id": "tt0096657",
+      "type": "tv",
+      "rank": 148,
+      "title": "Mr. Bean",
+      "year": 1990,
+      "rating": 8.6,
+      "poster": "./posters/tt0096657.jpg",
+      "genres": [
+        "Comedy",
+        "Family"
+      ],
+      "runtime": 25,
+      "fa": "مستر بین",
+      "summary": "مستر بین برای انجام ساده‌ترین کارهای روزمره به دردسر می‌افتد و با راه‌حل‌های عجیبش، معمولاً دردسر بزرگ‌تری درست می‌کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q484020"
       }
     },
     {
@@ -8840,9 +8839,30 @@
       }
     },
     {
-      "id": "tt8111088",
+      "id": "tt0229889",
       "type": "tv",
       "rank": 158,
+      "title": "El Chavo",
+      "year": 1972,
+      "rating": 8.7,
+      "poster": "./posters/tt0229889.jpg",
+      "genres": [
+        "Comedy",
+        "Family"
+      ],
+      "runtime": 30,
+      "fa": "کودک هشت",
+      "summary": "ماجراهای پسربچه‌ای فقیر، بی‌خانمان و دست‌وپاچلفتی و دوستانش در محله‌ای ساده روایت می‌شود.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q1323981"
+      }
+    },
+    {
+      "id": "tt8111088",
+      "type": "tv",
+      "rank": 159,
       "title": "The Mandalorian",
       "year": 2019,
       "rating": 8.6,
@@ -8860,27 +8880,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q56876444"
-      }
-    },
-    {
-      "id": "tt0229889",
-      "type": "tv",
-      "rank": 159,
-      "title": "El Chavo",
-      "year": 1972,
-      "rating": 8.7,
-      "poster": "./posters/tt0229889.jpg",
-      "genres": [
-        "Comedy",
-        "Family"
-      ],
-      "runtime": 30,
-      "fa": "کودک هشت",
-      "summary": "ماجراهای پسربچه‌ای فقیر، بی‌خانمان و دست‌وپاچلفتی و دوستانش در محله‌ای ساده روایت می‌شود.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q1323981"
       }
     },
     {
@@ -9517,9 +9516,31 @@
       }
     },
     {
-      "id": "tt0314979",
+      "id": "tt2701582",
       "type": "tv",
       "rank": 189,
+      "title": "Endeavour",
+      "year": 2012,
+      "rating": 8.6,
+      "poster": "./posters/tt2701582.jpg",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "runtime": 90,
+      "fa": "اندور (سریال تلویزیونی)",
+      "summary": "در دههٔ ۱۹۶۰، اندور مورسِ جوان همراه با همکار باتجربه‌اش فرد ترزدی، در آغاز دوران خدمتش پرونده‌هایی را در آکسفورد بررسی می‌کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q2151914"
+      }
+    },
+    {
+      "id": "tt0314979",
+      "type": "tv",
+      "rank": 190,
       "title": "Battlestar Galactica",
       "year": 2003,
       "rating": 8.5,
@@ -9537,28 +9558,6 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt0314979/"
-      }
-    },
-    {
-      "id": "tt2701582",
-      "type": "tv",
-      "rank": 190,
-      "title": "Endeavour",
-      "year": 2012,
-      "rating": 8.6,
-      "poster": "./posters/tt2701582.jpg",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "runtime": 90,
-      "fa": "اندور (سریال تلویزیونی)",
-      "summary": "در دههٔ ۱۹۶۰، اندور مورسِ جوان همراه با همکار باتجربه‌اش فرد ترزدی، در آغاز دوران خدمتش پرونده‌هایی را در آکسفورد بررسی می‌کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q2151914"
       }
     },
     {
@@ -10421,30 +10420,9 @@
       }
     },
     {
-      "id": "tt2100976",
-      "type": "tv",
-      "rank": 229,
-      "title": "Impractical Jokers",
-      "year": 2011,
-      "rating": 8.5,
-      "poster": "./posters/tt2100976.jpg",
-      "genres": [
-        "Comedy",
-        "Reality-TV"
-      ],
-      "runtime": 30,
-      "fa": "جوکرهای غیرعملی",
-      "summary": "چهار دوست واقعی یکدیگر را به انجام چالش‌ها و شوخی‌های جسورانه‌ای وادار می‌کنند که با دوربین مخفی ثبت می‌شوند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt2100976/"
-      }
-    },
-    {
       "id": "tt27446493",
       "type": "tv",
-      "rank": 230,
+      "rank": 229,
       "title": "Twinkling Watermelon",
       "year": 2023,
       "rating": 8.8,
@@ -10463,6 +10441,27 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q118869205"
+      }
+    },
+    {
+      "id": "tt2100976",
+      "type": "tv",
+      "rank": 230,
+      "title": "Impractical Jokers",
+      "year": 2011,
+      "rating": 8.5,
+      "poster": "./posters/tt2100976.jpg",
+      "genres": [
+        "Comedy",
+        "Reality-TV"
+      ],
+      "runtime": 30,
+      "fa": "جوکرهای غیرعملی",
+      "summary": "چهار دوست واقعی یکدیگر را به انجام چالش‌ها و شوخی‌های جسورانه‌ای وادار می‌کنند که با دوربین مخفی ثبت می‌شوند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt2100976/"
       }
     },
     {
@@ -10675,30 +10674,9 @@
       }
     },
     {
-      "id": "tt0290978",
-      "type": "tv",
-      "rank": 241,
-      "title": "The Office",
-      "year": 2001,
-      "rating": 8.5,
-      "poster": "./posters/tt0290978.jpg",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "runtime": 30,
-      "fa": "اداره",
-      "summary": "وقتی شرکت تصمیم به کوچک‌کردن شعبه‌ها می‌گیرد، یک دفتر با احتمال تعطیلی روبه‌رو می‌شود؛ گروه مستندساز زندگی روزمرهٔ کارکنان و مدیرشان دیوید برنت را دنبال می‌کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q23829"
-      }
-    },
-    {
       "id": "tt26743760",
       "type": "tv",
-      "rank": 242,
+      "rank": 241,
       "title": "The Apothecary Diaries",
       "year": 2023,
       "rating": 8.6,
@@ -10717,6 +10695,27 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt26743760/"
+      }
+    },
+    {
+      "id": "tt0290978",
+      "type": "tv",
+      "rank": 242,
+      "title": "The Office",
+      "year": 2001,
+      "rating": 8.5,
+      "poster": "./posters/tt0290978.jpg",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "runtime": 30,
+      "fa": "اداره",
+      "summary": "وقتی شرکت تصمیم به کوچک‌کردن شعبه‌ها می‌گیرد، یک دفتر با احتمال تعطیلی روبه‌رو می‌شود؛ گروه مستندساز زندگی روزمرهٔ کارکنان و مدیرشان دیوید برنت را دنبال می‌کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q23829"
       }
     },
     {
@@ -11006,29 +11005,6 @@
       }
     },
     {
-      "id": "tt21626284",
-      "type": "movie",
-      "rank": null,
-      "title": "Lost Ladies",
-      "year": 2023,
-      "rating": 8.3,
-      "poster": "https://m.media-amazon.com/images/M/MV5BZGI5NzVmNDktZWY2Ni00ZGMwLTlhMzctNzJhYTgzZmQ2ZjNjXkEyXkFqcGc@._V1_.jpg",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "runtime": 122,
-      "fa": "لااپاتا خانمها",
-      "summary": "لااپاتا خانم‌ها (به انگلیسی: Laapataa Ladies) که خانم‌های گمشده نیز شناخته می‌شود. یک فیلم کمدی-درام به کارگردانی کیران رائو محصول ۲۰۲۴ است. و تولید شده توسط رائو، عامر خان و جیوتی دشپنده. با بازی نیتانشی گوئل، پراتیبا رانتا، اسپارش شریواستاو، چهایا کادام و راوی کیشان می‌گوید. داستان دو عروس جوان که در حین قطار سواری به خانه شوهرشان رد و بدل می‌شوند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q124714626",
-        "summarySource": "wikipedia-fa",
-        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%84%D8%A7%D8%A7%D9%BE%D8%A7%D8%AA%D8%A7+%D8%AE%D8%A7%D9%86%D9%85%E2%80%8C%D9%87%D8%A7&oldid=44210686"
-      }
-    },
-    {
       "id": "tt10431500",
       "type": "movie",
       "rank": null,
@@ -11159,6 +11135,24 @@
       "runtime": 11,
       "fa": "",
       "summary": "اریک آندره در فضایی عجیب تلاش می‌کند یک برنامهٔ گفت‌وگومحور اجرا کند؛ گاهی طراح شوخی‌هاست و گاهی خودش قربانی آن‌ها می‌شود.",
+      "summaryLanguage": "fa"
+    },
+    {
+      "id": "tt1954470",
+      "type": "movie",
+      "rank": null,
+      "title": "Gangs of Wasseypur",
+      "year": 2012,
+      "rating": 8.2,
+      "poster": "./posters/tt1954470.jpg",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "runtime": 321,
+      "fa": "",
+      "summary": "درگیری سلطان و شاهد خان به اخراج خان از واسپور می‌انجامد و دشمنی خونینی را شعله‌ور می‌کند که سه نسل ادامه می‌یابد.",
       "summaryLanguage": "fa"
     }
   ]
