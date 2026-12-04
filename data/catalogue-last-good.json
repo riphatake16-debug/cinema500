@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": "78326f486b13ea6068bdb832e739060363ef3ba1144527783117b640755b0b37",
+  "version": "18b28dfde8b8aa956583595fb587b173a63f2b07762f13f312fe8779e4e7f84e",
   "status": "ok",
-  "retrievedAt": "2026-12-03T16:41:01+00:00",
-  "checkedAt": "2026-12-03T16:41:01+00:00",
+  "retrievedAt": "2026-12-04T09:12:28+00:00",
+  "checkedAt": "2026-12-04T09:12:28+00:00",
   "refreshMinutes": 60,
   "source": {
     "provider": "imdb-public-chart-cache",
@@ -1426,9 +1426,32 @@
       }
     },
     {
-      "id": "tt0090605",
+      "id": "tt0057565",
       "type": "movie",
       "rank": 70,
+      "title": "High and Low",
+      "year": 1963,
+      "rating": 8.4,
+      "poster": "./posters/tt0057565.jpg",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "runtime": 143,
+      "fa": "بهشت و دوزخ",
+      "summary": "یکی از مدیران شرکت کفش‌سازی، پس از ربوده‌شدن پسر راننده‌اش، هدف اخاذی قرار می‌گیرد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q244878"
+      }
+    },
+    {
+      "id": "tt0090605",
+      "type": "movie",
+      "rank": 71,
       "title": "Aliens",
       "year": 1986,
       "rating": 8.4,
@@ -1447,29 +1470,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q104814"
-      }
-    },
-    {
-      "id": "tt0057565",
-      "type": "movie",
-      "rank": 71,
-      "title": "High and Low",
-      "year": 1963,
-      "rating": 8.4,
-      "poster": "./posters/tt0057565.jpg",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery",
-        "Thriller"
-      ],
-      "runtime": 143,
-      "fa": "بهشت و دوزخ",
-      "summary": "یکی از مدیران شرکت کفش‌سازی، پس از ربوده‌شدن پسر راننده‌اش، هدف اخاذی قرار می‌گیرد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q244878"
       }
     },
     {
@@ -2513,30 +2513,9 @@
       }
     },
     {
-      "id": "tt0033467",
-      "type": "movie",
-      "rank": 120,
-      "title": "Citizen Kane",
-      "year": 1941,
-      "rating": 8.2,
-      "poster": "./posters/tt0033467.jpg",
-      "genres": [
-        "Drama",
-        "Mystery"
-      ],
-      "runtime": 119,
-      "fa": "همشهری کین",
-      "summary": "پس از مرگ چارلز فاستر کین، صاحب یک امپراتوری مطبوعاتی، خبرنگاران دنبال معنای آخرین کلمه‌ای می‌گردند که گفته است: «رزباد».",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q24815"
-      }
-    },
-    {
       "id": "tt0052357",
       "type": "movie",
-      "rank": 121,
+      "rank": 120,
       "title": "Vertigo",
       "year": 1958,
       "rating": 8.2,
@@ -2553,6 +2532,27 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q202548"
+      }
+    },
+    {
+      "id": "tt0033467",
+      "type": "movie",
+      "rank": 121,
+      "title": "Citizen Kane",
+      "year": 1941,
+      "rating": 8.2,
+      "poster": "./posters/tt0033467.jpg",
+      "genres": [
+        "Drama",
+        "Mystery"
+      ],
+      "runtime": 119,
+      "fa": "همشهری کین",
+      "summary": "پس از مرگ چارلز فاستر کین، صاحب یک امپراتوری مطبوعاتی، خبرنگاران دنبال معنای آخرین کلمه‌ای می‌گردند که گفته است: «رزباد».",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q24815"
       }
     },
     {
@@ -4597,7 +4597,7 @@
         "Comedy",
         "Romance"
       ],
-      "runtime": 44,
+      "runtime": 45,
       "fa": "شرلوک جونیور",
       "summary": "آپاراتچی جوانی آرزو دارد کارآگاه شود. وقتی رقیبش او را به دزدی متهم می‌کند، تلاش می‌کند بی‌گناهی‌اش را ثابت کند و در رؤیا خودش را کارآگاهی حرفه‌ای می‌بیند.",
       "summaryLanguage": "fa",
@@ -5372,26 +5372,27 @@
       }
     },
     {
-      "id": "tt21626284",
+      "id": "tt1954470",
       "type": "movie",
       "rank": 250,
-      "title": "Lost Ladies",
-      "year": 2023,
-      "rating": 8.3,
-      "poster": "https://m.media-amazon.com/images/M/MV5BZGI5NzVmNDktZWY2Ni00ZGMwLTlhMzctNzJhYTgzZmQ2ZjNjXkEyXkFqcGc@._V1_.jpg",
+      "title": "Gangs of Wasseypur",
+      "year": 2012,
+      "rating": 8.2,
+      "poster": "./posters/tt1954470.jpg",
       "genres": [
+        "Action",
         "Comedy",
-        "Drama"
+        "Crime",
+        "Drama",
+        "Thriller"
       ],
-      "runtime": 122,
-      "fa": "لااپاتا خانمها",
-      "summary": "لااپاتا خانم‌ها (به انگلیسی: Laapataa Ladies) که خانم‌های گمشده نیز شناخته می‌شود. یک فیلم کمدی-درام به کارگردانی کیران رائو محصول ۲۰۲۴ است. و تولید شده توسط رائو، عامر خان و جیوتی دشپنده. با بازی نیتانشی گوئل، پراتیبا رانتا، اسپارش شریواستاو، چهایا کادام و راوی کیشان می‌گوید. داستان دو عروس جوان که در حین قطار سواری به خانه شوهرشان رد و بدل می‌شوند.",
+      "runtime": 321,
+      "fa": "گنگ‌های پلیس، که توسط خبرچینان بی‌شمار هدایت می‌شدند،.",
+      "summary": "درگیری سلطان و شاهد خان به اخراج خان از واسپور می‌انجامد و دشمنی خونینی را شعله‌ور می‌کند که سه نسل ادامه می‌یابد.",
       "summaryLanguage": "fa",
       "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q124714626",
-        "summarySource": "wikipedia-fa",
-        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%84%D8%A7%D8%A7%D9%BE%D8%A7%D8%AA%D8%A7+%D8%AE%D8%A7%D9%86%D9%85%E2%80%8C%D9%87%D8%A7&oldid=44210686"
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt1954470/"
       }
     },
     {
@@ -6844,29 +6845,9 @@
       }
     },
     {
-      "id": "tt0264235",
-      "type": "tv",
-      "rank": 68,
-      "title": "Curb Your Enthusiasm",
-      "year": 2000,
-      "rating": 8.8,
-      "poster": "./posters/tt0264235.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 30,
-      "fa": "زیاد ذوقزده نشو",
-      "summary": "زندگی لری دیوید و موقعیت‌های دشواری که در برخورد با دوستان و غریبه‌ها برای خودش ایجاد می‌کند، روایت می‌شود.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q23722"
-      }
-    },
-    {
       "id": "tt12004706",
       "type": "tv",
-      "rank": 69,
+      "rank": 68,
       "title": "Panchayat",
       "year": 2020,
       "rating": 9,
@@ -6882,6 +6863,26 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt12004706/"
+      }
+    },
+    {
+      "id": "tt0264235",
+      "type": "tv",
+      "rank": 69,
+      "title": "Curb Your Enthusiasm",
+      "year": 2000,
+      "rating": 8.8,
+      "poster": "./posters/tt0264235.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 30,
+      "fa": "زیاد ذوقزده نشو",
+      "summary": "زندگی لری دیوید و موقعیت‌های دشواری که در برخورد با دوستان و غریبه‌ها برای خودش ایجاد می‌کند، روایت می‌شود.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q23722"
       }
     },
     {
@@ -8013,9 +8014,32 @@
       }
     },
     {
-      "id": "tt0268093",
+      "id": "tt2303687",
       "type": "tv",
       "rank": 120,
+      "title": "Line of Duty",
+      "year": 2012,
+      "rating": 8.7,
+      "poster": "./posters/tt2303687.jpg",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "runtime": 60,
+      "fa": "خط وظیفه",
+      "summary": "پس از مرگ یک مرد در عملیاتی ناموفق، استیو آرنات به واحد مبارزه با فساد پلیس منتقل می‌شود و کارش را با بررسی رفتار همکارانش ادامه می‌دهد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt2303687/"
+      }
+    },
+    {
+      "id": "tt0268093",
+      "type": "tv",
+      "rank": 121,
       "title": "Ramayan",
       "year": 1987,
       "rating": 9,
@@ -8035,29 +8059,6 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt0268093/"
-      }
-    },
-    {
-      "id": "tt2303687",
-      "type": "tv",
-      "rank": 121,
-      "title": "Line of Duty",
-      "year": 2012,
-      "rating": 8.7,
-      "poster": "./posters/tt2303687.jpg",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery",
-        "Thriller"
-      ],
-      "runtime": 60,
-      "fa": "خط وظیفه",
-      "summary": "پس از مرگ یک مرد در عملیاتی ناموفق، استیو آرنات به واحد مبارزه با فساد پلیس منتقل می‌شود و کارش را با بررسی رفتار همکارانش ادامه می‌دهد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt2303687/"
       }
     },
     {
@@ -8282,29 +8283,9 @@
       }
     },
     {
-      "id": "tt14392248",
-      "type": "tv",
-      "rank": 132,
-      "title": "Aspirants",
-      "year": 2021,
-      "rating": 9.1,
-      "poster": "./posters/tt14392248.jpg",
-      "genres": [
-        "Drama"
-      ],
-      "runtime": 45,
-      "fa": "داوطلبان",
-      "summary": "سه دوست برای آزمون سخت استخدام در مشاغل دولتی هند آماده می‌شوند. رقابت و فشار این مسیر، بر دوستی و انتخاب‌های آینده‌شان هم اثر می‌گذارد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt14392248/"
-      }
-    },
-    {
       "id": "tt0111958",
       "type": "tv",
-      "rank": 133,
+      "rank": 132,
       "title": "Father Ted",
       "year": 1995,
       "rating": 8.6,
@@ -8319,6 +8300,26 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt0111958/"
+      }
+    },
+    {
+      "id": "tt14392248",
+      "type": "tv",
+      "rank": 133,
+      "title": "Aspirants",
+      "year": 2021,
+      "rating": 9.1,
+      "poster": "./posters/tt14392248.jpg",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": 45,
+      "fa": "داوطلبان",
+      "summary": "سه دوست برای آزمون سخت استخدام در مشاغل دولتی هند آماده می‌شوند. رقابت و فشار این مسیر، بر دوستی و انتخاب‌های آینده‌شان هم اثر می‌گذارد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt14392248/"
       }
     },
     {
@@ -8948,31 +8949,9 @@
       }
     },
     {
-      "id": "tt27497448",
-      "type": "tv",
-      "rank": 163,
-      "title": "A Knight of the Seven Kingdoms",
-      "year": 2026,
-      "rating": 8.6,
-      "poster": "./posters/tt27497448.jpg",
-      "genres": [
-        "Adventure",
-        "Drama",
-        "Fantasy"
-      ],
-      "runtime": 60,
-      "fa": "شوالیه هفت پادشاهی",
-      "summary": "یک قرن پیش از «بازی تاج‌وتخت»، دانکن، شوالیه‌ای جوان، و همراه زیرکش اگ در وستروس سفر می‌کنند؛ سفری که آن‌ها را با خطرها و آدم‌های قدرتمند روبه‌رو می‌کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q120277524"
-      }
-    },
-    {
       "id": "tt2788316",
       "type": "tv",
-      "rank": 164,
+      "rank": 163,
       "title": "Shōgun",
       "year": 2024,
       "rating": 8.6,
@@ -8991,6 +8970,28 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q56276181"
+      }
+    },
+    {
+      "id": "tt27497448",
+      "type": "tv",
+      "rank": 164,
+      "title": "A Knight of the Seven Kingdoms",
+      "year": 2026,
+      "rating": 8.6,
+      "poster": "./posters/tt27497448.jpg",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "runtime": 60,
+      "fa": "شوالیه هفت پادشاهی",
+      "summary": "یک قرن پیش از «بازی تاج‌وتخت»، دانکن، شوالیه‌ای جوان، و همراه زیرکش اگ در وستروس سفر می‌کنند؛ سفری که آن‌ها را با خطرها و آدم‌های قدرتمند روبه‌رو می‌کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q120277524"
       }
     },
     {
@@ -9449,9 +9450,30 @@
       }
     },
     {
-      "id": "tt4574334",
+      "id": "tt10802170",
       "type": "tv",
       "rank": 186,
+      "title": "The Rehearsal",
+      "year": 2022,
+      "rating": 8.5,
+      "poster": "./posters/tt10802170.jpg",
+      "genres": [
+        "Documentary",
+        "Comedy"
+      ],
+      "runtime": 30,
+      "fa": "د ریهرسال",
+      "summary": "نیتن فیلدر فضاها و موقعیت‌های واقعی را با جزئیات بازسازی می‌کند تا آدم‌ها بتوانند اتفاق‌های سخت زندگی‌شان را از قبل تمرین کنند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q112915576"
+      }
+    },
+    {
+      "id": "tt4574334",
+      "type": "tv",
+      "rank": 187,
       "title": "Stranger Things",
       "year": 2016,
       "rating": 8.6,
@@ -9472,27 +9494,6 @@
         "چیزهای عجیب استرنجر تینگز",
         "استرنجر تینگز"
       ]
-    },
-    {
-      "id": "tt10802170",
-      "type": "tv",
-      "rank": 187,
-      "title": "The Rehearsal",
-      "year": 2022,
-      "rating": 8.5,
-      "poster": "./posters/tt10802170.jpg",
-      "genres": [
-        "Documentary",
-        "Comedy"
-      ],
-      "runtime": 30,
-      "fa": "د ریهرسال",
-      "summary": "نیتن فیلدر فضاها و موقعیت‌های واقعی را با جزئیات بازسازی می‌کند تا آدم‌ها بتوانند اتفاق‌های سخت زندگی‌شان را از قبل تمرین کنند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q112915576"
-      }
     },
     {
       "id": "tt0380136",
@@ -9516,31 +9517,9 @@
       }
     },
     {
-      "id": "tt2701582",
-      "type": "tv",
-      "rank": 189,
-      "title": "Endeavour",
-      "year": 2012,
-      "rating": 8.6,
-      "poster": "./posters/tt2701582.jpg",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "runtime": 90,
-      "fa": "اندور (سریال تلویزیونی)",
-      "summary": "در دههٔ ۱۹۶۰، اندور مورسِ جوان همراه با همکار باتجربه‌اش فرد ترزدی، در آغاز دوران خدمتش پرونده‌هایی را در آکسفورد بررسی می‌کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q2151914"
-      }
-    },
-    {
       "id": "tt0314979",
       "type": "tv",
-      "rank": 190,
+      "rank": 189,
       "title": "Battlestar Galactica",
       "year": 2003,
       "rating": 8.5,
@@ -9558,6 +9537,28 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt0314979/"
+      }
+    },
+    {
+      "id": "tt2701582",
+      "type": "tv",
+      "rank": 190,
+      "title": "Endeavour",
+      "year": 2012,
+      "rating": 8.6,
+      "poster": "./posters/tt2701582.jpg",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "runtime": 90,
+      "fa": "اندور (سریال تلویزیونی)",
+      "summary": "در دههٔ ۱۹۶۰، اندور مورسِ جوان همراه با همکار باتجربه‌اش فرد ترزدی، در آغاز دوران خدمتش پرونده‌هایی را در آکسفورد بررسی می‌کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q2151914"
       }
     },
     {
@@ -10156,9 +10157,31 @@
       }
     },
     {
-      "id": "tt20859920",
+      "id": "tt1534360",
       "type": "tv",
       "rank": 217,
+      "title": "Ezel",
+      "year": 2009,
+      "rating": 8.6,
+      "poster": "./posters/tt1534360.jpg",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "runtime": 90,
+      "fa": "ایزل",
+      "summary": "عمر اوچار پس از خیانت دوستان مورد اعتمادش و زنی که دوست داشت، با هویت ازل بازمی‌گردد تا انتقام بگیرد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q840657"
+      }
+    },
+    {
+      "id": "tt20859920",
+      "type": "tv",
+      "rank": 218,
       "title": "Alchemy of Souls",
       "year": 2022,
       "rating": 8.7,
@@ -10177,28 +10200,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q110890248"
-      }
-    },
-    {
-      "id": "tt1534360",
-      "type": "tv",
-      "rank": 218,
-      "title": "Ezel",
-      "year": 2009,
-      "rating": 8.6,
-      "poster": "./posters/tt1534360.jpg",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "runtime": 90,
-      "fa": "ایزل",
-      "summary": "عمر اوچار پس از خیانت دوستان مورد اعتمادش و زنی که دوست داشت، با هویت ازل بازمی‌گردد تا انتقام بگیرد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q840657"
       }
     },
     {
@@ -10528,29 +10529,9 @@
       }
     },
     {
-      "id": "tt7278862",
-      "type": "tv",
-      "rank": 234,
-      "title": "My Brilliant Friend",
-      "year": 2018,
-      "rating": 8.6,
-      "poster": "./posters/tt7278862.jpg",
-      "genres": [
-        "Drama"
-      ],
-      "runtime": 60,
-      "fa": "دوست نابغه من",
-      "summary": "زنی در مرور خاطراتش، دوستی پیچیده و طولانی با هم‌کلاسی دوران کودکی‌اش در ناپل را روایت می‌کند؛ رابطه‌ای میان صمیمیت، رقابت و تلاش برای ساختن زندگی‌ای متفاوت.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q56411652"
-      }
-    },
-    {
       "id": "tt1190634",
       "type": "tv",
-      "rank": 235,
+      "rank": 234,
       "title": "The Boys",
       "year": 2019,
       "rating": 8.5,
@@ -10568,6 +10549,26 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q48796994"
+      }
+    },
+    {
+      "id": "tt7278862",
+      "type": "tv",
+      "rank": 235,
+      "title": "My Brilliant Friend",
+      "year": 2018,
+      "rating": 8.6,
+      "poster": "./posters/tt7278862.jpg",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": 60,
+      "fa": "دوست نابغه من",
+      "summary": "زنی در مرور خاطراتش، دوستی پیچیده و طولانی با هم‌کلاسی دوران کودکی‌اش در ناپل را روایت می‌کند؛ رابطه‌ای میان صمیمیت، رقابت و تلاش برای ساختن زندگی‌ای متفاوت.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q56411652"
       }
     },
     {
@@ -10874,28 +10875,30 @@
       ]
     },
     {
-      "id": "tt0310455",
+      "id": "tt0203082",
       "type": "tv",
       "rank": 250,
-      "title": "Foyle's War",
-      "year": 2002,
+      "title": "Rurouni Kenshin: Trust & Betrayal",
+      "year": 1999,
       "rating": 8.6,
-      "poster": "https://m.media-amazon.com/images/M/MV5BNjExMDJlZWUtNzQxMS00ZGI4LTg1N2QtMmU3NTkyN2Q4NzYyXkEyXkFqcGc@._V1_.jpg",
+      "poster": "https://m.media-amazon.com/images/M/MV5BOGNmMzUzOTItMjJjOC00MzMwLWJhMmQtNDE0NjFhNjM5YzhhXkEyXkFqcGc@._V1_.jpg",
       "genres": [
-        "Crime",
+        "Animation",
+        "Action",
+        "Adventure",
         "Drama",
-        "Mystery",
-        "War"
+        "History",
+        "Romance"
       ],
-      "runtime": 90,
-      "fa": "بازرس فویل",
-      "summary": "بازرس فویل (انگلیسی: Foyle's War) یک سریال قسمت-محور در ژانر جنایی – درام محصول انگلستان است. داستان سریال در زمان جنگ دوم جهانی در انگلستان واقع است و در هر قسمت حوادث جنایی رخ می‌دهد که بازرس فویل به بررسی علت وقوع جنایت و دستگیری عاملان می‌پردازد.",
+      "runtime": 30,
+      "fa": "روروئونی کنشین: اعتماد و خیانت",
+      "summary": "روروئونی کنشین: اعتماد و خیانت (ژاپنی: るろうに剣心 -明治剣客浪漫譚- 追憶編, هپبورن: Rurōni Kenshin -Meiji Kenkaku Rōman Tan- Tsuioku-hen) ؛(به انگلیسی: Rurouni Kenshin: Trust & Betrayal) یک اووی‌ای (انیمه) ژاپنی به کارگردانی کازوهیرو فوروهاشی است که بر اساس مجموعه مانگای روروئونی کنشین اثر نوبوهیرو واستوکی ساخته شده است.",
       "summaryLanguage": "fa",
       "localization": {
         "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q2377188",
+        "faUrl": "https://www.wikidata.org/entity/Q960246",
         "summarySource": "wikipedia-fa",
-        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D8%A8%D8%A7%D8%B2%D8%B1%D8%B3+%D9%81%D9%88%DB%8C%D9%84&oldid=40508712"
+        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D8%B1%D9%88%D8%B1%D9%88%D8%A6%D9%88%D9%86%DB%8C+%DA%A9%D9%86%D8%B4%DB%8C%D9%86%3A+%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF+%D9%88+%D8%AE%DB%8C%D8%A7%D9%86%D8%AA&oldid=44434874"
       }
     }
   ],
@@ -11138,22 +11141,52 @@
       "summaryLanguage": "fa"
     },
     {
-      "id": "tt1954470",
+      "id": "tt21626284",
       "type": "movie",
       "rank": null,
-      "title": "Gangs of Wasseypur",
-      "year": 2012,
-      "rating": 8.2,
-      "poster": "./posters/tt1954470.jpg",
+      "title": "Lost Ladies",
+      "year": 2023,
+      "rating": 8.3,
+      "poster": "https://m.media-amazon.com/images/M/MV5BZGI5NzVmNDktZWY2Ni00ZGMwLTlhMzctNzJhYTgzZmQ2ZjNjXkEyXkFqcGc@._V1_.jpg",
       "genres": [
-        "Action",
         "Comedy",
-        "Crime"
+        "Drama"
       ],
-      "runtime": 321,
-      "fa": "",
-      "summary": "درگیری سلطان و شاهد خان به اخراج خان از واسپور می‌انجامد و دشمنی خونینی را شعله‌ور می‌کند که سه نسل ادامه می‌یابد.",
-      "summaryLanguage": "fa"
+      "runtime": 122,
+      "fa": "لااپاتا خانمها",
+      "summary": "لااپاتا خانم‌ها (به انگلیسی: Laapataa Ladies) که خانم‌های گمشده نیز شناخته می‌شود. یک فیلم کمدی-درام به کارگردانی کیران رائو محصول ۲۰۲۴ است. و تولید شده توسط رائو، عامر خان و جیوتی دشپنده. با بازی نیتانشی گوئل، پراتیبا رانتا، اسپارش شریواستاو، چهایا کادام و راوی کیشان می‌گوید. داستان دو عروس جوان که در حین قطار سواری به خانه شوهرشان رد و بدل می‌شوند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q124714626",
+        "summarySource": "wikipedia-fa",
+        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%84%D8%A7%D8%A7%D9%BE%D8%A7%D8%AA%D8%A7+%D8%AE%D8%A7%D9%86%D9%85%E2%80%8C%D9%87%D8%A7&oldid=44210686"
+      }
+    },
+    {
+      "id": "tt0310455",
+      "type": "tv",
+      "rank": null,
+      "title": "Foyle's War",
+      "year": 2002,
+      "rating": 8.6,
+      "poster": "https://m.media-amazon.com/images/M/MV5BNjExMDJlZWUtNzQxMS00ZGI4LTg1N2QtMmU3NTkyN2Q4NzYyXkEyXkFqcGc@._V1_.jpg",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery",
+        "War"
+      ],
+      "runtime": 90,
+      "fa": "بازرس فویل",
+      "summary": "بازرس فویل (انگلیسی: Foyle's War) یک سریال قسمت-محور در ژانر جنایی – درام محصول انگلستان است. داستان سریال در زمان جنگ دوم جهانی در انگلستان واقع است و در هر قسمت حوادث جنایی رخ می‌دهد که بازرس فویل به بررسی علت وقوع جنایت و دستگیری عاملان می‌پردازد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q2377188",
+        "summarySource": "wikipedia-fa",
+        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D8%A8%D8%A7%D8%B2%D8%B1%D8%B3+%D9%81%D9%88%DB%8C%D9%84&oldid=40508712"
+      }
     }
   ]
 }
