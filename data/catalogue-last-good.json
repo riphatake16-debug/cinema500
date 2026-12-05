@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": "18b28dfde8b8aa956583595fb587b173a63f2b07762f13f312fe8779e4e7f84e",
+  "version": "7230780406b45d985399212fc5eb5156d9c82d05c27548a9cce6c846459ea6be",
   "status": "ok",
-  "retrievedAt": "2026-12-04T09:12:28+00:00",
-  "checkedAt": "2026-12-04T09:12:28+00:00",
+  "retrievedAt": "2026-12-05T01:03:55+00:00",
+  "checkedAt": "2026-12-05T01:03:55+00:00",
   "refreshMinutes": 60,
   "source": {
     "provider": "imdb-public-chart-cache",
@@ -1738,33 +1738,9 @@
       }
     },
     {
-      "id": "tt33175825",
-      "type": "movie",
-      "rank": 84,
-      "title": "Attack on Titan: The Last Attack",
-      "year": 2024,
-      "rating": 8.9,
-      "poster": "./posters/tt33175825.jpg",
-      "genres": [
-        "Animation",
-        "Action",
-        "Adventure",
-        "Drama",
-        "Horror"
-      ],
-      "runtime": 144,
-      "fa": "حمله به تایتان: آخرین حمله",
-      "summary": "نسخهٔ سینمایی بخش پایانی «حمله به تایتان»؛ دوستان ارن برای متوقف‌کردن فاجعه‌ای که جهان را تهدید می‌کند، باید در برابر او بایستند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt33175825/"
-      }
-    },
-    {
       "id": "tt2056785",
       "type": "movie",
-      "rank": 85,
+      "rank": 84,
       "title": "Wildwood",
       "year": 2026,
       "rating": 8.6,
@@ -1783,6 +1759,30 @@
         "faUrl": "https://www.wikidata.org/entity/Q123058740",
         "summarySource": "wikipedia-fa",
         "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%88%D8%A7%DB%8C%D9%84%D8%AF%D9%88%D9%88%D8%AF+%28%D9%81%DB%8C%D9%84%D9%85%29&oldid=44851306"
+      }
+    },
+    {
+      "id": "tt33175825",
+      "type": "movie",
+      "rank": 85,
+      "title": "Attack on Titan: The Last Attack",
+      "year": 2024,
+      "rating": 8.9,
+      "poster": "./posters/tt33175825.jpg",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Drama",
+        "Horror"
+      ],
+      "runtime": 144,
+      "fa": "حمله به تایتان: آخرین حمله",
+      "summary": "نسخهٔ سینمایی بخش پایانی «حمله به تایتان»؛ دوستان ارن برای متوقف‌کردن فاجعه‌ای که جهان را تهدید می‌کند، باید در برابر او بایستند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt33175825/"
       }
     },
     {
@@ -5155,30 +5155,9 @@
       }
     },
     {
-      "id": "tt0091763",
-      "type": "movie",
-      "rank": 240,
-      "title": "Platoon",
-      "year": 1986,
-      "rating": 8,
-      "poster": "./posters/tt0091763.jpg",
-      "genres": [
-        "Drama",
-        "War"
-      ],
-      "runtime": 120,
-      "fa": "جوخه",
-      "summary": "سربازی جوان در جنگ ویتنام، هم با خشونت دشمن روبه‌رو می‌شود و هم با اختلاف و رفتارهای هم‌رزمانش؛ تجربه‌ای که باورهایش را زیر سؤال می‌برد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q190643"
-      }
-    },
-    {
       "id": "tt0395169",
       "type": "movie",
-      "rank": 241,
+      "rank": 240,
       "title": "Hotel Rwanda",
       "year": 2004,
       "rating": 8.1,
@@ -5196,6 +5175,27 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q223884"
+      }
+    },
+    {
+      "id": "tt0091763",
+      "type": "movie",
+      "rank": 241,
+      "title": "Platoon",
+      "year": 1986,
+      "rating": 8,
+      "poster": "./posters/tt0091763.jpg",
+      "genres": [
+        "Drama",
+        "War"
+      ],
+      "runtime": 120,
+      "fa": "جوخه",
+      "summary": "سربازی جوان در جنگ ویتنام، هم با خشونت دشمن روبه‌رو می‌شود و هم با اختلاف و رفتارهای هم‌رزمانش؛ تجربه‌ای که باورهایش را زیر سؤال می‌برد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q190643"
       }
     },
     {
@@ -5350,31 +5350,9 @@
       }
     },
     {
-      "id": "tt0019254",
-      "type": "movie",
-      "rank": 249,
-      "title": "The Passion of Joan of Arc",
-      "year": 1928,
-      "rating": 8.1,
-      "poster": "./posters/tt0019254.jpg",
-      "genres": [
-        "Biography",
-        "Drama",
-        "History"
-      ],
-      "runtime": 114,
-      "fa": "مصائب ژاندارک",
-      "summary": "ژاندارک در سال ۱۴۳۱ در دادگاهی مذهبی محاکمه می‌شود. قاضی‌ها از او می‌خواهند حرفش را دربارهٔ دریافت پیام‌های الهی پس بگیرد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q51520"
-      }
-    },
-    {
       "id": "tt1954470",
       "type": "movie",
-      "rank": 250,
+      "rank": 249,
       "title": "Gangs of Wasseypur",
       "year": 2012,
       "rating": 8.2,
@@ -5393,6 +5371,28 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt1954470/"
+      }
+    },
+    {
+      "id": "tt0019254",
+      "type": "movie",
+      "rank": 250,
+      "title": "The Passion of Joan of Arc",
+      "year": 1928,
+      "rating": 8.1,
+      "poster": "./posters/tt0019254.jpg",
+      "genres": [
+        "Biography",
+        "Drama",
+        "History"
+      ],
+      "runtime": 114,
+      "fa": "مصائب ژاندارک",
+      "summary": "ژاندارک در سال ۱۴۳۱ در دادگاهی مذهبی محاکمه می‌شود. قاضی‌ها از او می‌خواهند حرفش را دربارهٔ دریافت پیام‌های الهی پس بگیرد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q51520"
       }
     },
     {
@@ -6237,29 +6237,9 @@
       }
     },
     {
-      "id": "tt13675832",
-      "type": "tv",
-      "rank": 40,
-      "title": "As If",
-      "year": 2021,
-      "rating": 9,
-      "poster": "./posters/tt13675832.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 30,
-      "fa": "مثل اینکه",
-      "summary": "ییلماز، ایلکان و دوستانشان با اتفاق‌های کوچک و عجیب زندگی روزمره درگیر می‌شوند؛ سوءتفاهم‌ها و بحث‌های پایان‌ناپذیری که هر بار مسئله‌ای ساده را به بحرانی خنده‌دار تبدیل می‌کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt13675832/"
-      }
-    },
-    {
       "id": "tt0303461",
       "type": "tv",
-      "rank": 41,
+      "rank": 40,
       "title": "Firefly",
       "year": 2002,
       "rating": 8.9,
@@ -6275,6 +6255,26 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt0303461/"
+      }
+    },
+    {
+      "id": "tt13675832",
+      "type": "tv",
+      "rank": 41,
+      "title": "As If",
+      "year": 2021,
+      "rating": 9,
+      "poster": "./posters/tt13675832.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 30,
+      "fa": "مثل اینکه",
+      "summary": "ییلماز، ایلکان و دوستانشان با اتفاق‌های کوچک و عجیب زندگی روزمره درگیر می‌شوند؛ سوءتفاهم‌ها و بحث‌های پایان‌ناپذیری که هر بار مسئله‌ای ساده را به بحرانی خنده‌دار تبدیل می‌کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt13675832/"
       }
     },
     {
@@ -8037,9 +8037,32 @@
       }
     },
     {
-      "id": "tt0268093",
+      "id": "tt1628033",
       "type": "tv",
       "rank": 121,
+      "title": "Top Gear",
+      "year": 2002,
+      "rating": 8.7,
+      "poster": "./posters/tt1628033.jpg",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Sport",
+        "Talk-Show"
+      ],
+      "runtime": 60,
+      "fa": "تخت گاز",
+      "summary": "مجری‌های برنامه خودروهای مختلف را آزمایش می‌کنند، به سفر می‌روند و در چالش‌هایی شرکت می‌کنند که همیشه طبق برنامه پیش نمی‌روند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q33162"
+      }
+    },
+    {
+      "id": "tt0268093",
+      "type": "tv",
+      "rank": 122,
       "title": "Ramayan",
       "year": 1987,
       "rating": 9,
@@ -8059,29 +8082,6 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt0268093/"
-      }
-    },
-    {
-      "id": "tt1628033",
-      "type": "tv",
-      "rank": 122,
-      "title": "Top Gear",
-      "year": 2002,
-      "rating": 8.7,
-      "poster": "./posters/tt1628033.jpg",
-      "genres": [
-        "Adventure",
-        "Comedy",
-        "Sport",
-        "Talk-Show"
-      ],
-      "runtime": 60,
-      "fa": "تخت گاز",
-      "summary": "مجری‌های برنامه خودروهای مختلف را آزمایش می‌کنند، به سفر می‌روند و در چالش‌هایی شرکت می‌کنند که همیشه طبق برنامه پیش نمی‌روند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q33162"
       }
     },
     {
@@ -8343,9 +8343,28 @@
       }
     },
     {
-      "id": "tt1795096",
+      "id": "tt0773262",
       "type": "tv",
       "rank": 135,
+      "title": "Dexter",
+      "year": 2006,
+      "rating": 8.6,
+      "poster": "./posters/tt0773262.jpg",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "runtime": 60,
+      "fa": "دکستر",
+      "summary": "دکستر روزها کارشناس تحلیل آثار خون در پلیس میامی است، اما شب‌ها قاتلی زنجیره‌ای می‌شود که تنها قاتلان دیگر را هدف می‌گیرد.",
+      "summaryLanguage": "fa"
+    },
+    {
+      "id": "tt1795096",
+      "type": "tv",
+      "rank": 136,
       "title": "Behzat Ç: An Ankara Detective Story",
       "year": 2010,
       "rating": 8.8,
@@ -8365,25 +8384,6 @@
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q4881030"
       }
-    },
-    {
-      "id": "tt0773262",
-      "type": "tv",
-      "rank": 136,
-      "title": "Dexter",
-      "year": 2006,
-      "rating": 8.6,
-      "poster": "./posters/tt0773262.jpg",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery",
-        "Thriller"
-      ],
-      "runtime": 60,
-      "fa": "دکستر",
-      "summary": "دکستر روزها کارشناس تحلیل آثار خون در پلیس میامی است، اما شب‌ها قاتلی زنجیره‌ای می‌شود که تنها قاتلان دیگر را هدف می‌گیرد.",
-      "summaryLanguage": "fa"
     },
     {
       "id": "tt0106179",
@@ -8598,9 +8598,30 @@
       }
     },
     {
-      "id": "tt0096639",
+      "id": "tt0096657",
       "type": "tv",
       "rank": 147,
+      "title": "Mr. Bean",
+      "year": 1990,
+      "rating": 8.6,
+      "poster": "./posters/tt0096657.jpg",
+      "genres": [
+        "Comedy",
+        "Family"
+      ],
+      "runtime": 25,
+      "fa": "مستر بین",
+      "summary": "مستر بین برای انجام ساده‌ترین کارهای روزمره به دردسر می‌افتد و با راه‌حل‌های عجیبش، معمولاً دردسر بزرگ‌تری درست می‌کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q484020"
+      }
+    },
+    {
+      "id": "tt0096639",
+      "type": "tv",
+      "rank": 148,
       "title": "Lonesome Dove",
       "year": 1989,
       "rating": 8.6,
@@ -8617,27 +8638,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q2547946"
-      }
-    },
-    {
-      "id": "tt0096657",
-      "type": "tv",
-      "rank": 148,
-      "title": "Mr. Bean",
-      "year": 1990,
-      "rating": 8.6,
-      "poster": "./posters/tt0096657.jpg",
-      "genres": [
-        "Comedy",
-        "Family"
-      ],
-      "runtime": 25,
-      "fa": "مستر بین",
-      "summary": "مستر بین برای انجام ساده‌ترین کارهای روزمره به دردسر می‌افتد و با راه‌حل‌های عجیبش، معمولاً دردسر بزرگ‌تری درست می‌کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q484020"
       }
     },
     {
@@ -8949,9 +8949,31 @@
       }
     },
     {
-      "id": "tt2788316",
+      "id": "tt27497448",
       "type": "tv",
       "rank": 163,
+      "title": "A Knight of the Seven Kingdoms",
+      "year": 2026,
+      "rating": 8.6,
+      "poster": "./posters/tt27497448.jpg",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "runtime": 60,
+      "fa": "شوالیه هفت پادشاهی",
+      "summary": "یک قرن پیش از «بازی تاج‌وتخت»، دانکن، شوالیه‌ای جوان، و همراه زیرکش اگ در وستروس سفر می‌کنند؛ سفری که آن‌ها را با خطرها و آدم‌های قدرتمند روبه‌رو می‌کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q120277524"
+      }
+    },
+    {
+      "id": "tt2788316",
+      "type": "tv",
+      "rank": 164,
       "title": "Shōgun",
       "year": 2024,
       "rating": 8.6,
@@ -8970,28 +8992,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q56276181"
-      }
-    },
-    {
-      "id": "tt27497448",
-      "type": "tv",
-      "rank": 164,
-      "title": "A Knight of the Seven Kingdoms",
-      "year": 2026,
-      "rating": 8.6,
-      "poster": "./posters/tt27497448.jpg",
-      "genres": [
-        "Adventure",
-        "Drama",
-        "Fantasy"
-      ],
-      "runtime": 60,
-      "fa": "شوالیه هفت پادشاهی",
-      "summary": "یک قرن پیش از «بازی تاج‌وتخت»، دانکن، شوالیه‌ای جوان، و همراه زیرکش اگ در وستروس سفر می‌کنند؛ سفری که آن‌ها را با خطرها و آدم‌های قدرتمند روبه‌رو می‌کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q120277524"
       }
     },
     {
@@ -9064,7 +9064,7 @@
       "rank": 168,
       "title": "The Return of Sherlock Holmes",
       "year": 1986,
-      "rating": 8.7,
+      "rating": 8.6,
       "poster": "./posters/tt0090509.jpg",
       "genres": [
         "Crime",
@@ -9450,30 +9450,9 @@
       }
     },
     {
-      "id": "tt10802170",
-      "type": "tv",
-      "rank": 186,
-      "title": "The Rehearsal",
-      "year": 2022,
-      "rating": 8.5,
-      "poster": "./posters/tt10802170.jpg",
-      "genres": [
-        "Documentary",
-        "Comedy"
-      ],
-      "runtime": 30,
-      "fa": "د ریهرسال",
-      "summary": "نیتن فیلدر فضاها و موقعیت‌های واقعی را با جزئیات بازسازی می‌کند تا آدم‌ها بتوانند اتفاق‌های سخت زندگی‌شان را از قبل تمرین کنند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q112915576"
-      }
-    },
-    {
       "id": "tt4574334",
       "type": "tv",
-      "rank": 187,
+      "rank": 186,
       "title": "Stranger Things",
       "year": 2016,
       "rating": 8.6,
@@ -9494,6 +9473,27 @@
         "چیزهای عجیب استرنجر تینگز",
         "استرنجر تینگز"
       ]
+    },
+    {
+      "id": "tt10802170",
+      "type": "tv",
+      "rank": 187,
+      "title": "The Rehearsal",
+      "year": 2022,
+      "rating": 8.5,
+      "poster": "./posters/tt10802170.jpg",
+      "genres": [
+        "Documentary",
+        "Comedy"
+      ],
+      "runtime": 30,
+      "fa": "د ریهرسال",
+      "summary": "نیتن فیلدر فضاها و موقعیت‌های واقعی را با جزئیات بازسازی می‌کند تا آدم‌ها بتوانند اتفاق‌های سخت زندگی‌شان را از قبل تمرین کنند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q112915576"
+      }
     },
     {
       "id": "tt0380136",
@@ -10445,30 +10445,9 @@
       }
     },
     {
-      "id": "tt2100976",
-      "type": "tv",
-      "rank": 230,
-      "title": "Impractical Jokers",
-      "year": 2011,
-      "rating": 8.5,
-      "poster": "./posters/tt2100976.jpg",
-      "genres": [
-        "Comedy",
-        "Reality-TV"
-      ],
-      "runtime": 30,
-      "fa": "جوکرهای غیرعملی",
-      "summary": "چهار دوست واقعی یکدیگر را به انجام چالش‌ها و شوخی‌های جسورانه‌ای وادار می‌کنند که با دوربین مخفی ثبت می‌شوند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt2100976/"
-      }
-    },
-    {
       "id": "tt0112159",
       "type": "tv",
-      "rank": 231,
+      "rank": 230,
       "title": "Neon Genesis Evangelion",
       "year": 1995,
       "rating": 8.5,
@@ -10486,6 +10465,27 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q662"
+      }
+    },
+    {
+      "id": "tt2100976",
+      "type": "tv",
+      "rank": 231,
+      "title": "Impractical Jokers",
+      "year": 2011,
+      "rating": 8.5,
+      "poster": "./posters/tt2100976.jpg",
+      "genres": [
+        "Comedy",
+        "Reality-TV"
+      ],
+      "runtime": 30,
+      "fa": "جوکرهای غیرعملی",
+      "summary": "چهار دوست واقعی یکدیگر را به انجام چالش‌ها و شوخی‌های جسورانه‌ای وادار می‌کنند که با دوربین مخفی ثبت می‌شوند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt2100976/"
       }
     },
     {
@@ -10855,29 +10855,9 @@
       }
     },
     {
-      "id": "tt2575988",
-      "type": "tv",
-      "rank": 249,
-      "title": "Silicon Valley",
-      "year": 2014,
-      "rating": 8.5,
-      "poster": "https://m.media-amazon.com/images/M/MV5BMjhhYmZjZjgtOTc3Mi00ZmY3LWI3MTUtYzcyOGMxYWFmN2YyXkEyXkFqcGc@._V1_.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 30,
-      "fa": "سیلیکون ولی",
-      "summary": "ریچارد، برنامه‌نویسی در سیلیکون ولی، می‌خواهد شرکت خودش را راه بیندازد. او و دوستانش خیلی زود می‌فهمند ادارهٔ یک شرکت فقط به خوب کدزدن بستگی ندارد.",
-      "summaryLanguage": "fa",
-      "aliases": [
-        "دره سیلیکون",
-        "درهٔ سیلیکون"
-      ]
-    },
-    {
       "id": "tt0203082",
       "type": "tv",
-      "rank": 250,
+      "rank": 249,
       "title": "Rurouni Kenshin: Trust & Betrayal",
       "year": 1999,
       "rating": 8.6,
@@ -10900,6 +10880,26 @@
         "summarySource": "wikipedia-fa",
         "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D8%B1%D9%88%D8%B1%D9%88%D8%A6%D9%88%D9%86%DB%8C+%DA%A9%D9%86%D8%B4%DB%8C%D9%86%3A+%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF+%D9%88+%D8%AE%DB%8C%D8%A7%D9%86%D8%AA&oldid=44434874"
       }
+    },
+    {
+      "id": "tt2575988",
+      "type": "tv",
+      "rank": 250,
+      "title": "Silicon Valley",
+      "year": 2014,
+      "rating": 8.5,
+      "poster": "https://m.media-amazon.com/images/M/MV5BMjhhYmZjZjgtOTc3Mi00ZmY3LWI3MTUtYzcyOGMxYWFmN2YyXkEyXkFqcGc@._V1_.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 30,
+      "fa": "سیلیکون ولی",
+      "summary": "ریچارد، برنامه‌نویسی در سیلیکون ولی، می‌خواهد شرکت خودش را راه بیندازد. او و دوستانش خیلی زود می‌فهمند ادارهٔ یک شرکت فقط به خوب کدزدن بستگی ندارد.",
+      "summaryLanguage": "fa",
+      "aliases": [
+        "دره سیلیکون",
+        "درهٔ سیلیکون"
+      ]
     }
   ],
   "archive": [
