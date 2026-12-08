@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": "de6d5f74397c972b92e559ba9e30b1c63f63ff4784715004167346b6192ea76a",
+  "version": "f306e67d630ce68f74dcecc727364c40c8e15512e8501412e4ef2e0e21d59969",
   "status": "ok",
-  "retrievedAt": "2026-12-07T08:31:16+00:00",
-  "checkedAt": "2026-12-07T08:31:16+00:00",
+  "retrievedAt": "2026-12-08T21:26:54+00:00",
+  "checkedAt": "2026-12-08T21:26:54+00:00",
   "refreshMinutes": 60,
   "source": {
     "provider": "imdb-public-chart-cache",
@@ -1297,30 +1297,9 @@
       }
     },
     {
-      "id": "tt0043014",
-      "type": "movie",
-      "rank": 64,
-      "title": "Sunset Boulevard",
-      "year": 1950,
-      "rating": 8.4,
-      "poster": "./posters/tt0043014.jpg",
-      "genres": [
-        "Drama",
-        "Film-Noir"
-      ],
-      "runtime": 110,
-      "fa": "سانست بلوار",
-      "summary": "فیلم‌نامه‌نویسی با ستارهٔ فراموش‌شدهٔ سینمای صامت آشنا می‌شود؛ زنی که حاضر نیست پایان دوران شهرتش را بپذیرد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q193570"
-      }
-    },
-    {
       "id": "tt0051201",
       "type": "movie",
-      "rank": 65,
+      "rank": 64,
       "title": "Witness for the Prosecution",
       "year": 1957,
       "rating": 8.4,
@@ -1338,6 +1317,27 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q196977"
+      }
+    },
+    {
+      "id": "tt0043014",
+      "type": "movie",
+      "rank": 65,
+      "title": "Sunset Boulevard",
+      "year": 1950,
+      "rating": 8.4,
+      "poster": "./posters/tt0043014.jpg",
+      "genres": [
+        "Drama",
+        "Film-Noir"
+      ],
+      "runtime": 110,
+      "fa": "سانست بلوار",
+      "summary": "فیلم‌نامه‌نویسی با ستارهٔ فراموش‌شدهٔ سینمای صامت آشنا می‌شود؛ زنی که حاضر نیست پایان دوران شهرتش را بپذیرد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q193570"
       }
     },
     {
@@ -1674,33 +1674,9 @@
       }
     },
     {
-      "id": "tt2056785",
-      "type": "movie",
-      "rank": 81,
-      "title": "Wildwood",
-      "year": 2026,
-      "rating": 8.6,
-      "poster": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_.jpg",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Fantasy"
-      ],
-      "runtime": 130,
-      "fa": "وایلدوود (فیلم)",
-      "summary": "وایلدوود (به انگلیسی: Wildwood) یک فیلم پویانمایی استاپ‌موشن آمریکایی محصول ۲۰۲۶ در ژانر فانتزی تاریک حماسی به کارگردانی تراویس نایت و نویسندگی کریس باتلر است که بر اساس رمانی به همین نام اثر کالین ملوی و کارسون الیس ساخته شده است. این انیمیشن توسط لایکا تولید شده که ششمین پویانمایی استاپ‌موشن خود را می‌سازد. در این فیلم کری مولیگان، پیتون الیزابت لی، جیکوب ترمبلی، ریچارد ئی. گرانت، آکوافینا، آماندلا استنبرگ، تام ویتس، چارلی دی، بلایث دانر، آرتور نایت، آنجلا باست و ماهرشالا علی. صداپیشگی می‌کنند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q123058740",
-        "summarySource": "wikipedia-fa",
-        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%88%D8%A7%DB%8C%D9%84%D8%AF%D9%88%D9%88%D8%AF+%28%D9%81%DB%8C%D9%84%D9%85%29&oldid=44851306"
-      }
-    },
-    {
       "id": "tt0112573",
       "type": "movie",
-      "rank": 82,
+      "rank": 81,
       "title": "Braveheart",
       "year": 1995,
       "rating": 8.3,
@@ -1721,7 +1697,7 @@
     {
       "id": "tt0082096",
       "type": "movie",
-      "rank": 83,
+      "rank": 82,
       "title": "Das Boot",
       "year": 1981,
       "rating": 8.3,
@@ -1742,7 +1718,7 @@
     {
       "id": "tt0119698",
       "type": "movie",
-      "rank": 84,
+      "rank": 83,
       "title": "Princess Mononoke",
       "year": 1997,
       "rating": 8.3,
@@ -1764,7 +1740,7 @@
     {
       "id": "tt33175825",
       "type": "movie",
-      "rank": 85,
+      "rank": 84,
       "title": "Attack on Titan: The Last Attack",
       "year": 2024,
       "rating": 8.9,
@@ -1788,7 +1764,7 @@
     {
       "id": "tt0364569",
       "type": "movie",
-      "rank": 86,
+      "rank": 85,
       "title": "Oldboy",
       "year": 2003,
       "rating": 8.3,
@@ -1811,7 +1787,7 @@
     {
       "id": "tt0057012",
       "type": "movie",
-      "rank": 87,
+      "rank": 86,
       "title": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb",
       "year": 1964,
       "rating": 8.3,
@@ -1827,6 +1803,30 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q105702"
+      }
+    },
+    {
+      "id": "tt2056785",
+      "type": "movie",
+      "rank": 87,
+      "title": "Wildwood",
+      "year": 2026,
+      "rating": 8.5,
+      "poster": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_.jpg",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "runtime": 130,
+      "fa": "وایلدوود (فیلم)",
+      "summary": "وایلدوود (به انگلیسی: Wildwood) یک فیلم پویانمایی استاپ‌موشن آمریکایی محصول ۲۰۲۶ در ژانر فانتزی تاریک حماسی به کارگردانی تراویس نایت و نویسندگی کریس باتلر است که بر اساس رمانی به همین نام اثر کالین ملوی و کارسون الیس ساخته شده است. این انیمیشن توسط لایکا تولید شده که ششمین پویانمایی استاپ‌موشن خود را می‌سازد. در این فیلم کری مولیگان، پیتون الیزابت لی، جیکوب ترمبلی، ریچارد ئی. گرانت، آکوافینا، آماندلا استنبرگ، تام ویتس، چارلی دی، بلایث دانر، آرتور نایت، آنجلا باست و ماهرشالا علی. صداپیشگی می‌کنند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q123058740",
+        "summarySource": "wikipedia-fa",
+        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%88%D8%A7%DB%8C%D9%84%D8%AF%D9%88%D9%88%D8%AF+%28%D9%81%DB%8C%D9%84%D9%85%29&oldid=44851306"
       }
     },
     {
@@ -2371,9 +2371,25 @@
       }
     },
     {
-      "id": "tt31514146",
+      "id": "tt1832382",
       "type": "movie",
       "rank": 113,
+      "title": "A Separation",
+      "year": 2011,
+      "rating": 8.3,
+      "poster": "./posters/tt1832382.jpg",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": 123,
+      "fa": "جدایی نادر از سیمین",
+      "summary": "زوجی ایرانی در برابر تصمیمی دشوار قرار می‌گیرند: مهاجرت برای آیندهٔ بهتر فرزندشان یا ماندن و مراقبت از پدری که به آلزایمر مبتلاست.",
+      "summaryLanguage": "fa"
+    },
+    {
+      "id": "tt31514146",
+      "type": "movie",
+      "rank": 114,
       "title": "I Swear",
       "year": 2025,
       "rating": 8.3,
@@ -2390,22 +2406,6 @@
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q135321335"
       }
-    },
-    {
-      "id": "tt1832382",
-      "type": "movie",
-      "rank": 114,
-      "title": "A Separation",
-      "year": 2011,
-      "rating": 8.3,
-      "poster": "./posters/tt1832382.jpg",
-      "genres": [
-        "Drama"
-      ],
-      "runtime": 123,
-      "fa": "جدایی نادر از سیمین",
-      "summary": "زوجی ایرانی در برابر تصمیمی دشوار قرار می‌گیرند: مهاجرت برای آیندهٔ بهتر فرزندشان یا ماندن و مراقبت از پدری که به آلزایمر مبتلاست.",
-      "summaryLanguage": "fa"
     },
     {
       "id": "tt0095016",
@@ -4740,30 +4740,9 @@
       }
     },
     {
-      "id": "tt0031679",
-      "type": "movie",
-      "rank": 221,
-      "title": "Mr. Smith Goes to Washington",
-      "year": 1939,
-      "rating": 8.1,
-      "poster": "./posters/tt0031679.jpg",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "runtime": 129,
-      "fa": "آقای اسمیت به واشنگتن میرود",
-      "summary": "مردی ساده‌دل به سنای آمریکا راه پیدا می‌کند؛ برنامه‌هایش خیلی زود با فساد سیاسی برخورد می‌کند، اما حاضر به عقب‌نشینی نیست.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q866120"
-      }
-    },
-    {
       "id": "tt26548265",
       "type": "movie",
-      "rank": 222,
+      "rank": 221,
       "title": "Maharaja",
       "year": 2024,
       "rating": 8.3,
@@ -4782,6 +4761,27 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt26548265/"
+      }
+    },
+    {
+      "id": "tt0031679",
+      "type": "movie",
+      "rank": 222,
+      "title": "Mr. Smith Goes to Washington",
+      "year": 1939,
+      "rating": 8.1,
+      "poster": "./posters/tt0031679.jpg",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "runtime": 129,
+      "fa": "آقای اسمیت به واشنگتن میرود",
+      "summary": "مردی ساده‌دل به سنای آمریکا راه پیدا می‌کند؛ برنامه‌هایش خیلی زود با فساد سیاسی برخورد می‌کند، اما حاضر به عقب‌نشینی نیست.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q866120"
       }
     },
     {
@@ -5350,50 +5350,48 @@
       }
     },
     {
-      "id": "tt7019842",
+      "id": "tt0019254",
       "type": "movie",
       "rank": 249,
-      "title": "96",
-      "year": 2018,
-      "rating": 8.4,
-      "poster": "https://m.media-amazon.com/images/M/MV5BZjVkNWRjOGQtNzMyNy00N2VlLTg5OTctMzNiMjU4NjA1NzBhXkEyXkFqcGc@._V1_.jpg",
+      "title": "The Passion of Joan of Arc",
+      "year": 1928,
+      "rating": 8.1,
+      "poster": "./posters/tt0019254.jpg",
       "genres": [
+        "Biography",
         "Drama",
-        "Romance"
+        "History"
       ],
-      "runtime": 158,
-      "fa": "۹۶ (فیلم)",
-      "summary": "۹۶ (به تامیلی: 96) فیلمی محصول سال ۲۰۱۸ و به کارگردانی سی. پریمکومار است. در این فیلم بازیگرانی همچون ویجی ستوپاتی، تریشا، دوادارشینی و وارشا بولامما ایفای نقش کرده‌اند.",
+      "runtime": 114,
+      "fa": "مصائب ژاندارک",
+      "summary": "ژاندارک در سال ۱۴۳۱ در دادگاهی مذهبی محاکمه می‌شود. قاضی‌ها از او می‌خواهند حرفش را دربارهٔ دریافت پیام‌های الهی پس بگیرد.",
       "summaryLanguage": "fa",
       "localization": {
         "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q30597974",
-        "summarySource": "wikipedia-fa",
-        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%DB%B9%DB%B6+%28%D9%81%DB%8C%D9%84%D9%85%29&oldid=43504139"
+        "faUrl": "https://www.wikidata.org/entity/Q51520"
       }
     },
     {
-      "id": "tt1954470",
+      "id": "tt21626284",
       "type": "movie",
       "rank": 250,
-      "title": "Gangs of Wasseypur",
-      "year": 2012,
-      "rating": 8.2,
-      "poster": "./posters/tt1954470.jpg",
+      "title": "Lost Ladies",
+      "year": 2023,
+      "rating": 8.3,
+      "poster": "https://m.media-amazon.com/images/M/MV5BZGI5NzVmNDktZWY2Ni00ZGMwLTlhMzctNzJhYTgzZmQ2ZjNjXkEyXkFqcGc@._V1_.jpg",
       "genres": [
-        "Action",
         "Comedy",
-        "Crime",
-        "Drama",
-        "Thriller"
+        "Drama"
       ],
-      "runtime": 321,
-      "fa": "گنگ‌های پلیس، که توسط خبرچینان بی‌شمار هدایت می‌شدند،.",
-      "summary": "درگیری سلطان و شاهد خان به اخراج خان از واسپور می‌انجامد و دشمنی خونینی را شعله‌ور می‌کند که سه نسل ادامه می‌یابد.",
+      "runtime": 122,
+      "fa": "لااپاتا خانمها",
+      "summary": "لااپاتا خانم‌ها (به انگلیسی: Laapataa Ladies) که خانم‌های گمشده نیز شناخته می‌شود. یک فیلم کمدی-درام به کارگردانی کیران رائو محصول ۲۰۲۴ است. و تولید شده توسط رائو، عامر خان و جیوتی دشپنده. با بازی نیتانشی گوئل، پراتیبا رانتا، اسپارش شریواستاو، چهایا کادام و راوی کیشان می‌گوید. داستان دو عروس جوان که در حین قطار سواری به خانه شوهرشان رد و بدل می‌شوند.",
       "summaryLanguage": "fa",
       "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt1954470/"
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q124714626",
+        "summarySource": "wikipedia-fa",
+        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%84%D8%A7%D8%A7%D9%BE%D8%A7%D8%AA%D8%A7+%D8%AE%D8%A7%D9%86%D9%85%E2%80%8C%D9%87%D8%A7&oldid=44210686"
       }
     },
     {
@@ -5870,9 +5868,26 @@
       "summaryLanguage": "fa"
     },
     {
-      "id": "tt1475582",
+      "id": "tt3032476",
       "type": "tv",
       "rank": 23,
+      "title": "Better Call Saul",
+      "year": 2015,
+      "rating": 9,
+      "poster": "./posters/tt3032476.jpg",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "runtime": 45,
+      "fa": "بهتره با ساول تماس بگیری",
+      "summary": "داستان جیمی مک‌گیل، وکیلی که برای پیدا کردن جایگاهش تلاش می‌کند و رفته‌رفته به ساول گودمن تبدیل می‌شود.",
+      "summaryLanguage": "fa"
+    },
+    {
+      "id": "tt1475582",
+      "type": "tv",
+      "rank": 24,
       "title": "Sherlock",
       "year": 2010,
       "rating": 9,
@@ -5886,23 +5901,6 @@
       "runtime": 90,
       "fa": "شرلوک",
       "summary": "شرلوک هولمز و دکتر واتسن در لندن امروزی، با روش‌های غیرمعمول شرلوک پرونده‌های جنایی را حل می‌کنند.",
-      "summaryLanguage": "fa"
-    },
-    {
-      "id": "tt3032476",
-      "type": "tv",
-      "rank": 24,
-      "title": "Better Call Saul",
-      "year": 2015,
-      "rating": 9,
-      "poster": "./posters/tt3032476.jpg",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "runtime": 45,
-      "fa": "بهتره با ساول تماس بگیری",
-      "summary": "داستان جیمی مک‌گیل، وکیلی که برای پیدا کردن جایگاهش تلاش می‌کند و رفته‌رفته به ساول گودمن تبدیل می‌شود.",
       "summaryLanguage": "fa"
     },
     {
@@ -6760,30 +6758,9 @@
       }
     },
     {
-      "id": "tt7660850",
-      "type": "tv",
-      "rank": 64,
-      "title": "Succession",
-      "year": 2018,
-      "rating": 8.8,
-      "poster": "./posters/tt7660850.jpg",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "runtime": 60,
-      "fa": "وراثت",
-      "summary": "اعضای یک خانوادهٔ ثروتمند که صاحب امپراتوری رسانه‌ای بزرگی هستند، برای قدرت و جانشینی پدرشان با هم رقابت می‌کنند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q30599007"
-      }
-    },
-    {
       "id": "tt12004706",
       "type": "tv",
-      "rank": 65,
+      "rank": 64,
       "title": "Panchayat",
       "year": 2020,
       "rating": 9,
@@ -6799,6 +6776,27 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt12004706/"
+      }
+    },
+    {
+      "id": "tt7660850",
+      "type": "tv",
+      "rank": 65,
+      "title": "Succession",
+      "year": 2018,
+      "rating": 8.8,
+      "poster": "./posters/tt7660850.jpg",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "runtime": 60,
+      "fa": "وراثت",
+      "summary": "اعضای یک خانوادهٔ ثروتمند که صاحب امپراتوری رسانه‌ای بزرگی هستند، برای قدرت و جانشینی پدرشان با هم رقابت می‌کنند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q30599007"
       }
     },
     {
@@ -7993,31 +7991,9 @@
       }
     },
     {
-      "id": "tt0086661",
-      "type": "tv",
-      "rank": 119,
-      "title": "The Adventures of Sherlock Holmes",
-      "year": 1984,
-      "rating": 8.7,
-      "poster": "./posters/tt0086661.jpg",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "runtime": 60,
-      "fa": "ماجراهای شرلوک هلمز",
-      "summary": "شرلوک هولمز و دکتر واتسون مجموعه‌ای از معماها و پرونده‌های دشوار را با مشاهده و استدلال حل می‌کنند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q387306"
-      }
-    },
-    {
       "id": "tt0268093",
       "type": "tv",
-      "rank": 120,
+      "rank": 119,
       "title": "Ramayan",
       "year": 1987,
       "rating": 9,
@@ -8037,6 +8013,28 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt0268093/"
+      }
+    },
+    {
+      "id": "tt0086661",
+      "type": "tv",
+      "rank": 120,
+      "title": "The Adventures of Sherlock Holmes",
+      "year": 1984,
+      "rating": 8.7,
+      "poster": "./posters/tt0086661.jpg",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "runtime": 60,
+      "fa": "ماجراهای شرلوک هلمز",
+      "summary": "شرلوک هولمز و دکتر واتسون مجموعه‌ای از معماها و پرونده‌های دشوار را با مشاهده و استدلال حل می‌کنند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q387306"
       }
     },
     {
@@ -8284,29 +8282,9 @@
       }
     },
     {
-      "id": "tt0111958",
-      "type": "tv",
-      "rank": 132,
-      "title": "Father Ted",
-      "year": 1995,
-      "rating": 8.6,
-      "poster": "./posters/tt0111958.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 25,
-      "fa": "پدر تد",
-      "summary": "سه کشیش نامتعارف و خدمتکارشان در جزیرهٔ کراگی زندگی می‌کنند؛ جایی که برخلاف ظاهرش، چندان آرام و بی‌دردسر نیست.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt0111958/"
-      }
-    },
-    {
       "id": "tt14392248",
       "type": "tv",
-      "rank": 133,
+      "rank": 132,
       "title": "Aspirants",
       "year": 2021,
       "rating": 9.1,
@@ -8321,6 +8299,26 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt14392248/"
+      }
+    },
+    {
+      "id": "tt0111958",
+      "type": "tv",
+      "rank": 133,
+      "title": "Father Ted",
+      "year": 1995,
+      "rating": 8.6,
+      "poster": "./posters/tt0111958.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 25,
+      "fa": "پدر تد",
+      "summary": "سه کشیش نامتعارف و خدمتکارشان در جزیرهٔ کراگی زندگی می‌کنند؛ جایی که برخلاف ظاهرش، چندان آرام و بی‌دردسر نیست.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt0111958/"
       }
     },
     {
@@ -9292,31 +9290,9 @@
       }
     },
     {
-      "id": "tt1486217",
-      "type": "tv",
-      "rank": 179,
-      "title": "Archer",
-      "year": 2009,
-      "rating": 8.6,
-      "poster": "./posters/tt1486217.jpg",
-      "genres": [
-        "Animation",
-        "Action",
-        "Comedy"
-      ],
-      "runtime": 22,
-      "fa": "آرچر",
-      "summary": "مأموران یک سازمان جاسوسی باید عملیات مخفی انجام دهند، اما دعواها، روابط شخصی و رفتارهای عجیبشان معمولاً خودِ مأموریت را به دردسر می‌اندازد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q632670"
-      }
-    },
-    {
       "id": "tt8595766",
       "type": "tv",
-      "rank": 180,
+      "rank": 179,
       "title": "Yeh Meri Family",
       "year": 2018,
       "rating": 8.9,
@@ -9335,6 +9311,28 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt8595766/"
+      }
+    },
+    {
+      "id": "tt1486217",
+      "type": "tv",
+      "rank": 180,
+      "title": "Archer",
+      "year": 2009,
+      "rating": 8.6,
+      "poster": "./posters/tt1486217.jpg",
+      "genres": [
+        "Animation",
+        "Action",
+        "Comedy"
+      ],
+      "runtime": 22,
+      "fa": "آرچر",
+      "summary": "مأموران یک سازمان جاسوسی باید عملیات مخفی انجام دهند، اما دعواها، روابط شخصی و رفتارهای عجیبشان معمولاً خودِ مأموریت را به دردسر می‌اندازد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q632670"
       }
     },
     {
@@ -10530,9 +10528,29 @@
       }
     },
     {
-      "id": "tt1190634",
+      "id": "tt0075537",
       "type": "tv",
       "rank": 234,
+      "title": "Mind Your Language",
+      "year": 1977,
+      "rating": 8.6,
+      "poster": "./posters/tt0075537.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 30,
+      "fa": "حواست به حرفات باشه",
+      "summary": "جرمی براون به گروهی از مهاجران انگلیسی یاد می‌دهد. تفاوت زبان‌ها و فرهنگ‌های شاگردان، کلاس او را پر از سوءتفاهم و اتفاق‌های خنده‌دار می‌کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q2512029"
+      }
+    },
+    {
+      "id": "tt1190634",
+      "type": "tv",
+      "rank": 235,
       "title": "The Boys",
       "year": 2019,
       "rating": 8.5,
@@ -10555,7 +10573,7 @@
     {
       "id": "tt7278862",
       "type": "tv",
-      "rank": 235,
+      "rank": 236,
       "title": "My Brilliant Friend",
       "year": 2018,
       "rating": 8.6,
@@ -10570,26 +10588,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q56411652"
-      }
-    },
-    {
-      "id": "tt0075537",
-      "type": "tv",
-      "rank": 236,
-      "title": "Mind Your Language",
-      "year": 1977,
-      "rating": 8.6,
-      "poster": "./posters/tt0075537.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 30,
-      "fa": "حواست به حرفات باشه",
-      "summary": "جرمی براون به گروهی از مهاجران انگلیسی یاد می‌دهد. تفاوت زبان‌ها و فرهنگ‌های شاگردان، کلاس او را پر از سوءتفاهم و اتفاق‌های خنده‌دار می‌کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q2512029"
       }
     },
     {
@@ -10833,9 +10831,32 @@
       }
     },
     {
-      "id": "tt0310455",
+      "id": "tt12074628",
       "type": "tv",
       "rank": 248,
+      "title": "Smiling Friends",
+      "year": 2020,
+      "rating": 8.5,
+      "poster": "./posters/tt12074628.jpg",
+      "genres": [
+        "Animation",
+        "Short",
+        "Comedy",
+        "Fantasy"
+      ],
+      "runtime": 12,
+      "fa": "اسمایلینگ فرندز",
+      "summary": "کارکنان یک شرکت کوچک وظیفه دارند آدم‌ها را خوشحال کنند؛ اما هر مشتری آن‌ها را وارد ماجرایی عجیب و گاهی خطرناک می‌کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q107087854"
+      }
+    },
+    {
+      "id": "tt0310455",
+      "type": "tv",
+      "rank": 249,
       "title": "Foyle's War",
       "year": 2002,
       "rating": 8.6,
@@ -10855,29 +10876,6 @@
         "faUrl": "https://www.wikidata.org/entity/Q2377188",
         "summarySource": "wikipedia-fa",
         "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D8%A8%D8%A7%D8%B2%D8%B1%D8%B3+%D9%81%D9%88%DB%8C%D9%84&oldid=40508712"
-      }
-    },
-    {
-      "id": "tt12074628",
-      "type": "tv",
-      "rank": 249,
-      "title": "Smiling Friends",
-      "year": 2020,
-      "rating": 8.5,
-      "poster": "./posters/tt12074628.jpg",
-      "genres": [
-        "Animation",
-        "Short",
-        "Comedy",
-        "Fantasy"
-      ],
-      "runtime": 12,
-      "fa": "اسمایلینگ فرندز",
-      "summary": "کارکنان یک شرکت کوچک وظیفه دارند آدم‌ها را خوشحال کنند؛ اما هر مشتری آن‌ها را وارد ماجرایی عجیب و گاهی خطرناک می‌کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q107087854"
       }
     },
     {
@@ -11147,47 +11145,6 @@
       "summaryLanguage": "fa"
     },
     {
-      "id": "tt21626284",
-      "type": "movie",
-      "rank": null,
-      "title": "Lost Ladies",
-      "year": 2023,
-      "rating": 8.3,
-      "poster": "https://m.media-amazon.com/images/M/MV5BZGI5NzVmNDktZWY2Ni00ZGMwLTlhMzctNzJhYTgzZmQ2ZjNjXkEyXkFqcGc@._V1_.jpg",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "runtime": 122,
-      "fa": "لااپاتا خانمها",
-      "summary": "لااپاتا خانم‌ها (به انگلیسی: Laapataa Ladies) که خانم‌های گمشده نیز شناخته می‌شود. یک فیلم کمدی-درام به کارگردانی کیران رائو محصول ۲۰۲۴ است. و تولید شده توسط رائو، عامر خان و جیوتی دشپنده. با بازی نیتانشی گوئل، پراتیبا رانتا، اسپارش شریواستاو، چهایا کادام و راوی کیشان می‌گوید. داستان دو عروس جوان که در حین قطار سواری به خانه شوهرشان رد و بدل می‌شوند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q124714626",
-        "summarySource": "wikipedia-fa",
-        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%84%D8%A7%D8%A7%D9%BE%D8%A7%D8%AA%D8%A7+%D8%AE%D8%A7%D9%86%D9%85%E2%80%8C%D9%87%D8%A7&oldid=44210686"
-      }
-    },
-    {
-      "id": "tt0019254",
-      "type": "movie",
-      "rank": null,
-      "title": "The Passion of Joan of Arc",
-      "year": 1928,
-      "rating": 8.1,
-      "poster": "./posters/tt0019254.jpg",
-      "genres": [
-        "Biography",
-        "Drama",
-        "History"
-      ],
-      "runtime": 114,
-      "fa": "",
-      "summary": "ژاندارک در سال ۱۴۳۱ در دادگاهی مذهبی محاکمه می‌شود. قاضی‌ها از او می‌خواهند حرفش را دربارهٔ دریافت پیام‌های الهی پس بگیرد.",
-      "summaryLanguage": "fa"
-    },
-    {
       "id": "tt2575988",
       "type": "tv",
       "rank": null,
@@ -11206,6 +11163,47 @@
         "دره سیلیکون",
         "درهٔ سیلیکون"
       ]
+    },
+    {
+      "id": "tt7019842",
+      "type": "movie",
+      "rank": null,
+      "title": "96",
+      "year": 2018,
+      "rating": 8.4,
+      "poster": "https://m.media-amazon.com/images/M/MV5BZjVkNWRjOGQtNzMyNy00N2VlLTg5OTctMzNiMjU4NjA1NzBhXkEyXkFqcGc@._V1_.jpg",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "runtime": 158,
+      "fa": "۹۶ (فیلم)",
+      "summary": "۹۶ (به تامیلی: 96) فیلمی محصول سال ۲۰۱۸ و به کارگردانی سی. پریمکومار است. در این فیلم بازیگرانی همچون ویجی ستوپاتی، تریشا، دوادارشینی و وارشا بولامما ایفای نقش کرده‌اند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q30597974",
+        "summarySource": "wikipedia-fa",
+        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%DB%B9%DB%B6+%28%D9%81%DB%8C%D9%84%D9%85%29&oldid=43504139"
+      }
+    },
+    {
+      "id": "tt1954470",
+      "type": "movie",
+      "rank": null,
+      "title": "Gangs of Wasseypur",
+      "year": 2012,
+      "rating": 8.2,
+      "poster": "./posters/tt1954470.jpg",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "runtime": 321,
+      "fa": "",
+      "summary": "درگیری سلطان و شاهد خان به اخراج خان از واسپور می‌انجامد و دشمنی خونینی را شعله‌ور می‌کند که سه نسل ادامه می‌یابد.",
+      "summaryLanguage": "fa"
     }
   ]
 }
