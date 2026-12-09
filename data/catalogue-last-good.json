@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": "f306e67d630ce68f74dcecc727364c40c8e15512e8501412e4ef2e0e21d59969",
+  "version": "d03fc2067e6e3a2ad85fdec8e6468a82a609efb9db316b9f1b5918bb7b4ab5ab",
   "status": "ok",
-  "retrievedAt": "2026-12-08T21:26:54+00:00",
-  "checkedAt": "2026-12-08T21:26:54+00:00",
+  "retrievedAt": "2026-12-09T06:48:53+00:00",
+  "checkedAt": "2026-12-09T06:48:53+00:00",
   "refreshMinutes": 60,
   "source": {
     "provider": "imdb-public-chart-cache",
@@ -1674,9 +1674,33 @@
       }
     },
     {
-      "id": "tt0112573",
+      "id": "tt33175825",
       "type": "movie",
       "rank": 81,
+      "title": "Attack on Titan: The Last Attack",
+      "year": 2024,
+      "rating": 8.9,
+      "poster": "./posters/tt33175825.jpg",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Drama",
+        "Horror"
+      ],
+      "runtime": 144,
+      "fa": "حمله به تایتان: آخرین حمله",
+      "summary": "نسخهٔ سینمایی بخش پایانی «حمله به تایتان»؛ دوستان ارن برای متوقف‌کردن فاجعه‌ای که جهان را تهدید می‌کند، باید در برابر او بایستند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt33175825/"
+      }
+    },
+    {
+      "id": "tt0112573",
+      "type": "movie",
+      "rank": 82,
       "title": "Braveheart",
       "year": 1995,
       "rating": 8.3,
@@ -1697,7 +1721,7 @@
     {
       "id": "tt0082096",
       "type": "movie",
-      "rank": 82,
+      "rank": 83,
       "title": "Das Boot",
       "year": 1981,
       "rating": 8.3,
@@ -1718,7 +1742,7 @@
     {
       "id": "tt0119698",
       "type": "movie",
-      "rank": 83,
+      "rank": 84,
       "title": "Princess Mononoke",
       "year": 1997,
       "rating": 8.3,
@@ -1735,30 +1759,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q186572"
-      }
-    },
-    {
-      "id": "tt33175825",
-      "type": "movie",
-      "rank": 84,
-      "title": "Attack on Titan: The Last Attack",
-      "year": 2024,
-      "rating": 8.9,
-      "poster": "./posters/tt33175825.jpg",
-      "genres": [
-        "Animation",
-        "Action",
-        "Adventure",
-        "Drama",
-        "Horror"
-      ],
-      "runtime": 144,
-      "fa": "حمله به تایتان: آخرین حمله",
-      "summary": "نسخهٔ سینمایی بخش پایانی «حمله به تایتان»؛ دوستان ارن برای متوقف‌کردن فاجعه‌ای که جهان را تهدید می‌کند، باید در برابر او بایستند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt33175825/"
       }
     },
     {
@@ -1850,9 +1850,29 @@
       }
     },
     {
-      "id": "tt33764258",
+      "id": "tt8267604",
       "type": "movie",
       "rank": 89,
+      "title": "Capernaum",
+      "year": 2018,
+      "rating": 8.4,
+      "poster": "./posters/tt8267604.jpg",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": 126,
+      "fa": "کفرناحوم",
+      "summary": "پسربچه‌ای دوازده‌ساله که برای جرمی خشونت‌آمیز زندانی شده، از پدر و مادرش به دلیل بی‌توجهی شکایت می‌کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q51803319"
+      }
+    },
+    {
+      "id": "tt33764258",
+      "type": "movie",
+      "rank": 90,
       "title": "The Odyssey",
       "year": 2026,
       "rating": 8.3,
@@ -1870,26 +1890,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q131547207"
-      }
-    },
-    {
-      "id": "tt8267604",
-      "type": "movie",
-      "rank": 90,
-      "title": "Capernaum",
-      "year": 2018,
-      "rating": 8.4,
-      "poster": "./posters/tt8267604.jpg",
-      "genres": [
-        "Drama"
-      ],
-      "runtime": 126,
-      "fa": "کفرناحوم",
-      "summary": "پسربچه‌ای دوازده‌ساله که برای جرمی خشونت‌آمیز زندانی شده، از پدر و مادرش به دلیل بی‌توجهی شکایت می‌کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q51803319"
       }
     },
     {
@@ -5263,30 +5263,9 @@
       }
     },
     {
-      "id": "tt0092005",
-      "type": "movie",
-      "rank": 245,
-      "title": "Stand by Me",
-      "year": 1986,
-      "rating": 8.1,
-      "poster": "./posters/tt0092005.jpg",
-      "genres": [
-        "Adventure",
-        "Drama"
-      ],
-      "runtime": 89,
-      "fa": "کنار من بمان",
-      "summary": "نویسنده‌ای سفری از دوران کودکی‌اش را به یاد می‌آورد؛ زمانی که همراه دوستانش برای یافتن جسد پسری گمشده راهی شد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q494722"
-      }
-    },
-    {
       "id": "tt0032138",
       "type": "movie",
-      "rank": 246,
+      "rank": 245,
       "title": "The Wizard of Oz",
       "year": 1939,
       "rating": 8.1,
@@ -5304,6 +5283,27 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q193695"
+      }
+    },
+    {
+      "id": "tt0092005",
+      "type": "movie",
+      "rank": 246,
+      "title": "Stand by Me",
+      "year": 1986,
+      "rating": 8.1,
+      "poster": "./posters/tt0092005.jpg",
+      "genres": [
+        "Adventure",
+        "Drama"
+      ],
+      "runtime": 89,
+      "fa": "کنار من بمان",
+      "summary": "نویسنده‌ای سفری از دوران کودکی‌اش را به یاد می‌آورد؛ زمانی که همراه دوستانش برای یافتن جسد پسری گمشده راهی شد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q494722"
       }
     },
     {
@@ -5372,26 +5372,27 @@
       }
     },
     {
-      "id": "tt21626284",
+      "id": "tt1954470",
       "type": "movie",
       "rank": 250,
-      "title": "Lost Ladies",
-      "year": 2023,
-      "rating": 8.3,
-      "poster": "https://m.media-amazon.com/images/M/MV5BZGI5NzVmNDktZWY2Ni00ZGMwLTlhMzctNzJhYTgzZmQ2ZjNjXkEyXkFqcGc@._V1_.jpg",
+      "title": "Gangs of Wasseypur",
+      "year": 2012,
+      "rating": 8.2,
+      "poster": "./posters/tt1954470.jpg",
       "genres": [
+        "Action",
         "Comedy",
-        "Drama"
+        "Crime",
+        "Drama",
+        "Thriller"
       ],
-      "runtime": 122,
-      "fa": "لااپاتا خانمها",
-      "summary": "لااپاتا خانم‌ها (به انگلیسی: Laapataa Ladies) که خانم‌های گمشده نیز شناخته می‌شود. یک فیلم کمدی-درام به کارگردانی کیران رائو محصول ۲۰۲۴ است. و تولید شده توسط رائو، عامر خان و جیوتی دشپنده. با بازی نیتانشی گوئل، پراتیبا رانتا، اسپارش شریواستاو، چهایا کادام و راوی کیشان می‌گوید. داستان دو عروس جوان که در حین قطار سواری به خانه شوهرشان رد و بدل می‌شوند.",
+      "runtime": 321,
+      "fa": "گنگ‌های پلیس، که توسط خبرچینان بی‌شمار هدایت می‌شدند،.",
+      "summary": "درگیری سلطان و شاهد خان به اخراج خان از واسپور می‌انجامد و دشمنی خونینی را شعله‌ور می‌کند که سه نسل ادامه می‌یابد.",
       "summaryLanguage": "fa",
       "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q124714626",
-        "summarySource": "wikipedia-fa",
-        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%84%D8%A7%D8%A7%D9%BE%D8%A7%D8%AA%D8%A7+%D8%AE%D8%A7%D9%86%D9%85%E2%80%8C%D9%87%D8%A7&oldid=44210686"
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt1954470/"
       }
     },
     {
@@ -6391,25 +6392,9 @@
       }
     },
     {
-      "id": "tt0098904",
-      "type": "tv",
-      "rank": 47,
-      "title": "Seinfeld",
-      "year": 1989,
-      "rating": 8.8,
-      "poster": "./posters/tt0098904.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 22,
-      "fa": "ساینفلد",
-      "summary": "جری ساینفلد و سه دوستش در نیویورک، بر سر مسائل کوچک زندگی روزمره وارد بحث‌ها، سوءتفاهم‌ها و دردسرهای خنده‌دار می‌شوند.",
-      "summaryLanguage": "fa"
-    },
-    {
       "id": "tt0213338",
       "type": "tv",
-      "rank": 48,
+      "rank": 47,
       "title": "Cowboy Bebop",
       "year": 1998,
       "rating": 8.9,
@@ -6430,6 +6415,22 @@
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q101244908"
       }
+    },
+    {
+      "id": "tt0098904",
+      "type": "tv",
+      "rank": 48,
+      "title": "Seinfeld",
+      "year": 1989,
+      "rating": 8.8,
+      "poster": "./posters/tt0098904.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 22,
+      "fa": "ساینفلد",
+      "summary": "جری ساینفلد و سه دوستش در نیویورک، بر سر مسائل کوچک زندگی روزمره وارد بحث‌ها، سوءتفاهم‌ها و دردسرهای خنده‌دار می‌شوند.",
+      "summaryLanguage": "fa"
     },
     {
       "id": "tt2356777",
@@ -6603,30 +6604,9 @@
       }
     },
     {
-      "id": "tt5622316",
-      "type": "tv",
-      "rank": 57,
-      "title": "The Chosen",
-      "year": 2017,
-      "rating": 9.1,
-      "poster": "https://m.media-amazon.com/images/M/MV5BN2I3NjBhYzAtY2RkMC00ZmYwLTkzNTctYzMwODI3YzY0NDJiXkEyXkFqcGc@._V1_.jpg",
-      "genres": [
-        "Biography",
-        "Drama",
-        "History"
-      ],
-      "runtime": 60,
-      "fa": "برگزیدگان",
-      "summary": "زندگی عیسی مسیح از نگاه کسانی دنبال می‌شود که با او آشنا می‌شوند و همراهش می‌مانند؛ در سرزمینی که زیر سلطهٔ امپراتوری روم است.",
-      "summaryLanguage": "fa",
-      "aliases": [
-        "برگزیده"
-      ]
-    },
-    {
       "id": "tt7920978",
       "type": "tv",
-      "rank": 58,
+      "rank": 57,
       "title": "Persona",
       "year": 2018,
       "rating": 8.9,
@@ -6645,6 +6625,27 @@
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q52152174"
       }
+    },
+    {
+      "id": "tt5622316",
+      "type": "tv",
+      "rank": 58,
+      "title": "The Chosen",
+      "year": 2017,
+      "rating": 9.1,
+      "poster": "https://m.media-amazon.com/images/M/MV5BN2I3NjBhYzAtY2RkMC00ZmYwLTkzNTctYzMwODI3YzY0NDJiXkEyXkFqcGc@._V1_.jpg",
+      "genres": [
+        "Biography",
+        "Drama",
+        "History"
+      ],
+      "runtime": 60,
+      "fa": "برگزیدگان",
+      "summary": "زندگی عیسی مسیح از نگاه کسانی دنبال می‌شود که با او آشنا می‌شوند و همراهش می‌مانند؛ در سرزمینی که زیر سلطهٔ امپراتوری روم است.",
+      "summaryLanguage": "fa",
+      "aliases": [
+        "برگزیده"
+      ]
     },
     {
       "id": "tt0108778",
@@ -7105,30 +7106,9 @@
       }
     },
     {
-      "id": "tt0112130",
-      "type": "tv",
-      "rank": 80,
-      "title": "Pride and Prejudice",
-      "year": 1995,
-      "rating": 8.8,
-      "poster": "./posters/tt0112130.jpg",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "runtime": 50,
-      "fa": "غرور و تعصب",
-      "summary": "مادر خانوادهٔ بنت با ورود چند مرد ثروتمند به فکر ازدواج دخترانش می‌افتد. در همین حال، الیزابتِ صریح و مستقل با آقای دارسیِ مغرور آشنا می‌شود.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q855673"
-      }
-    },
-    {
       "id": "tt1831164",
       "type": "tv",
-      "rank": 81,
+      "rank": 80,
       "title": "Leyla and Mecnun",
       "year": 2011,
       "rating": 9,
@@ -7148,6 +7128,27 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt1831164/"
+      }
+    },
+    {
+      "id": "tt0112130",
+      "type": "tv",
+      "rank": 81,
+      "title": "Pride and Prejudice",
+      "year": 1995,
+      "rating": 8.8,
+      "poster": "./posters/tt0112130.jpg",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "runtime": 50,
+      "fa": "غرور و تعصب",
+      "summary": "مادر خانوادهٔ بنت با ورود چند مرد ثروتمند به فکر ازدواج دخترانش می‌افتد. در همین حال، الیزابتِ صریح و مستقل با آقای دارسیِ مغرور آشنا می‌شود.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q855673"
       }
     },
     {
@@ -7318,7 +7319,7 @@
       "rank": 89,
       "title": "My Mister",
       "year": 2018,
-      "rating": 8.9,
+      "rating": 9,
       "poster": "./posters/tt7923710.jpg",
       "genres": [
         "Drama"
@@ -7787,9 +7788,29 @@
       }
     },
     {
-      "id": "tt16026746",
+      "id": "tt0281491",
       "type": "tv",
       "rank": 110,
+      "title": "Still Game",
+      "year": 2002,
+      "rating": 8.9,
+      "poster": "./posters/tt0281491.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 29,
+      "fa": "بازی هنوز",
+      "summary": "جک و ویکتور، دو دوست بازنشسته در محله‌ای از گلاسگو، با دردسرهای سالمندی، همسایه‌ها و تغییرات دنیای امروز روبه‌رو می‌شوند و با شوخی و رفاقت، روزگار می‌گذرانند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt0281491/"
+      }
+    },
+    {
+      "id": "tt16026746",
+      "type": "tv",
+      "rank": 111,
       "title": "X-Men '97",
       "year": 2024,
       "rating": 8.7,
@@ -7808,26 +7829,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q109558622"
-      }
-    },
-    {
-      "id": "tt0281491",
-      "type": "tv",
-      "rank": 111,
-      "title": "Still Game",
-      "year": 2002,
-      "rating": 8.9,
-      "poster": "./posters/tt0281491.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 29,
-      "fa": "بازی هنوز",
-      "summary": "جک و ویکتور، دو دوست بازنشسته در محله‌ای از گلاسگو، با دردسرهای سالمندی، همسایه‌ها و تغییرات دنیای امروز روبه‌رو می‌شوند و با شوخی و رفاقت، روزگار می‌گذرانند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt0281491/"
       }
     },
     {
@@ -7943,9 +7944,32 @@
       }
     },
     {
-      "id": "tt0994314",
+      "id": "tt0481256",
       "type": "tv",
       "rank": 117,
+      "title": "Fighting Spirit",
+      "year": 2000,
+      "rating": 8.8,
+      "poster": "./posters/tt0481256.jpg",
+      "genres": [
+        "Animation",
+        "Action",
+        "Comedy",
+        "Sport"
+      ],
+      "runtime": 30,
+      "fa": "روحیه مبارزه",
+      "summary": "ایپو، نوجوانی خجالتی که دیگران آزارش می‌دهند، با کمک یک بوکسور به این ورزش علاقه‌مند می‌شود. تمرین و مسابقه به او کمک می‌کنند اعتمادبه‌نفس پیدا کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt0481256/"
+      }
+    },
+    {
+      "id": "tt0994314",
+      "type": "tv",
+      "rank": 118,
       "title": "Code Geass: Lelouch of the Rebellion",
       "year": 2006,
       "rating": 8.7,
@@ -7965,29 +7989,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q4384067"
-      }
-    },
-    {
-      "id": "tt0481256",
-      "type": "tv",
-      "rank": 118,
-      "title": "Fighting Spirit",
-      "year": 2000,
-      "rating": 8.8,
-      "poster": "./posters/tt0481256.jpg",
-      "genres": [
-        "Animation",
-        "Action",
-        "Comedy",
-        "Sport"
-      ],
-      "runtime": 30,
-      "fa": "روحیه مبارزه",
-      "summary": "ایپو، نوجوانی خجالتی که دیگران آزارش می‌دهند، با کمک یک بوکسور به این ورزش علاقه‌مند می‌شود. تمرین و مسابقه به او کمک می‌کنند اعتمادبه‌نفس پیدا کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt0481256/"
       }
     },
     {
@@ -8342,28 +8343,9 @@
       }
     },
     {
-      "id": "tt0773262",
-      "type": "tv",
-      "rank": 135,
-      "title": "Dexter",
-      "year": 2006,
-      "rating": 8.6,
-      "poster": "./posters/tt0773262.jpg",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery",
-        "Thriller"
-      ],
-      "runtime": 60,
-      "fa": "دکستر",
-      "summary": "دکستر روزها کارشناس تحلیل آثار خون در پلیس میامی است، اما شب‌ها قاتلی زنجیره‌ای می‌شود که تنها قاتلان دیگر را هدف می‌گیرد.",
-      "summaryLanguage": "fa"
-    },
-    {
       "id": "tt1795096",
       "type": "tv",
-      "rank": 136,
+      "rank": 135,
       "title": "Behzat Ç: An Ankara Detective Story",
       "year": 2010,
       "rating": 8.8,
@@ -8383,6 +8365,25 @@
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q4881030"
       }
+    },
+    {
+      "id": "tt0773262",
+      "type": "tv",
+      "rank": 136,
+      "title": "Dexter",
+      "year": 2006,
+      "rating": 8.6,
+      "poster": "./posters/tt0773262.jpg",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "runtime": 60,
+      "fa": "دکستر",
+      "summary": "دکستر روزها کارشناس تحلیل آثار خون در پلیس میامی است، اما شب‌ها قاتلی زنجیره‌ای می‌شود که تنها قاتلان دیگر را هدف می‌گیرد.",
+      "summaryLanguage": "fa"
     },
     {
       "id": "tt0106179",
@@ -8449,26 +8450,9 @@
       }
     },
     {
-      "id": "tt13991232",
-      "type": "tv",
-      "rank": 140,
-      "title": "1883",
-      "year": 2021,
-      "rating": 8.6,
-      "poster": "./posters/tt13991232.jpg",
-      "genres": [
-        "Drama",
-        "Western"
-      ],
-      "runtime": 60,
-      "fa": "",
-      "summary": "خانوادهٔ داتن در آمریکای پس از جنگ داخلی، همراه کاروانی از مهاجران راهی غرب می‌شوند؛ سفری سخت و خطرناک به امید پیدا کردن جایی برای زندگی بهتر.",
-      "summaryLanguage": "fa"
-    },
-    {
       "id": "tt30263074",
       "type": "tv",
-      "rank": 141,
+      "rank": 140,
       "title": "Sapne Vs Everyone",
       "year": 2023,
       "rating": 9.2,
@@ -8484,6 +8468,23 @@
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt30263074/"
       }
+    },
+    {
+      "id": "tt13991232",
+      "type": "tv",
+      "rank": 141,
+      "title": "1883",
+      "year": 2021,
+      "rating": 8.6,
+      "poster": "./posters/tt13991232.jpg",
+      "genres": [
+        "Drama",
+        "Western"
+      ],
+      "runtime": 60,
+      "fa": "",
+      "summary": "خانوادهٔ داتن در آمریکای پس از جنگ داخلی، همراه کاروانی از مهاجران راهی غرب می‌شوند؛ سفری سخت و خطرناک به امید پیدا کردن جایی برای زندگی بهتر.",
+      "summaryLanguage": "fa"
     },
     {
       "id": "tt3322312",
@@ -8532,9 +8533,29 @@
       }
     },
     {
-      "id": "tt0348914",
+      "id": "tt1518542",
       "type": "tv",
       "rank": 144,
+      "title": "Sarabhai V/S Sarabhai",
+      "year": 2004,
+      "rating": 8.8,
+      "poster": "./posters/tt1518542.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 30,
+      "fa": "سارابهای در مقابل سارابهای",
+      "summary": "ورود عروسی از خانواده‌ای با درآمد متوسط به یک خانوادهٔ بسیار ثروتمند در بمبئی، اختلاف سلیقه‌ها و عادت‌های آن‌ها را به ماجراهایی خنده‌دار تبدیل می‌کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt1518542/"
+      }
+    },
+    {
+      "id": "tt0348914",
+      "type": "tv",
+      "rank": 145,
       "title": "Deadwood",
       "year": 2004,
       "rating": 8.6,
@@ -8552,26 +8573,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q1050603"
-      }
-    },
-    {
-      "id": "tt1518542",
-      "type": "tv",
-      "rank": 145,
-      "title": "Sarabhai V/S Sarabhai",
-      "year": 2004,
-      "rating": 8.8,
-      "poster": "./posters/tt1518542.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 30,
-      "fa": "سارابهای در مقابل سارابهای",
-      "summary": "ورود عروسی از خانواده‌ای با درآمد متوسط به یک خانوادهٔ بسیار ثروتمند در بمبئی، اختلاف سلیقه‌ها و عادت‌های آن‌ها را به ماجراهایی خنده‌دار تبدیل می‌کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt1518542/"
       }
     },
     {
@@ -9831,9 +9832,29 @@
       }
     },
     {
-      "id": "tt35495073",
+      "id": "tt4082744",
       "type": "tv",
       "rank": 202,
+      "title": "Detectorists",
+      "year": 2014,
+      "rating": 8.6,
+      "poster": "./posters/tt4082744.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 30,
+      "fa": "آشکارسازها",
+      "summary": "دو دوست با دستگاه فلزیاب در مزرعه‌ها و دشت‌ها دنبال گنج می‌گردند؛ به امید کشفی بزرگ و فرصتی برای فاصله‌گرفتن از یکنواختی زندگی.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt4082744/"
+      }
+    },
+    {
+      "id": "tt35495073",
+      "type": "tv",
+      "rank": 203,
       "title": "Heated Rivalry",
       "year": 2025,
       "rating": 8.7,
@@ -9850,26 +9871,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q136813219"
-      }
-    },
-    {
-      "id": "tt4082744",
-      "type": "tv",
-      "rank": 203,
-      "title": "Detectorists",
-      "year": 2014,
-      "rating": 8.6,
-      "poster": "./posters/tt4082744.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 30,
-      "fa": "آشکارسازها",
-      "summary": "دو دوست با دستگاه فلزیاب در مزرعه‌ها و دشت‌ها دنبال گنج می‌گردند؛ به امید کشفی بزرگ و فرصتی برای فاصله‌گرفتن از یکنواختی زندگی.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt4082744/"
       }
     },
     {
@@ -10528,9 +10529,29 @@
       }
     },
     {
-      "id": "tt0075537",
+      "id": "tt7278862",
       "type": "tv",
       "rank": 234,
+      "title": "My Brilliant Friend",
+      "year": 2018,
+      "rating": 8.6,
+      "poster": "./posters/tt7278862.jpg",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": 60,
+      "fa": "دوست نابغه من",
+      "summary": "زنی در مرور خاطراتش، دوستی پیچیده و طولانی با هم‌کلاسی دوران کودکی‌اش در ناپل را روایت می‌کند؛ رابطه‌ای میان صمیمیت، رقابت و تلاش برای ساختن زندگی‌ای متفاوت.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q56411652"
+      }
+    },
+    {
+      "id": "tt0075537",
+      "type": "tv",
+      "rank": 235,
       "title": "Mind Your Language",
       "year": 1977,
       "rating": 8.6,
@@ -10550,7 +10571,7 @@
     {
       "id": "tt1190634",
       "type": "tv",
-      "rank": 235,
+      "rank": 236,
       "title": "The Boys",
       "year": 2019,
       "rating": 8.5,
@@ -10568,26 +10589,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q48796994"
-      }
-    },
-    {
-      "id": "tt7278862",
-      "type": "tv",
-      "rank": 236,
-      "title": "My Brilliant Friend",
-      "year": 2018,
-      "rating": 8.6,
-      "poster": "./posters/tt7278862.jpg",
-      "genres": [
-        "Drama"
-      ],
-      "runtime": 60,
-      "fa": "دوست نابغه من",
-      "summary": "زنی در مرور خاطراتش، دوستی پیچیده و طولانی با هم‌کلاسی دوران کودکی‌اش در ناپل را روایت می‌کند؛ رابطه‌ای میان صمیمیت، رقابت و تلاش برای ساختن زندگی‌ای متفاوت.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q56411652"
       }
     },
     {
@@ -11188,22 +11189,27 @@
       }
     },
     {
-      "id": "tt1954470",
+      "id": "tt21626284",
       "type": "movie",
       "rank": null,
-      "title": "Gangs of Wasseypur",
-      "year": 2012,
-      "rating": 8.2,
-      "poster": "./posters/tt1954470.jpg",
+      "title": "Lost Ladies",
+      "year": 2023,
+      "rating": 8.3,
+      "poster": "https://m.media-amazon.com/images/M/MV5BZGI5NzVmNDktZWY2Ni00ZGMwLTlhMzctNzJhYTgzZmQ2ZjNjXkEyXkFqcGc@._V1_.jpg",
       "genres": [
-        "Action",
         "Comedy",
-        "Crime"
+        "Drama"
       ],
-      "runtime": 321,
-      "fa": "",
-      "summary": "درگیری سلطان و شاهد خان به اخراج خان از واسپور می‌انجامد و دشمنی خونینی را شعله‌ور می‌کند که سه نسل ادامه می‌یابد.",
-      "summaryLanguage": "fa"
+      "runtime": 122,
+      "fa": "لااپاتا خانمها",
+      "summary": "لااپاتا خانم‌ها (به انگلیسی: Laapataa Ladies) که خانم‌های گمشده نیز شناخته می‌شود. یک فیلم کمدی-درام به کارگردانی کیران رائو محصول ۲۰۲۴ است. و تولید شده توسط رائو، عامر خان و جیوتی دشپنده. با بازی نیتانشی گوئل، پراتیبا رانتا، اسپارش شریواستاو، چهایا کادام و راوی کیشان می‌گوید. داستان دو عروس جوان که در حین قطار سواری به خانه شوهرشان رد و بدل می‌شوند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q124714626",
+        "summarySource": "wikipedia-fa",
+        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%84%D8%A7%D8%A7%D9%BE%D8%A7%D8%AA%D8%A7+%D8%AE%D8%A7%D9%86%D9%85%E2%80%8C%D9%87%D8%A7&oldid=44210686"
+      }
     }
   ]
 }
