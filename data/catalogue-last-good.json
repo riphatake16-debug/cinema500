@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": "d03fc2067e6e3a2ad85fdec8e6468a82a609efb9db316b9f1b5918bb7b4ab5ab",
+  "version": "6abbfa872eb164437ac4b4ced626f951b4e86aec95c86b6f78f5e2e1af8e8acd",
   "status": "ok",
-  "retrievedAt": "2026-12-09T06:48:53+00:00",
-  "checkedAt": "2026-12-09T06:48:53+00:00",
+  "retrievedAt": "2026-12-10T11:20:35+00:00",
+  "checkedAt": "2026-12-10T11:20:35+00:00",
   "refreshMinutes": 60,
   "source": {
     "provider": "imdb-public-chart-cache",
@@ -1806,9 +1806,29 @@
       }
     },
     {
-      "id": "tt2056785",
+      "id": "tt0169547",
       "type": "movie",
       "rank": 87,
+      "title": "American Beauty",
+      "year": 1999,
+      "rating": 8.3,
+      "poster": "./posters/tt0169547.jpg",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": 122,
+      "fa": "زیبایی آمریکایی",
+      "summary": "پدری ساکن حومهٔ شهر، پس از شیفتگی به دوست صمیمی دخترش، با بحران میانسالی روبه‌رو می‌شود.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q25139"
+      }
+    },
+    {
+      "id": "tt2056785",
+      "type": "movie",
+      "rank": 88,
       "title": "Wildwood",
       "year": 2026,
       "rating": 8.5,
@@ -1827,26 +1847,6 @@
         "faUrl": "https://www.wikidata.org/entity/Q123058740",
         "summarySource": "wikipedia-fa",
         "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%88%D8%A7%DB%8C%D9%84%D8%AF%D9%88%D9%88%D8%AF+%28%D9%81%DB%8C%D9%84%D9%85%29&oldid=44851306"
-      }
-    },
-    {
-      "id": "tt0169547",
-      "type": "movie",
-      "rank": 88,
-      "title": "American Beauty",
-      "year": 1999,
-      "rating": 8.3,
-      "poster": "./posters/tt0169547.jpg",
-      "genres": [
-        "Drama"
-      ],
-      "runtime": 122,
-      "fa": "زیبایی آمریکایی",
-      "summary": "پدری ساکن حومهٔ شهر، پس از شیفتگی به دوست صمیمی دخترش، با بحران میانسالی روبه‌رو می‌شود.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q25139"
       }
     },
     {
@@ -2513,30 +2513,9 @@
       }
     },
     {
-      "id": "tt0033467",
-      "type": "movie",
-      "rank": 120,
-      "title": "Citizen Kane",
-      "year": 1941,
-      "rating": 8.2,
-      "poster": "./posters/tt0033467.jpg",
-      "genres": [
-        "Drama",
-        "Mystery"
-      ],
-      "runtime": 119,
-      "fa": "همشهری کین",
-      "summary": "پس از مرگ چارلز فاستر کین، صاحب یک امپراتوری مطبوعاتی، خبرنگاران دنبال معنای آخرین کلمه‌ای می‌گردند که گفته است: «رزباد».",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q24815"
-      }
-    },
-    {
       "id": "tt0052357",
       "type": "movie",
-      "rank": 121,
+      "rank": 120,
       "title": "Vertigo",
       "year": 1958,
       "rating": 8.2,
@@ -2553,6 +2532,27 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q202548"
+      }
+    },
+    {
+      "id": "tt0033467",
+      "type": "movie",
+      "rank": 121,
+      "title": "Citizen Kane",
+      "year": 1941,
+      "rating": 8.2,
+      "poster": "./posters/tt0033467.jpg",
+      "genres": [
+        "Drama",
+        "Mystery"
+      ],
+      "runtime": 119,
+      "fa": "همشهری کین",
+      "summary": "پس از مرگ چارلز فاستر کین، صاحب یک امپراتوری مطبوعاتی، خبرنگاران دنبال معنای آخرین کلمه‌ای می‌گردند که گفته است: «رزباد».",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q24815"
       }
     },
     {
@@ -5372,27 +5372,26 @@
       }
     },
     {
-      "id": "tt1954470",
+      "id": "tt7019842",
       "type": "movie",
       "rank": 250,
-      "title": "Gangs of Wasseypur",
-      "year": 2012,
-      "rating": 8.2,
-      "poster": "./posters/tt1954470.jpg",
+      "title": "96",
+      "year": 2018,
+      "rating": 8.4,
+      "poster": "https://m.media-amazon.com/images/M/MV5BZjVkNWRjOGQtNzMyNy00N2VlLTg5OTctMzNiMjU4NjA1NzBhXkEyXkFqcGc@._V1_.jpg",
       "genres": [
-        "Action",
-        "Comedy",
-        "Crime",
         "Drama",
-        "Thriller"
+        "Romance"
       ],
-      "runtime": 321,
-      "fa": "گنگ‌های پلیس، که توسط خبرچینان بی‌شمار هدایت می‌شدند،.",
-      "summary": "درگیری سلطان و شاهد خان به اخراج خان از واسپور می‌انجامد و دشمنی خونینی را شعله‌ور می‌کند که سه نسل ادامه می‌یابد.",
+      "runtime": 158,
+      "fa": "۹۶ (فیلم)",
+      "summary": "۹۶ (به تامیلی: 96) فیلمی محصول سال ۲۰۱۸ و به کارگردانی سی. پریمکومار است. در این فیلم بازیگرانی همچون ویجی ستوپاتی، تریشا، دوادارشینی و وارشا بولامما ایفای نقش کرده‌اند.",
       "summaryLanguage": "fa",
       "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt1954470/"
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q30597974",
+        "summarySource": "wikipedia-fa",
+        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%DB%B9%DB%B6+%28%D9%81%DB%8C%D9%84%D9%85%29&oldid=43504139"
       }
     },
     {
@@ -6392,9 +6391,25 @@
       }
     },
     {
-      "id": "tt0213338",
+      "id": "tt0098904",
       "type": "tv",
       "rank": 47,
+      "title": "Seinfeld",
+      "year": 1989,
+      "rating": 8.8,
+      "poster": "./posters/tt0098904.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 22,
+      "fa": "ساینفلد",
+      "summary": "جری ساینفلد و سه دوستش در نیویورک، بر سر مسائل کوچک زندگی روزمره وارد بحث‌ها، سوءتفاهم‌ها و دردسرهای خنده‌دار می‌شوند.",
+      "summaryLanguage": "fa"
+    },
+    {
+      "id": "tt0213338",
+      "type": "tv",
+      "rank": 48,
       "title": "Cowboy Bebop",
       "year": 1998,
       "rating": 8.9,
@@ -6415,22 +6430,6 @@
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q101244908"
       }
-    },
-    {
-      "id": "tt0098904",
-      "type": "tv",
-      "rank": 48,
-      "title": "Seinfeld",
-      "year": 1989,
-      "rating": 8.8,
-      "poster": "./posters/tt0098904.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 22,
-      "fa": "ساینفلد",
-      "summary": "جری ساینفلد و سه دوستش در نیویورک، بر سر مسائل کوچک زندگی روزمره وارد بحث‌ها، سوءتفاهم‌ها و دردسرهای خنده‌دار می‌شوند.",
-      "summaryLanguage": "fa"
     },
     {
       "id": "tt2356777",
@@ -6604,9 +6603,30 @@
       }
     },
     {
-      "id": "tt7920978",
+      "id": "tt5622316",
       "type": "tv",
       "rank": 57,
+      "title": "The Chosen",
+      "year": 2017,
+      "rating": 9.1,
+      "poster": "https://m.media-amazon.com/images/M/MV5BN2I3NjBhYzAtY2RkMC00ZmYwLTkzNTctYzMwODI3YzY0NDJiXkEyXkFqcGc@._V1_.jpg",
+      "genres": [
+        "Biography",
+        "Drama",
+        "History"
+      ],
+      "runtime": 60,
+      "fa": "برگزیدگان",
+      "summary": "زندگی عیسی مسیح از نگاه کسانی دنبال می‌شود که با او آشنا می‌شوند و همراهش می‌مانند؛ در سرزمینی که زیر سلطهٔ امپراتوری روم است.",
+      "summaryLanguage": "fa",
+      "aliases": [
+        "برگزیده"
+      ]
+    },
+    {
+      "id": "tt7920978",
+      "type": "tv",
+      "rank": 58,
       "title": "Persona",
       "year": 2018,
       "rating": 8.9,
@@ -6625,27 +6645,6 @@
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q52152174"
       }
-    },
-    {
-      "id": "tt5622316",
-      "type": "tv",
-      "rank": 58,
-      "title": "The Chosen",
-      "year": 2017,
-      "rating": 9.1,
-      "poster": "https://m.media-amazon.com/images/M/MV5BN2I3NjBhYzAtY2RkMC00ZmYwLTkzNTctYzMwODI3YzY0NDJiXkEyXkFqcGc@._V1_.jpg",
-      "genres": [
-        "Biography",
-        "Drama",
-        "History"
-      ],
-      "runtime": 60,
-      "fa": "برگزیدگان",
-      "summary": "زندگی عیسی مسیح از نگاه کسانی دنبال می‌شود که با او آشنا می‌شوند و همراهش می‌مانند؛ در سرزمینی که زیر سلطهٔ امپراتوری روم است.",
-      "summaryLanguage": "fa",
-      "aliases": [
-        "برگزیده"
-      ]
     },
     {
       "id": "tt0108778",
@@ -6736,9 +6735,30 @@
       }
     },
     {
-      "id": "tt14986406",
+      "id": "tt12004706",
       "type": "tv",
       "rank": 63,
+      "title": "Panchayat",
+      "year": 2020,
+      "rating": 9,
+      "poster": "./posters/tt12004706.jpg",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "runtime": null,
+      "fa": "پنچایات",
+      "summary": "آبیشک، فارغ‌التحصیل مهندسی، به دلیل نداشتن گزینهٔ شغلی بهتر، منشی شورای محلی روستایی دورافتاده در اوتار پرادش می‌شود.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt12004706/"
+      }
+    },
+    {
+      "id": "tt14986406",
+      "type": "tv",
+      "rank": 64,
       "title": "Bleach: Thousand-Year Blood War",
       "year": 2022,
       "rating": 9,
@@ -6756,27 +6776,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q112631839"
-      }
-    },
-    {
-      "id": "tt12004706",
-      "type": "tv",
-      "rank": 64,
-      "title": "Panchayat",
-      "year": 2020,
-      "rating": 9,
-      "poster": "./posters/tt12004706.jpg",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "runtime": null,
-      "fa": "پنچایات",
-      "summary": "آبیشک، فارغ‌التحصیل مهندسی، به دلیل نداشتن گزینهٔ شغلی بهتر، منشی شورای محلی روستایی دورافتاده در اوتار پرادش می‌شود.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt12004706/"
       }
     },
     {
@@ -7319,7 +7318,7 @@
       "rank": 89,
       "title": "My Mister",
       "year": 2018,
-      "rating": 9,
+      "rating": 8.9,
       "poster": "./posters/tt7923710.jpg",
       "genres": [
         "Drama"
@@ -7449,30 +7448,9 @@
       }
     },
     {
-      "id": "tt10986410",
-      "type": "tv",
-      "rank": 95,
-      "title": "Ted Lasso",
-      "year": 2020,
-      "rating": 8.7,
-      "poster": "./posters/tt10986410.jpg",
-      "genres": [
-        "Comedy",
-        "Sport"
-      ],
-      "runtime": 30,
-      "fa": "تد لسو",
-      "summary": "تد لاسو، مربی فوتبال آمریکایی، برای مربیگری یک تیم فوتبال در انگلستان استخدام می‌شود. او این ورزش را خوب نمی‌شناسد، اما تلاش می‌کند اعتماد بازیکنان و هواداران را به دست بیاورد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q96407897"
-      }
-    },
-    {
       "id": "tt5753856",
       "type": "tv",
-      "rank": 96,
+      "rank": 95,
       "title": "Dark",
       "year": 2017,
       "rating": 8.7,
@@ -7494,32 +7472,30 @@
       ]
     },
     {
-      "id": "tt0384766",
+      "id": "tt10986410",
       "type": "tv",
-      "rank": 97,
-      "title": "Rome",
-      "year": 2005,
+      "rank": 96,
+      "title": "Ted Lasso",
+      "year": 2020,
       "rating": 8.7,
-      "poster": "./posters/tt0384766.jpg",
+      "poster": "./posters/tt10986410.jpg",
       "genres": [
-        "Action",
-        "Drama",
-        "Romance",
-        "War"
+        "Comedy",
+        "Sport"
       ],
-      "runtime": 60,
-      "fa": "روم",
-      "summary": "در آخرین روزهای جمهوری روم، زندگی چهره‌های قدرتمند و مردم عادی به هم گره می‌خورد و همه تحت تأثیر رقابت‌های سیاسی و جنگ قرار می‌گیرند.",
+      "runtime": 30,
+      "fa": "تد لسو",
+      "summary": "تد لاسو، مربی فوتبال آمریکایی، برای مربیگری یک تیم فوتبال در انگلستان استخدام می‌شود. او این ورزش را خوب نمی‌شناسد، اما تلاش می‌کند اعتماد بازیکنان و هواداران را به دست بیاورد.",
       "summaryLanguage": "fa",
       "localization": {
         "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q209878"
+        "faUrl": "https://www.wikidata.org/entity/Q96407897"
       }
     },
     {
       "id": "tt0988824",
       "type": "tv",
-      "rank": 98,
+      "rank": 97,
       "title": "Naruto: Shippuden",
       "year": 2007,
       "rating": 8.7,
@@ -7539,6 +7515,29 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt0988824/"
+      }
+    },
+    {
+      "id": "tt0384766",
+      "type": "tv",
+      "rank": 98,
+      "title": "Rome",
+      "year": 2005,
+      "rating": 8.7,
+      "poster": "./posters/tt0384766.jpg",
+      "genres": [
+        "Action",
+        "Drama",
+        "Romance",
+        "War"
+      ],
+      "runtime": 60,
+      "fa": "روم",
+      "summary": "در آخرین روزهای جمهوری روم، زندگی چهره‌های قدرتمند و مردم عادی به هم گره می‌خورد و همه تحت تأثیر رقابت‌های سیاسی و جنگ قرار می‌گیرند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q209878"
       }
     },
     {
@@ -8450,9 +8449,26 @@
       }
     },
     {
-      "id": "tt30263074",
+      "id": "tt13991232",
       "type": "tv",
       "rank": 140,
+      "title": "1883",
+      "year": 2021,
+      "rating": 8.6,
+      "poster": "./posters/tt13991232.jpg",
+      "genres": [
+        "Drama",
+        "Western"
+      ],
+      "runtime": 60,
+      "fa": "",
+      "summary": "خانوادهٔ داتن در آمریکای پس از جنگ داخلی، همراه کاروانی از مهاجران راهی غرب می‌شوند؛ سفری سخت و خطرناک به امید پیدا کردن جایی برای زندگی بهتر.",
+      "summaryLanguage": "fa"
+    },
+    {
+      "id": "tt30263074",
+      "type": "tv",
+      "rank": 141,
       "title": "Sapne Vs Everyone",
       "year": 2023,
       "rating": 9.2,
@@ -8468,23 +8484,6 @@
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt30263074/"
       }
-    },
-    {
-      "id": "tt13991232",
-      "type": "tv",
-      "rank": 141,
-      "title": "1883",
-      "year": 2021,
-      "rating": 8.6,
-      "poster": "./posters/tt13991232.jpg",
-      "genres": [
-        "Drama",
-        "Western"
-      ],
-      "runtime": 60,
-      "fa": "",
-      "summary": "خانوادهٔ داتن در آمریکای پس از جنگ داخلی، همراه کاروانی از مهاجران راهی غرب می‌شوند؛ سفری سخت و خطرناک به امید پیدا کردن جایی برای زندگی بهتر.",
-      "summaryLanguage": "fa"
     },
     {
       "id": "tt3322312",
@@ -8816,9 +8815,30 @@
       }
     },
     {
-      "id": "tt9253284",
+      "id": "tt0229889",
       "type": "tv",
       "rank": 157,
+      "title": "El Chavo",
+      "year": 1972,
+      "rating": 8.7,
+      "poster": "./posters/tt0229889.jpg",
+      "genres": [
+        "Comedy",
+        "Family"
+      ],
+      "runtime": 30,
+      "fa": "کودک هشت",
+      "summary": "ماجراهای پسربچه‌ای فقیر، بی‌خانمان و دست‌وپاچلفتی و دوستانش در محله‌ای ساده روایت می‌شود.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q1323981"
+      }
+    },
+    {
+      "id": "tt9253284",
+      "type": "tv",
+      "rank": 158,
       "title": "Andor",
       "year": 2022,
       "rating": 8.6,
@@ -8837,27 +8857,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q60462338"
-      }
-    },
-    {
-      "id": "tt0229889",
-      "type": "tv",
-      "rank": 158,
-      "title": "El Chavo",
-      "year": 1972,
-      "rating": 8.7,
-      "poster": "./posters/tt0229889.jpg",
-      "genres": [
-        "Comedy",
-        "Family"
-      ],
-      "runtime": 30,
-      "fa": "کودک هشت",
-      "summary": "ماجراهای پسربچه‌ای فقیر، بی‌خانمان و دست‌وپاچلفتی و دوستانش در محله‌ای ساده روایت می‌شود.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q1323981"
       }
     },
     {
@@ -8907,29 +8906,9 @@
       }
     },
     {
-      "id": "tt0080306",
-      "type": "tv",
-      "rank": 161,
-      "title": "Yes Minister",
-      "year": 1980,
-      "rating": 8.6,
-      "poster": "./posters/tt0080306.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 30,
-      "fa": "بله آقای وزیر",
-      "summary": "جیمز هکر وزیر می‌شود و فکر می‌کند می‌تواند تغییرهای بزرگی ایجاد کند. اما خیلی زود می‌فهمد پیش‌بردن تصمیم‌هایش در میان سیاست‌مداران و کارمندان دولت چقدر سخت است.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q732383"
-      }
-    },
-    {
       "id": "tt13111040",
       "type": "tv",
-      "rank": 162,
+      "rank": 161,
       "title": "The Offer",
       "year": 2022,
       "rating": 8.6,
@@ -8946,6 +8925,26 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q107740038"
+      }
+    },
+    {
+      "id": "tt0080306",
+      "type": "tv",
+      "rank": 162,
+      "title": "Yes Minister",
+      "year": 1980,
+      "rating": 8.6,
+      "poster": "./posters/tt0080306.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 30,
+      "fa": "بله آقای وزیر",
+      "summary": "جیمز هکر وزیر می‌شود و فکر می‌کند می‌تواند تغییرهای بزرگی ایجاد کند. اما خیلی زود می‌فهمد پیش‌بردن تصمیم‌هایش در میان سیاست‌مداران و کارمندان دولت چقدر سخت است.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q732383"
       }
     },
     {
@@ -9664,29 +9663,9 @@
       }
     },
     {
-      "id": "tt0086831",
-      "type": "tv",
-      "rank": 195,
-      "title": "Yes, Prime Minister",
-      "year": 1986,
-      "rating": 8.6,
-      "poster": "./posters/tt0086831.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 30,
-      "fa": "بله، نخست وزیر.",
-      "summary": "جیمز هکر حالا نخست‌وزیر بریتانیاست، اما رسیدن به این مقام به معنی خلاص‌شدن از بازی‌های سیاسی و مانع‌تراشی اطرافیان نیست.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt0086831/"
-      }
-    },
-    {
       "id": "tt7908628",
       "type": "tv",
-      "rank": 196,
+      "rank": 195,
       "title": "What We Do in the Shadows",
       "year": 2019,
       "rating": 8.5,
@@ -9703,6 +9682,26 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q55637582"
+      }
+    },
+    {
+      "id": "tt0086831",
+      "type": "tv",
+      "rank": 196,
+      "title": "Yes, Prime Minister",
+      "year": 1986,
+      "rating": 8.6,
+      "poster": "./posters/tt0086831.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 30,
+      "fa": "بله، نخست وزیر.",
+      "summary": "جیمز هکر حالا نخست‌وزیر بریتانیاست، اما رسیدن به این مقام به معنی خلاص‌شدن از بازی‌های سیاسی و مانع‌تراشی اطرافیان نیست.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt0086831/"
       }
     },
     {
@@ -10357,9 +10356,29 @@
       }
     },
     {
-      "id": "tt0988818",
+      "id": "tt0187664",
       "type": "tv",
       "rank": 226,
+      "title": "Spaced",
+      "year": 1999,
+      "rating": 8.5,
+      "poster": "./posters/tt0187664.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 25,
+      "fa": "فاصله",
+      "summary": "تیم و دیزی، دو دوست بیست‌وچندساله در شمال لندن، برای اجارهٔ تنها آپارتمانی که توان پرداختش را دارند، باید وانمود کنند زوج هستند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt0187664/"
+      }
+    },
+    {
+      "id": "tt0988818",
+      "type": "tv",
+      "rank": 227,
       "title": "Gintama",
       "year": 2005,
       "rating": 8.7,
@@ -10377,26 +10396,6 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt0988818/"
-      }
-    },
-    {
-      "id": "tt0187664",
-      "type": "tv",
-      "rank": 227,
-      "title": "Spaced",
-      "year": 1999,
-      "rating": 8.5,
-      "poster": "./posters/tt0187664.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 25,
-      "fa": "فاصله",
-      "summary": "تیم و دیزی، دو دوست بیست‌وچندساله در شمال لندن، برای اجارهٔ تنها آپارتمانی که توان پرداختش را دارند، باید وانمود کنند زوج هستند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt0187664/"
       }
     },
     {
@@ -10549,29 +10548,9 @@
       }
     },
     {
-      "id": "tt0075537",
-      "type": "tv",
-      "rank": 235,
-      "title": "Mind Your Language",
-      "year": 1977,
-      "rating": 8.6,
-      "poster": "./posters/tt0075537.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 30,
-      "fa": "حواست به حرفات باشه",
-      "summary": "جرمی براون به گروهی از مهاجران انگلیسی یاد می‌دهد. تفاوت زبان‌ها و فرهنگ‌های شاگردان، کلاس او را پر از سوءتفاهم و اتفاق‌های خنده‌دار می‌کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q2512029"
-      }
-    },
-    {
       "id": "tt1190634",
       "type": "tv",
-      "rank": 236,
+      "rank": 235,
       "title": "The Boys",
       "year": 2019,
       "rating": 8.5,
@@ -10589,6 +10568,26 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q48796994"
+      }
+    },
+    {
+      "id": "tt0075537",
+      "type": "tv",
+      "rank": 236,
+      "title": "Mind Your Language",
+      "year": 1977,
+      "rating": 8.6,
+      "poster": "./posters/tt0075537.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 30,
+      "fa": "حواست به حرفات باشه",
+      "summary": "جرمی براون به گروهی از مهاجران انگلیسی یاد می‌دهد. تفاوت زبان‌ها و فرهنگ‌های شاگردان، کلاس او را پر از سوءتفاهم و اتفاق‌های خنده‌دار می‌کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q2512029"
       }
     },
     {
@@ -10654,30 +10653,9 @@
       }
     },
     {
-      "id": "tt1877368",
-      "type": "tv",
-      "rank": 240,
-      "title": "The Great British Baking Show",
-      "year": 2010,
-      "rating": 8.6,
-      "poster": "./posters/tt1877368.jpg",
-      "genres": [
-        "Game-Show",
-        "Reality-TV"
-      ],
-      "runtime": 60,
-      "fa": "نقشه بزرگ.",
-      "summary": "شرکت‌کننده‌های غیرحرفه‌ای هر هفته در چند چالش شیرینی‌پزی رقابت می‌کنند. آن‌ها باید با مهارت، خلاقیت و مدیریت زمان، نظر داوران را جلب کنند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt1877368/"
-      }
-    },
-    {
       "id": "tt26743760",
       "type": "tv",
-      "rank": 241,
+      "rank": 240,
       "title": "The Apothecary Diaries",
       "year": 2023,
       "rating": 8.6,
@@ -10696,6 +10674,27 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt26743760/"
+      }
+    },
+    {
+      "id": "tt1877368",
+      "type": "tv",
+      "rank": 241,
+      "title": "The Great British Baking Show",
+      "year": 2010,
+      "rating": 8.6,
+      "poster": "./posters/tt1877368.jpg",
+      "genres": [
+        "Game-Show",
+        "Reality-TV"
+      ],
+      "runtime": 60,
+      "fa": "نقشه بزرگ.",
+      "summary": "شرکت‌کننده‌های غیرحرفه‌ای هر هفته در چند چالش شیرینی‌پزی رقابت می‌کنند. آن‌ها باید با مهارت، خلاقیت و مدیریت زمان، نظر داوران را جلب کنند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt1877368/"
       }
     },
     {
@@ -10767,29 +10766,9 @@
       }
     },
     {
-      "id": "tt0118273",
-      "type": "tv",
-      "rank": 245,
-      "title": "Brass Eye",
-      "year": 1997,
-      "rating": 8.6,
-      "poster": "./posters/tt0118273.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 25,
-      "fa": "برنج",
-      "summary": "برنامه‌ای طنز که با تقلید از گزارش‌های جدی تلویزیونی، شیوهٔ پوشش مسائل روز و رفتار چهره‌های مشهور را دست می‌اندازد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt0118273/"
-      }
-    },
-    {
       "id": "tt0373732",
       "type": "tv",
-      "rank": 246,
+      "rank": 245,
       "title": "The Boondocks",
       "year": 2005,
       "rating": 8.5,
@@ -10807,6 +10786,26 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt0373732/"
+      }
+    },
+    {
+      "id": "tt0118273",
+      "type": "tv",
+      "rank": 246,
+      "title": "Brass Eye",
+      "year": 1997,
+      "rating": 8.6,
+      "poster": "./posters/tt0118273.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 25,
+      "fa": "برنج",
+      "summary": "برنامه‌ای طنز که با تقلید از گزارش‌های جدی تلویزیونی، شیوهٔ پوشش مسائل روز و رفتار چهره‌های مشهور را دست می‌اندازد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt0118273/"
       }
     },
     {
@@ -10832,32 +10831,9 @@
       }
     },
     {
-      "id": "tt12074628",
-      "type": "tv",
-      "rank": 248,
-      "title": "Smiling Friends",
-      "year": 2020,
-      "rating": 8.5,
-      "poster": "./posters/tt12074628.jpg",
-      "genres": [
-        "Animation",
-        "Short",
-        "Comedy",
-        "Fantasy"
-      ],
-      "runtime": 12,
-      "fa": "اسمایلینگ فرندز",
-      "summary": "کارکنان یک شرکت کوچک وظیفه دارند آدم‌ها را خوشحال کنند؛ اما هر مشتری آن‌ها را وارد ماجرایی عجیب و گاهی خطرناک می‌کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q107087854"
-      }
-    },
-    {
       "id": "tt0310455",
       "type": "tv",
-      "rank": 249,
+      "rank": 248,
       "title": "Foyle's War",
       "year": 2002,
       "rating": 8.6,
@@ -10877,6 +10853,29 @@
         "faUrl": "https://www.wikidata.org/entity/Q2377188",
         "summarySource": "wikipedia-fa",
         "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D8%A8%D8%A7%D8%B2%D8%B1%D8%B3+%D9%81%D9%88%DB%8C%D9%84&oldid=40508712"
+      }
+    },
+    {
+      "id": "tt12074628",
+      "type": "tv",
+      "rank": 249,
+      "title": "Smiling Friends",
+      "year": 2020,
+      "rating": 8.5,
+      "poster": "./posters/tt12074628.jpg",
+      "genres": [
+        "Animation",
+        "Short",
+        "Comedy",
+        "Fantasy"
+      ],
+      "runtime": 12,
+      "fa": "اسمایلینگ فرندز",
+      "summary": "کارکنان یک شرکت کوچک وظیفه دارند آدم‌ها را خوشحال کنند؛ اما هر مشتری آن‌ها را وارد ماجرایی عجیب و گاهی خطرناک می‌کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q107087854"
       }
     },
     {
@@ -11166,29 +11165,6 @@
       ]
     },
     {
-      "id": "tt7019842",
-      "type": "movie",
-      "rank": null,
-      "title": "96",
-      "year": 2018,
-      "rating": 8.4,
-      "poster": "https://m.media-amazon.com/images/M/MV5BZjVkNWRjOGQtNzMyNy00N2VlLTg5OTctMzNiMjU4NjA1NzBhXkEyXkFqcGc@._V1_.jpg",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "runtime": 158,
-      "fa": "۹۶ (فیلم)",
-      "summary": "۹۶ (به تامیلی: 96) فیلمی محصول سال ۲۰۱۸ و به کارگردانی سی. پریمکومار است. در این فیلم بازیگرانی همچون ویجی ستوپاتی، تریشا، دوادارشینی و وارشا بولامما ایفای نقش کرده‌اند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q30597974",
-        "summarySource": "wikipedia-fa",
-        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%DB%B9%DB%B6+%28%D9%81%DB%8C%D9%84%D9%85%29&oldid=43504139"
-      }
-    },
-    {
       "id": "tt21626284",
       "type": "movie",
       "rank": null,
@@ -11210,6 +11186,24 @@
         "summarySource": "wikipedia-fa",
         "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%84%D8%A7%D8%A7%D9%BE%D8%A7%D8%AA%D8%A7+%D8%AE%D8%A7%D9%86%D9%85%E2%80%8C%D9%87%D8%A7&oldid=44210686"
       }
+    },
+    {
+      "id": "tt1954470",
+      "type": "movie",
+      "rank": null,
+      "title": "Gangs of Wasseypur",
+      "year": 2012,
+      "rating": 8.2,
+      "poster": "./posters/tt1954470.jpg",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "runtime": 321,
+      "fa": "",
+      "summary": "درگیری سلطان و شاهد خان به اخراج خان از واسپور می‌انجامد و دشمنی خونینی را شعله‌ور می‌کند که سه نسل ادامه می‌یابد.",
+      "summaryLanguage": "fa"
     }
   ]
 }
