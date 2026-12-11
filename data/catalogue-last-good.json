@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": "6abbfa872eb164437ac4b4ced626f951b4e86aec95c86b6f78f5e2e1af8e8acd",
+  "version": "646bf2f7bc135ccc5d9b6cbf9aed1b3f983aafd8b2990313bda802849f52a7ff",
   "status": "ok",
-  "retrievedAt": "2026-12-10T11:20:35+00:00",
-  "checkedAt": "2026-12-10T11:20:35+00:00",
+  "retrievedAt": "2026-12-11T05:58:33+00:00",
+  "checkedAt": "2026-12-11T05:58:33+00:00",
   "refreshMinutes": 60,
   "source": {
     "provider": "imdb-public-chart-cache",
@@ -645,9 +645,30 @@
       "summaryLanguage": "fa"
     },
     {
-      "id": "tt6019206",
+      "id": "tt6751668",
       "type": "movie",
       "rank": 34,
+      "title": "Parasite",
+      "year": 2019,
+      "rating": 8.5,
+      "poster": "./posters/tt6751668.jpg",
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "runtime": 132,
+      "fa": "انگل",
+      "summary": "زندگی یک خانوادهٔ فقیر با خانواده‌ای ثروتمند گره می‌خورد. هرچه رابطهٔ آن‌ها نزدیک‌تر می‌شود، طمع و اختلاف طبقاتی دردسرهای بیشتری درست می‌کند.",
+      "summaryLanguage": "fa",
+      "aliases": [
+        "انگل پارازیت",
+        "پارازیت"
+      ]
+    },
+    {
+      "id": "tt6019206",
+      "type": "movie",
+      "rank": 35,
       "title": "Kill Bill: The Whole Bloody Affair",
       "year": 2004,
       "rating": 8.7,
@@ -665,27 +686,6 @@
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt6019206/"
       }
-    },
-    {
-      "id": "tt6751668",
-      "type": "movie",
-      "rank": 35,
-      "title": "Parasite",
-      "year": 2019,
-      "rating": 8.5,
-      "poster": "./posters/tt6751668.jpg",
-      "genres": [
-        "Drama",
-        "Thriller"
-      ],
-      "runtime": 132,
-      "fa": "انگل",
-      "summary": "زندگی یک خانوادهٔ فقیر با خانواده‌ای ثروتمند گره می‌خورد. هرچه رابطهٔ آن‌ها نزدیک‌تر می‌شود، طمع و اختلاف طبقاتی دردسرهای بیشتری درست می‌کند.",
-      "summaryLanguage": "fa",
-      "aliases": [
-        "انگل پارازیت",
-        "پارازیت"
-      ]
     },
     {
       "id": "tt0095327",
@@ -1653,30 +1653,9 @@
       }
     },
     {
-      "id": "tt1187043",
-      "type": "movie",
-      "rank": 80,
-      "title": "3 Idiots",
-      "year": 2009,
-      "rating": 8.4,
-      "poster": "./posters/tt1187043.jpg",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "runtime": 170,
-      "fa": "سه احمق",
-      "summary": "دو دوست در جست‌وجوی هم‌دانشگاهی گمشده‌شان، خاطرات کسی را مرور می‌کنند که به آن‌ها آموخت متفاوت فکر کنند؛ حتی وقتی دیگران آن‌ها را احمق می‌خواندند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q229633"
-      }
-    },
-    {
       "id": "tt33175825",
       "type": "movie",
-      "rank": 81,
+      "rank": 80,
       "title": "Attack on Titan: The Last Attack",
       "year": 2024,
       "rating": 8.9,
@@ -1695,6 +1674,27 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt33175825/"
+      }
+    },
+    {
+      "id": "tt1187043",
+      "type": "movie",
+      "rank": 81,
+      "title": "3 Idiots",
+      "year": 2009,
+      "rating": 8.4,
+      "poster": "./posters/tt1187043.jpg",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "runtime": 170,
+      "fa": "سه احمق",
+      "summary": "دو دوست در جست‌وجوی هم‌دانشگاهی گمشده‌شان، خاطرات کسی را مرور می‌کنند که به آن‌ها آموخت متفاوت فکر کنند؛ حتی وقتی دیگران آن‌ها را احمق می‌خواندند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q229633"
       }
     },
     {
@@ -1826,33 +1826,9 @@
       }
     },
     {
-      "id": "tt2056785",
-      "type": "movie",
-      "rank": 88,
-      "title": "Wildwood",
-      "year": 2026,
-      "rating": 8.5,
-      "poster": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_.jpg",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Fantasy"
-      ],
-      "runtime": 130,
-      "fa": "وایلدوود (فیلم)",
-      "summary": "وایلدوود (به انگلیسی: Wildwood) یک فیلم پویانمایی استاپ‌موشن آمریکایی محصول ۲۰۲۶ در ژانر فانتزی تاریک حماسی به کارگردانی تراویس نایت و نویسندگی کریس باتلر است که بر اساس رمانی به همین نام اثر کالین ملوی و کارسون الیس ساخته شده است. این انیمیشن توسط لایکا تولید شده که ششمین پویانمایی استاپ‌موشن خود را می‌سازد. در این فیلم کری مولیگان، پیتون الیزابت لی، جیکوب ترمبلی، ریچارد ئی. گرانت، آکوافینا، آماندلا استنبرگ، تام ویتس، چارلی دی، بلایث دانر، آرتور نایت، آنجلا باست و ماهرشالا علی. صداپیشگی می‌کنند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q123058740",
-        "summarySource": "wikipedia-fa",
-        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%88%D8%A7%DB%8C%D9%84%D8%AF%D9%88%D9%88%D8%AF+%28%D9%81%DB%8C%D9%84%D9%85%29&oldid=44851306"
-      }
-    },
-    {
       "id": "tt8267604",
       "type": "movie",
-      "rank": 89,
+      "rank": 88,
       "title": "Capernaum",
       "year": 2018,
       "rating": 8.4,
@@ -1872,7 +1848,7 @@
     {
       "id": "tt33764258",
       "type": "movie",
-      "rank": 90,
+      "rank": 89,
       "title": "The Odyssey",
       "year": 2026,
       "rating": 8.3,
@@ -1890,6 +1866,30 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q131547207"
+      }
+    },
+    {
+      "id": "tt2056785",
+      "type": "movie",
+      "rank": 90,
+      "title": "Wildwood",
+      "year": 2026,
+      "rating": 8.5,
+      "poster": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_.jpg",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "runtime": 130,
+      "fa": "وایلدوود (فیلم)",
+      "summary": "وایلدوود (به انگلیسی: Wildwood) یک فیلم پویانمایی استاپ‌موشن آمریکایی محصول ۲۰۲۶ در ژانر فانتزی تاریک حماسی به کارگردانی تراویس نایت و نویسندگی کریس باتلر است که بر اساس رمانی به همین نام اثر کالین ملوی و کارسون الیس ساخته شده است. این انیمیشن توسط لایکا تولید شده که ششمین پویانمایی استاپ‌موشن خود را می‌سازد. در این فیلم کری مولیگان، پیتون الیزابت لی، جیکوب ترمبلی، ریچارد ئی. گرانت، آکوافینا، آماندلا استنبرگ، تام ویتس، چارلی دی، بلایث دانر، آرتور نایت، آنجلا باست و ماهرشالا علی. صداپیشگی می‌کنند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q123058740",
+        "summarySource": "wikipedia-fa",
+        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%88%D8%A7%DB%8C%D9%84%D8%AF%D9%88%D9%88%D8%AF+%28%D9%81%DB%8C%D9%84%D9%85%29&oldid=44851306"
       }
     },
     {
@@ -2660,30 +2660,9 @@
       "summaryLanguage": "fa"
     },
     {
-      "id": "tt0017136",
-      "type": "movie",
-      "rank": 127,
-      "title": "Metropolis",
-      "year": 1927,
-      "rating": 8.2,
-      "poster": "./posters/tt0017136.jpg",
-      "genres": [
-        "Drama",
-        "Sci-Fi"
-      ],
-      "runtime": 150,
-      "fa": "مادرشهر",
-      "summary": "در شهری در آینده، کارگران و طبقهٔ ثروتمند زندگی‌های کاملاً متفاوتی دارند. پسر طراح شهر به زنی از میان کارگران علاقه‌مند می‌شود و با زندگی آن‌ها آشنا می‌شود.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q151599"
-      }
-    },
-    {
       "id": "tt1130884",
       "type": "movie",
-      "rank": 128,
+      "rank": 127,
       "title": "Shutter Island",
       "year": 2010,
       "rating": 8.2,
@@ -2699,6 +2678,27 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q210364"
+      }
+    },
+    {
+      "id": "tt0017136",
+      "type": "movie",
+      "rank": 128,
+      "title": "Metropolis",
+      "year": 1927,
+      "rating": 8.2,
+      "poster": "./posters/tt0017136.jpg",
+      "genres": [
+        "Drama",
+        "Sci-Fi"
+      ],
+      "runtime": 150,
+      "fa": "مادرشهر",
+      "summary": "در شهری در آینده، کارگران و طبقهٔ ثروتمند زندگی‌های کاملاً متفاوتی دارند. پسر طراح شهر به زنی از میان کارگران علاقه‌مند می‌شود و با زندگی آن‌ها آشنا می‌شود.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q151599"
       }
     },
     {
@@ -3755,9 +3755,32 @@
       }
     },
     {
-      "id": "tt2096673",
+      "id": "tt1201607",
       "type": "movie",
       "rank": 177,
+      "title": "Harry Potter and the Deathly Hallows: Part 2",
+      "year": 2011,
+      "rating": 8.1,
+      "poster": "./posters/tt1201607.jpg",
+      "genres": [
+        "Adventure",
+        "Family",
+        "Fantasy",
+        "Mystery"
+      ],
+      "runtime": 130,
+      "fa": "هری پاتر و یادگاران مرگ - قسمت دوم",
+      "summary": "هری، رون و هرماینی برای نابودی ولدمورت به دنبال جان‌پیچ‌های باقی‌مانده می‌گردند، در حالی که نبرد نهایی در هاگوارتز شعله‌ور می‌شود.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q232009"
+      }
+    },
+    {
+      "id": "tt2096673",
+      "type": "movie",
+      "rank": 178,
       "title": "Inside Out",
       "year": 2015,
       "rating": 8.1,
@@ -3777,29 +3800,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q6144664"
-      }
-    },
-    {
-      "id": "tt1201607",
-      "type": "movie",
-      "rank": 178,
-      "title": "Harry Potter and the Deathly Hallows: Part 2",
-      "year": 2011,
-      "rating": 8.1,
-      "poster": "./posters/tt1201607.jpg",
-      "genres": [
-        "Adventure",
-        "Family",
-        "Fantasy",
-        "Mystery"
-      ],
-      "runtime": 130,
-      "fa": "هری پاتر و یادگاران مرگ - قسمت دوم",
-      "summary": "هری، رون و هرماینی برای نابودی ولدمورت به دنبال جان‌پیچ‌های باقی‌مانده می‌گردند، در حالی که نبرد نهایی در هاگوارتز شعله‌ور می‌شود.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q232009"
       }
     },
     {
@@ -4000,31 +4000,9 @@
       }
     },
     {
-      "id": "tt1291584",
-      "type": "movie",
-      "rank": 188,
-      "title": "Warrior",
-      "year": 2011,
-      "rating": 8.1,
-      "poster": "./posters/tt1291584.jpg",
-      "genres": [
-        "Action",
-        "Drama",
-        "Sport"
-      ],
-      "runtime": 140,
-      "fa": "مبارز (فیلم ۲۰۱۱)",
-      "summary": "پسر کوچک یک بوکسور سابق و الکلی به خانه برمی‌گردد تا با مربیگری پدر در مسابقات هنرهای رزمی ترکیبی شرکت کند؛ مسیری که او را در برابر برادرش قرار می‌دهد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q1415964"
-      }
-    },
-    {
       "id": "tt0382932",
       "type": "movie",
-      "rank": 189,
+      "rank": 188,
       "title": "Ratatouille",
       "year": 2007,
       "rating": 8.1,
@@ -4043,6 +4021,28 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q170035"
+      }
+    },
+    {
+      "id": "tt1291584",
+      "type": "movie",
+      "rank": 189,
+      "title": "Warrior",
+      "year": 2011,
+      "rating": 8.1,
+      "poster": "./posters/tt1291584.jpg",
+      "genres": [
+        "Action",
+        "Drama",
+        "Sport"
+      ],
+      "runtime": 140,
+      "fa": "مبارز (فیلم ۲۰۱۱)",
+      "summary": "پسر کوچک یک بوکسور سابق و الکلی به خانه برمی‌گردد تا با مربیگری پدر در مسابقات هنرهای رزمی ترکیبی شرکت کند؛ مسیری که او را در برابر برادرش قرار می‌دهد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q1415964"
       }
     },
     {
@@ -5199,9 +5199,30 @@
       }
     },
     {
-      "id": "tt1979320",
+      "id": "tt0058946",
       "type": "movie",
       "rank": 242,
+      "title": "The Battle of Algiers",
+      "year": 1966,
+      "rating": 8.1,
+      "poster": "./posters/tt0058946.jpg",
+      "genres": [
+        "Drama",
+        "War"
+      ],
+      "runtime": 121,
+      "fa": "نبرد الجزیره",
+      "summary": "در الجزیرهٔ دههٔ ۱۹۵۰، مبارزه برای استقلال از فرانسه شدت می‌گیرد. خشونت میان مبارزان و نیروهای نظامی، زندگی مردم شهر را هم تحت تأثیر قرار می‌دهد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q784812"
+      }
+    },
+    {
+      "id": "tt1979320",
+      "type": "movie",
+      "rank": 243,
       "title": "Rush",
       "year": 2013,
       "rating": 8.1,
@@ -5218,27 +5239,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q1768437"
-      }
-    },
-    {
-      "id": "tt0058946",
-      "type": "movie",
-      "rank": 243,
-      "title": "The Battle of Algiers",
-      "year": 1966,
-      "rating": 8.1,
-      "poster": "./posters/tt0058946.jpg",
-      "genres": [
-        "Drama",
-        "War"
-      ],
-      "runtime": 121,
-      "fa": "نبرد الجزیره",
-      "summary": "در الجزیرهٔ دههٔ ۱۹۵۰، مبارزه برای استقلال از فرانسه شدت می‌گیرد. خشونت میان مبارزان و نیروهای نظامی، زندگی مردم شهر را هم تحت تأثیر قرار می‌دهد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q784812"
       }
     },
     {
@@ -5263,9 +5263,30 @@
       }
     },
     {
-      "id": "tt0032138",
+      "id": "tt0092005",
       "type": "movie",
       "rank": 245,
+      "title": "Stand by Me",
+      "year": 1986,
+      "rating": 8.1,
+      "poster": "./posters/tt0092005.jpg",
+      "genres": [
+        "Adventure",
+        "Drama"
+      ],
+      "runtime": 89,
+      "fa": "کنار من بمان",
+      "summary": "نویسنده‌ای سفری از دوران کودکی‌اش را به یاد می‌آورد؛ زمانی که همراه دوستانش برای یافتن جسد پسری گمشده راهی شد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q494722"
+      }
+    },
+    {
+      "id": "tt0032138",
+      "type": "movie",
+      "rank": 246,
       "title": "The Wizard of Oz",
       "year": 1939,
       "rating": 8.1,
@@ -5283,27 +5304,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q193695"
-      }
-    },
-    {
-      "id": "tt0092005",
-      "type": "movie",
-      "rank": 246,
-      "title": "Stand by Me",
-      "year": 1986,
-      "rating": 8.1,
-      "poster": "./posters/tt0092005.jpg",
-      "genres": [
-        "Adventure",
-        "Drama"
-      ],
-      "runtime": 89,
-      "fa": "کنار من بمان",
-      "summary": "نویسنده‌ای سفری از دوران کودکی‌اش را به یاد می‌آورد؛ زمانی که همراه دوستانش برای یافتن جسد پسری گمشده راهی شد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q494722"
       }
     },
     {
@@ -5372,26 +5372,29 @@
       }
     },
     {
-      "id": "tt7019842",
+      "id": "tt20850406",
       "type": "movie",
       "rank": 250,
-      "title": "96",
-      "year": 2018,
-      "rating": 8.4,
-      "poster": "https://m.media-amazon.com/images/M/MV5BZjVkNWRjOGQtNzMyNy00N2VlLTg5OTctMzNiMjU4NjA1NzBhXkEyXkFqcGc@._V1_.jpg",
+      "title": "Sita Ramam",
+      "year": 2022,
+      "rating": 8.5,
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTZhYzViMWMtMjNhMi00ZGMwLWJhMGItNzUwYWJlMjJjNGI1XkEyXkFqcGc@._V1_.jpg",
       "genres": [
+        "Action",
         "Drama",
+        "Musical",
+        "Mystery",
         "Romance"
       ],
-      "runtime": 158,
-      "fa": "۹۶ (فیلم)",
-      "summary": "۹۶ (به تامیلی: 96) فیلمی محصول سال ۲۰۱۸ و به کارگردانی سی. پریمکومار است. در این فیلم بازیگرانی همچون ویجی ستوپاتی، تریشا، دوادارشینی و وارشا بولامما ایفای نقش کرده‌اند.",
+      "runtime": 163,
+      "fa": "سیتا رامام",
+      "summary": "سیتا رامام (به انگلیسی: Sita Ramam) فیلمی هندی محصول سال ۲۰۲۲ و به کارگردانی هانا راغواپودی است. در این فیلم بازیگرانی همچون دولکوئر سلمان، مرونال تاکور، راشمیکا ماندانا، سومانت، ساچین خدکار، پراکاش راج، بومیکا چاولا، تینو آناند و جیشو سنگوپتا ایفای نقش کرده‌اند.",
       "summaryLanguage": "fa",
       "localization": {
         "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q30597974",
+        "faUrl": "https://www.wikidata.org/entity/Q113455828",
         "summarySource": "wikipedia-fa",
-        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%DB%B9%DB%B6+%28%D9%81%DB%8C%D9%84%D9%85%29&oldid=43504139"
+        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D8%B3%DB%8C%D8%AA%D8%A7+%D8%B1%D8%A7%D9%85%D8%A7%D9%85&oldid=43483691"
       }
     },
     {
@@ -6603,30 +6606,9 @@
       }
     },
     {
-      "id": "tt5622316",
-      "type": "tv",
-      "rank": 57,
-      "title": "The Chosen",
-      "year": 2017,
-      "rating": 9.1,
-      "poster": "https://m.media-amazon.com/images/M/MV5BN2I3NjBhYzAtY2RkMC00ZmYwLTkzNTctYzMwODI3YzY0NDJiXkEyXkFqcGc@._V1_.jpg",
-      "genres": [
-        "Biography",
-        "Drama",
-        "History"
-      ],
-      "runtime": 60,
-      "fa": "برگزیدگان",
-      "summary": "زندگی عیسی مسیح از نگاه کسانی دنبال می‌شود که با او آشنا می‌شوند و همراهش می‌مانند؛ در سرزمینی که زیر سلطهٔ امپراتوری روم است.",
-      "summaryLanguage": "fa",
-      "aliases": [
-        "برگزیده"
-      ]
-    },
-    {
       "id": "tt7920978",
       "type": "tv",
-      "rank": 58,
+      "rank": 57,
       "title": "Persona",
       "year": 2018,
       "rating": 8.9,
@@ -6645,6 +6627,27 @@
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q52152174"
       }
+    },
+    {
+      "id": "tt5622316",
+      "type": "tv",
+      "rank": 58,
+      "title": "The Chosen",
+      "year": 2017,
+      "rating": 9.1,
+      "poster": "https://m.media-amazon.com/images/M/MV5BN2I3NjBhYzAtY2RkMC00ZmYwLTkzNTctYzMwODI3YzY0NDJiXkEyXkFqcGc@._V1_.jpg",
+      "genres": [
+        "Biography",
+        "Drama",
+        "History"
+      ],
+      "runtime": 60,
+      "fa": "برگزیدگان",
+      "summary": "زندگی عیسی مسیح از نگاه کسانی دنبال می‌شود که با او آشنا می‌شوند و همراهش می‌مانند؛ در سرزمینی که زیر سلطهٔ امپراتوری روم است.",
+      "summaryLanguage": "fa",
+      "aliases": [
+        "برگزیده"
+      ]
     },
     {
       "id": "tt0108778",
@@ -7943,32 +7946,9 @@
       }
     },
     {
-      "id": "tt0481256",
-      "type": "tv",
-      "rank": 117,
-      "title": "Fighting Spirit",
-      "year": 2000,
-      "rating": 8.8,
-      "poster": "./posters/tt0481256.jpg",
-      "genres": [
-        "Animation",
-        "Action",
-        "Comedy",
-        "Sport"
-      ],
-      "runtime": 30,
-      "fa": "روحیه مبارزه",
-      "summary": "ایپو، نوجوانی خجالتی که دیگران آزارش می‌دهند، با کمک یک بوکسور به این ورزش علاقه‌مند می‌شود. تمرین و مسابقه به او کمک می‌کنند اعتمادبه‌نفس پیدا کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt0481256/"
-      }
-    },
-    {
       "id": "tt0994314",
       "type": "tv",
-      "rank": 118,
+      "rank": 117,
       "title": "Code Geass: Lelouch of the Rebellion",
       "year": 2006,
       "rating": 8.7,
@@ -7988,6 +7968,29 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q4384067"
+      }
+    },
+    {
+      "id": "tt0481256",
+      "type": "tv",
+      "rank": 118,
+      "title": "Fighting Spirit",
+      "year": 2000,
+      "rating": 8.8,
+      "poster": "./posters/tt0481256.jpg",
+      "genres": [
+        "Animation",
+        "Action",
+        "Comedy",
+        "Sport"
+      ],
+      "runtime": 30,
+      "fa": "روحیه مبارزه",
+      "summary": "ایپو، نوجوانی خجالتی که دیگران آزارش می‌دهند، با کمک یک بوکسور به این ورزش علاقه‌مند می‌شود. تمرین و مسابقه به او کمک می‌کنند اعتمادبه‌نفس پیدا کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt0481256/"
       }
     },
     {
@@ -9807,9 +9810,29 @@
       }
     },
     {
-      "id": "tt9335498",
+      "id": "tt4082744",
       "type": "tv",
       "rank": 201,
+      "title": "Detectorists",
+      "year": 2014,
+      "rating": 8.6,
+      "poster": "./posters/tt4082744.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 30,
+      "fa": "آشکارسازها",
+      "summary": "دو دوست با دستگاه فلزیاب در مزرعه‌ها و دشت‌ها دنبال گنج می‌گردند؛ به امید کشفی بزرگ و فرصتی برای فاصله‌گرفتن از یکنواختی زندگی.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt4082744/"
+      }
+    },
+    {
+      "id": "tt9335498",
+      "type": "tv",
+      "rank": 202,
       "title": "Demon Slayer: Kimetsu no Yaiba",
       "year": 2019,
       "rating": 8.5,
@@ -9831,29 +9854,29 @@
       }
     },
     {
-      "id": "tt4082744",
+      "id": "tt0487831",
       "type": "tv",
-      "rank": 202,
-      "title": "Detectorists",
-      "year": 2014,
-      "rating": 8.6,
-      "poster": "./posters/tt4082744.jpg",
+      "rank": 203,
+      "title": "The IT Crowd",
+      "year": 2006,
+      "rating": 8.5,
+      "poster": "./posters/tt0487831.jpg",
       "genres": [
         "Comedy"
       ],
-      "runtime": 30,
-      "fa": "آشکارسازها",
-      "summary": "دو دوست با دستگاه فلزیاب در مزرعه‌ها و دشت‌ها دنبال گنج می‌گردند؛ به امید کشفی بزرگ و فرصتی برای فاصله‌گرفتن از یکنواختی زندگی.",
+      "runtime": 25,
+      "fa": "گروه آیتی",
+      "summary": "روی، ماس و سرپرستشان جن، کارکنان بخش پشتیبانی فناوری اطلاعات یک شرکت بزرگ، با دردسرهای کاری و موقعیت‌های طنزآمیز روبه‌رو می‌شوند.",
       "summaryLanguage": "fa",
       "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt4082744/"
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q239672"
       }
     },
     {
       "id": "tt35495073",
       "type": "tv",
-      "rank": 203,
+      "rank": 204,
       "title": "Heated Rivalry",
       "year": 2025,
       "rating": 8.7,
@@ -9870,26 +9893,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q136813219"
-      }
-    },
-    {
-      "id": "tt0487831",
-      "type": "tv",
-      "rank": 204,
-      "title": "The IT Crowd",
-      "year": 2006,
-      "rating": 8.5,
-      "poster": "./posters/tt0487831.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 25,
-      "fa": "گروه آیتی",
-      "summary": "روی، ماس و سرپرستشان جن، کارکنان بخش پشتیبانی فناوری اطلاعات یک شرکت بزرگ، با دردسرهای کاری و موقعیت‌های طنزآمیز روبه‌رو می‌شوند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q239672"
       }
     },
     {
@@ -10093,26 +10096,9 @@
       }
     },
     {
-      "id": "tt0237123",
-      "type": "tv",
-      "rank": 214,
-      "title": "Coupling",
-      "year": 2000,
-      "rating": 8.5,
-      "poster": "./posters/tt0237123.jpg",
-      "genres": [
-        "Comedy",
-        "Romance"
-      ],
-      "runtime": 30,
-      "fa": "",
-      "summary": "شش دوست صمیمی در جست‌وجوی عشق واقعی، دربارهٔ جنبه‌های مختلف روابط و صمیمیت صحبت می‌کنند.",
-      "summaryLanguage": "fa"
-    },
-    {
       "id": "tt5897304",
       "type": "tv",
-      "rank": 215,
+      "rank": 214,
       "title": "Mob Psycho 100",
       "year": 2016,
       "rating": 8.5,
@@ -10134,6 +10120,23 @@
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt5897304/"
       }
+    },
+    {
+      "id": "tt0237123",
+      "type": "tv",
+      "rank": 215,
+      "title": "Coupling",
+      "year": 2000,
+      "rating": 8.5,
+      "poster": "./posters/tt0237123.jpg",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "runtime": 30,
+      "fa": "",
+      "summary": "شش دوست صمیمی در جست‌وجوی عشق واقعی، دربارهٔ جنبه‌های مختلف روابط و صمیمیت صحبت می‌کنند.",
+      "summaryLanguage": "fa"
     },
     {
       "id": "tt0129690",
@@ -10356,29 +10359,9 @@
       }
     },
     {
-      "id": "tt0187664",
-      "type": "tv",
-      "rank": 226,
-      "title": "Spaced",
-      "year": 1999,
-      "rating": 8.5,
-      "poster": "./posters/tt0187664.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 25,
-      "fa": "فاصله",
-      "summary": "تیم و دیزی، دو دوست بیست‌وچندساله در شمال لندن، برای اجارهٔ تنها آپارتمانی که توان پرداختش را دارند، باید وانمود کنند زوج هستند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt0187664/"
-      }
-    },
-    {
       "id": "tt0988818",
       "type": "tv",
-      "rank": 227,
+      "rank": 226,
       "title": "Gintama",
       "year": 2005,
       "rating": 8.7,
@@ -10396,6 +10379,26 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt0988818/"
+      }
+    },
+    {
+      "id": "tt0187664",
+      "type": "tv",
+      "rank": 227,
+      "title": "Spaced",
+      "year": 1999,
+      "rating": 8.5,
+      "poster": "./posters/tt0187664.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 25,
+      "fa": "فاصله",
+      "summary": "تیم و دیزی، دو دوست بیست‌وچندساله در شمال لندن، برای اجارهٔ تنها آپارتمانی که توان پرداختش را دارند، باید وانمود کنند زوج هستند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt0187664/"
       }
     },
     {
@@ -10528,9 +10531,29 @@
       }
     },
     {
-      "id": "tt7278862",
+      "id": "tt0075537",
       "type": "tv",
       "rank": 234,
+      "title": "Mind Your Language",
+      "year": 1977,
+      "rating": 8.6,
+      "poster": "./posters/tt0075537.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 30,
+      "fa": "حواست به حرفات باشه",
+      "summary": "جرمی براون به گروهی از مهاجران انگلیسی یاد می‌دهد. تفاوت زبان‌ها و فرهنگ‌های شاگردان، کلاس او را پر از سوءتفاهم و اتفاق‌های خنده‌دار می‌کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q2512029"
+      }
+    },
+    {
+      "id": "tt7278862",
+      "type": "tv",
+      "rank": 235,
       "title": "My Brilliant Friend",
       "year": 2018,
       "rating": 8.6,
@@ -10550,7 +10573,7 @@
     {
       "id": "tt1190634",
       "type": "tv",
-      "rank": 235,
+      "rank": 236,
       "title": "The Boys",
       "year": 2019,
       "rating": 8.5,
@@ -10568,26 +10591,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q48796994"
-      }
-    },
-    {
-      "id": "tt0075537",
-      "type": "tv",
-      "rank": 236,
-      "title": "Mind Your Language",
-      "year": 1977,
-      "rating": 8.6,
-      "poster": "./posters/tt0075537.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 30,
-      "fa": "حواست به حرفات باشه",
-      "summary": "جرمی براون به گروهی از مهاجران انگلیسی یاد می‌دهد. تفاوت زبان‌ها و فرهنگ‌های شاگردان، کلاس او را پر از سوءتفاهم و اتفاق‌های خنده‌دار می‌کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q2512029"
       }
     },
     {
@@ -10612,9 +10615,29 @@
       }
     },
     {
-      "id": "tt1492966",
+      "id": "tt3526078",
       "type": "tv",
       "rank": 238,
+      "title": "Schitt's Creek",
+      "year": 2015,
+      "rating": 8.5,
+      "poster": "./posters/tt3526078.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 22,
+      "fa": "شتز کریک",
+      "summary": "خانوادهٔ رز ثروتشان را از دست می‌دهند و به شهر کوچکی می‌روند که تنها دارایی باقی‌مانده‌شان است. عادت‌کردن به این زندگی تازه برای هیچ‌کدام آسان نیست.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q17111973"
+      }
+    },
+    {
+      "id": "tt1492966",
+      "type": "tv",
+      "rank": 239,
       "title": "Louie",
       "year": 2010,
       "rating": 8.5,
@@ -10633,29 +10656,30 @@
       }
     },
     {
-      "id": "tt3526078",
+      "id": "tt1877368",
       "type": "tv",
-      "rank": 239,
-      "title": "Schitt's Creek",
-      "year": 2015,
-      "rating": 8.5,
-      "poster": "./posters/tt3526078.jpg",
+      "rank": 240,
+      "title": "The Great British Baking Show",
+      "year": 2010,
+      "rating": 8.6,
+      "poster": "./posters/tt1877368.jpg",
       "genres": [
-        "Comedy"
+        "Game-Show",
+        "Reality-TV"
       ],
-      "runtime": 22,
-      "fa": "شتز کریک",
-      "summary": "خانوادهٔ رز ثروتشان را از دست می‌دهند و به شهر کوچکی می‌روند که تنها دارایی باقی‌مانده‌شان است. عادت‌کردن به این زندگی تازه برای هیچ‌کدام آسان نیست.",
+      "runtime": 60,
+      "fa": "نقشه بزرگ.",
+      "summary": "شرکت‌کننده‌های غیرحرفه‌ای هر هفته در چند چالش شیرینی‌پزی رقابت می‌کنند. آن‌ها باید با مهارت، خلاقیت و مدیریت زمان، نظر داوران را جلب کنند.",
       "summaryLanguage": "fa",
       "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q17111973"
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt1877368/"
       }
     },
     {
       "id": "tt26743760",
       "type": "tv",
-      "rank": 240,
+      "rank": 241,
       "title": "The Apothecary Diaries",
       "year": 2023,
       "rating": 8.6,
@@ -10674,27 +10698,6 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt26743760/"
-      }
-    },
-    {
-      "id": "tt1877368",
-      "type": "tv",
-      "rank": 241,
-      "title": "The Great British Baking Show",
-      "year": 2010,
-      "rating": 8.6,
-      "poster": "./posters/tt1877368.jpg",
-      "genres": [
-        "Game-Show",
-        "Reality-TV"
-      ],
-      "runtime": 60,
-      "fa": "نقشه بزرگ.",
-      "summary": "شرکت‌کننده‌های غیرحرفه‌ای هر هفته در چند چالش شیرینی‌پزی رقابت می‌کنند. آن‌ها باید با مهارت، خلاقیت و مدیریت زمان، نظر داوران را جلب کنند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt1877368/"
       }
     },
     {
@@ -10856,26 +10859,24 @@
       }
     },
     {
-      "id": "tt12074628",
+      "id": "tt0088727",
       "type": "tv",
       "rank": 249,
-      "title": "Smiling Friends",
-      "year": 2020,
-      "rating": 8.5,
-      "poster": "./posters/tt12074628.jpg",
+      "title": "Anne of Green Gables",
+      "year": 1985,
+      "rating": 8.6,
+      "poster": "./posters/tt0088727.jpg",
       "genres": [
-        "Animation",
-        "Short",
-        "Comedy",
-        "Fantasy"
+        "Drama",
+        "Family"
       ],
-      "runtime": 12,
-      "fa": "اسمایلینگ فرندز",
-      "summary": "کارکنان یک شرکت کوچک وظیفه دارند آدم‌ها را خوشحال کنند؛ اما هر مشتری آن‌ها را وارد ماجرایی عجیب و گاهی خطرناک می‌کند.",
+      "runtime": 100,
+      "fa": "رویای سبز",
+      "summary": "آن شرلی، دختری یتیم و خیال‌پرداز، وارد خانهٔ یک خواهر و برادر در جزیرهٔ پرنس ادوارد می‌شود. او در خانهٔ تازه دوست و خانواده پیدا می‌کند و زندگی اطرافیانش را تغییر می‌دهد.",
       "summaryLanguage": "fa",
       "localization": {
         "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q107087854"
+        "faUrl": "https://www.wikidata.org/entity/Q264901"
       }
     },
     {
@@ -10922,24 +10923,6 @@
       "fa": "",
       "summary": "مجموعه‌ای چندفصلی دربارهٔ زندگی عیسی مسیح.",
       "summaryLanguage": "fa"
-    },
-    {
-      "id": "tt0088727",
-      "type": "tv",
-      "rank": null,
-      "title": "Anne of Green Gables",
-      "year": 1985,
-      "rating": 8.6,
-      "poster": "./posters/tt0088727.jpg",
-      "genres": [
-        "Drama",
-        "Family"
-      ],
-      "runtime": 100,
-      "fa": "",
-      "summary": "آن شرلی، دختری یتیم و خیال‌پرداز، وارد خانهٔ یک خواهر و برادر در جزیرهٔ پرنس ادوارد می‌شود. او در خانهٔ تازه دوست و خانواده پیدا می‌کند و زندگی اطرافیانش را تغییر می‌دهد.",
-      "summaryLanguage": "fa",
-      "summarySource": "https://v3-cinemeta.strem.io/meta/series/tt0088727.json"
     },
     {
       "id": "tt0077711",
@@ -11101,32 +11084,6 @@
       }
     },
     {
-      "id": "tt20850406",
-      "type": "movie",
-      "rank": null,
-      "title": "Sita Ramam",
-      "year": 2022,
-      "rating": 8.5,
-      "poster": "https://m.media-amazon.com/images/M/MV5BMTZhYzViMWMtMjNhMi00ZGMwLWJhMGItNzUwYWJlMjJjNGI1XkEyXkFqcGc@._V1_.jpg",
-      "genres": [
-        "Action",
-        "Drama",
-        "Musical",
-        "Mystery",
-        "Romance"
-      ],
-      "runtime": 163,
-      "fa": "سیتا رامام",
-      "summary": "سیتا رامام (به انگلیسی: Sita Ramam) فیلمی هندی محصول سال ۲۰۲۲ و به کارگردانی هانا راغواپودی است. در این فیلم بازیگرانی همچون دولکوئر سلمان، مرونال تاکور، راشمیکا ماندانا، سومانت، ساچین خدکار، پراکاش راج، بومیکا چاولا، تینو آناند و جیشو سنگوپتا ایفای نقش کرده‌اند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q113455828",
-        "summarySource": "wikipedia-fa",
-        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D8%B3%DB%8C%D8%AA%D8%A7+%D8%B1%D8%A7%D9%85%D8%A7%D9%85&oldid=43483691"
-      }
-    },
-    {
       "id": "tt2244495",
       "type": "tv",
       "rank": null,
@@ -11204,6 +11161,48 @@
       "fa": "",
       "summary": "درگیری سلطان و شاهد خان به اخراج خان از واسپور می‌انجامد و دشمنی خونینی را شعله‌ور می‌کند که سه نسل ادامه می‌یابد.",
       "summaryLanguage": "fa"
+    },
+    {
+      "id": "tt7019842",
+      "type": "movie",
+      "rank": null,
+      "title": "96",
+      "year": 2018,
+      "rating": 8.4,
+      "poster": "https://m.media-amazon.com/images/M/MV5BZjVkNWRjOGQtNzMyNy00N2VlLTg5OTctMzNiMjU4NjA1NzBhXkEyXkFqcGc@._V1_.jpg",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "runtime": 158,
+      "fa": "۹۶ (فیلم)",
+      "summary": "۹۶ (به تامیلی: 96) فیلمی محصول سال ۲۰۱۸ و به کارگردانی سی. پریمکومار است. در این فیلم بازیگرانی همچون ویجی ستوپاتی، تریشا، دوادارشینی و وارشا بولامما ایفای نقش کرده‌اند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q30597974",
+        "summarySource": "wikipedia-fa",
+        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%DB%B9%DB%B6+%28%D9%81%DB%8C%D9%84%D9%85%29&oldid=43504139"
+      }
+    },
+    {
+      "id": "tt12074628",
+      "type": "tv",
+      "rank": null,
+      "title": "Smiling Friends",
+      "year": 2020,
+      "rating": 8.5,
+      "poster": "./posters/tt12074628.jpg",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Horror"
+      ],
+      "runtime": 12,
+      "fa": "",
+      "summary": "کارکنان یک شرکت کوچک وظیفه دارند آدم‌ها را خوشحال کنند؛ اما هر مشتری آن‌ها را وارد ماجرایی عجیب و گاهی خطرناک می‌کند.",
+      "summaryLanguage": "fa",
+      "summarySource": "https://v3-cinemeta.strem.io/meta/series/tt12074628.json"
     }
   ]
 }
