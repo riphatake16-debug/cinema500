@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": "646bf2f7bc135ccc5d9b6cbf9aed1b3f983aafd8b2990313bda802849f52a7ff",
+  "version": "7a67074e6cea8f43a32d159d02a606f131a0e06251dd93edd7ef03f88051a32e",
   "status": "ok",
-  "retrievedAt": "2026-12-11T05:58:33+00:00",
-  "checkedAt": "2026-12-11T05:58:33+00:00",
+  "retrievedAt": "2026-12-12T14:54:38+00:00",
+  "checkedAt": "2026-12-12T14:54:38+00:00",
   "refreshMinutes": 60,
   "source": {
     "provider": "imdb-public-chart-cache",
@@ -1869,9 +1869,31 @@
       }
     },
     {
-      "id": "tt2056785",
+      "id": "tt0045152",
       "type": "movie",
       "rank": 90,
+      "title": "Singin' in the Rain",
+      "year": 1952,
+      "rating": 8.3,
+      "poster": "./posters/tt0045152.jpg",
+      "genres": [
+        "Comedy",
+        "Musical",
+        "Romance"
+      ],
+      "runtime": 103,
+      "fa": "آواز در باران",
+      "summary": "با ورود صدا به سینما، یک شرکت فیلم‌سازی و ستاره‌های فیلم‌های صامتش باید خود را با شرایط تازه وفق بدهند؛ کاری که برای همه آسان نیست.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q309153"
+      }
+    },
+    {
+      "id": "tt2056785",
+      "type": "movie",
+      "rank": 91,
       "title": "Wildwood",
       "year": 2026,
       "rating": 8.5,
@@ -1890,28 +1912,6 @@
         "faUrl": "https://www.wikidata.org/entity/Q123058740",
         "summarySource": "wikipedia-fa",
         "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%88%D8%A7%DB%8C%D9%84%D8%AF%D9%88%D9%88%D8%AF+%28%D9%81%DB%8C%D9%84%D9%85%29&oldid=44851306"
-      }
-    },
-    {
-      "id": "tt0045152",
-      "type": "movie",
-      "rank": 91,
-      "title": "Singin' in the Rain",
-      "year": 1952,
-      "rating": 8.3,
-      "poster": "./posters/tt0045152.jpg",
-      "genres": [
-        "Comedy",
-        "Musical",
-        "Romance"
-      ],
-      "runtime": 103,
-      "fa": "آواز در باران",
-      "summary": "با ورود صدا به سینما، یک شرکت فیلم‌سازی و ستاره‌های فیلم‌های صامتش باید خود را با شرایط تازه وفق بدهند؛ کاری که برای همه آسان نیست.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q309153"
       }
     },
     {
@@ -2941,9 +2941,29 @@
       }
     },
     {
-      "id": "tt0058625",
+      "id": "tt0469494",
       "type": "movie",
       "rank": 140,
+      "title": "There Will Be Blood",
+      "year": 2007,
+      "rating": 8.2,
+      "poster": "./posters/tt0469494.jpg",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": 158,
+      "fa": "خون به پا خواهد شد",
+      "summary": "مردی بلندپرواز در سال‌های آغازین صنعت نفت به‌دنبال ثروت می‌رود. عطش قدرت و درگیری‌های خانوادگی و مذهبی، او را هر روز از اطرافیانش دورتر می‌کنند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q244315"
+      }
+    },
+    {
+      "id": "tt0058625",
+      "type": "movie",
+      "rank": 141,
       "title": "Woman in the Dunes",
       "year": 1964,
       "rating": 8.4,
@@ -2959,26 +2979,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q1207936"
-      }
-    },
-    {
-      "id": "tt0469494",
-      "type": "movie",
-      "rank": 141,
-      "title": "There Will Be Blood",
-      "year": 2007,
-      "rating": 8.2,
-      "poster": "./posters/tt0469494.jpg",
-      "genres": [
-        "Drama"
-      ],
-      "runtime": 158,
-      "fa": "خون به پا خواهد شد",
-      "summary": "مردی بلندپرواز در سال‌های آغازین صنعت نفت به‌دنبال ثروت می‌رود. عطش قدرت و درگیری‌های خانوادگی و مذهبی، او را هر روز از اطرافیانش دورتر می‌کنند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q244315"
       }
     },
     {
@@ -4809,9 +4809,29 @@
       }
     },
     {
-      "id": "tt15097216",
+      "id": "tt0046438",
       "type": "movie",
       "rank": 224,
+      "title": "Tokyo Story",
+      "year": 1953,
+      "rating": 8.1,
+      "poster": "./posters/tt0046438.jpg",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": 137,
+      "fa": "داستان توکیو",
+      "summary": "زوجی سالخورده برای دیدن فرزندان و نوه‌هایشان به توکیو می‌روند، اما فرزندانشان وقت چندانی برای آن‌ها ندارند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q26060"
+      }
+    },
+    {
+      "id": "tt15097216",
+      "type": "movie",
+      "rank": 225,
       "title": "Jai Bhim",
       "year": 2021,
       "rating": 8.6,
@@ -4827,26 +4847,6 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt15097216/"
-      }
-    },
-    {
-      "id": "tt0046438",
-      "type": "movie",
-      "rank": 225,
-      "title": "Tokyo Story",
-      "year": 1953,
-      "rating": 8.1,
-      "poster": "./posters/tt0046438.jpg",
-      "genres": [
-        "Drama"
-      ],
-      "runtime": 137,
-      "fa": "داستان توکیو",
-      "summary": "زوجی سالخورده برای دیدن فرزندان و نوه‌هایشان به توکیو می‌روند، اما فرزندانشان وقت چندانی برای آن‌ها ندارند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q26060"
       }
     },
     {
@@ -5242,24 +5242,26 @@
       }
     },
     {
-      "id": "tt0050976",
+      "id": "tt0032138",
       "type": "movie",
       "rank": 244,
-      "title": "The Seventh Seal",
-      "year": 1957,
+      "title": "The Wizard of Oz",
+      "year": 1939,
       "rating": 8.1,
-      "poster": "./posters/tt0050976.jpg",
+      "poster": "./posters/tt0032138.jpg",
       "genres": [
-        "Drama",
-        "Fantasy"
+        "Adventure",
+        "Family",
+        "Fantasy",
+        "Musical"
       ],
-      "runtime": 96,
-      "fa": "مهر هفتم",
-      "summary": "در دوران طاعون سیاه، مردی هنگام بازی شطرنج با مرگ، در جست‌وجوی پاسخ پرسش‌هایی دربارهٔ زندگی، مرگ و وجود خداست.",
+      "runtime": 102,
+      "fa": "جادوگر شهر از",
+      "summary": "گردبادی دوروتی و سگش توتو را از کانزاس به سرزمین جادویی آز می‌برد. او همراه سه دوست تازه برای یافتن جادوگری راهی می‌شود که شاید بتواند راه خانه را نشانش دهد.",
       "summaryLanguage": "fa",
       "localization": {
         "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q217189"
+        "faUrl": "https://www.wikidata.org/entity/Q193695"
       }
     },
     {
@@ -5284,52 +5286,30 @@
       }
     },
     {
-      "id": "tt0032138",
+      "id": "tt0050976",
       "type": "movie",
       "rank": 246,
-      "title": "The Wizard of Oz",
-      "year": 1939,
+      "title": "The Seventh Seal",
+      "year": 1957,
       "rating": 8.1,
-      "poster": "./posters/tt0032138.jpg",
+      "poster": "./posters/tt0050976.jpg",
       "genres": [
-        "Adventure",
-        "Family",
-        "Fantasy",
-        "Musical"
+        "Drama",
+        "Fantasy"
       ],
-      "runtime": 102,
-      "fa": "جادوگر شهر از",
-      "summary": "گردبادی دوروتی و سگش توتو را از کانزاس به سرزمین جادویی آز می‌برد. او همراه سه دوست تازه برای یافتن جادوگری راهی می‌شود که شاید بتواند راه خانه را نشانش دهد.",
+      "runtime": 96,
+      "fa": "مهر هفتم",
+      "summary": "در دوران طاعون سیاه، مردی هنگام بازی شطرنج با مرگ، در جست‌وجوی پاسخ پرسش‌هایی دربارهٔ زندگی، مرگ و وجود خداست.",
       "summaryLanguage": "fa",
       "localization": {
         "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q193695"
-      }
-    },
-    {
-      "id": "tt0476735",
-      "type": "movie",
-      "rank": 247,
-      "title": "My Father and My Son",
-      "year": 2005,
-      "rating": 8.2,
-      "poster": "./posters/tt0476735.jpg",
-      "genres": [
-        "Drama"
-      ],
-      "runtime": 112,
-      "fa": "پدرم و پسرم",
-      "summary": "خانوادهٔ یک روزنامه‌نگار چپ‌گرا، پس از کودتای نظامی در ترکیهٔ دههٔ ۱۹۸۰، از هم می‌پاشد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q797577"
+        "faUrl": "https://www.wikidata.org/entity/Q217189"
       }
     },
     {
       "id": "tt4430212",
       "type": "movie",
-      "rank": 248,
+      "rank": 247,
       "title": "Drishyam",
       "year": 2015,
       "rating": 8.2,
@@ -5347,6 +5327,26 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q19824636"
+      }
+    },
+    {
+      "id": "tt0476735",
+      "type": "movie",
+      "rank": 248,
+      "title": "My Father and My Son",
+      "year": 2005,
+      "rating": 8.2,
+      "poster": "./posters/tt0476735.jpg",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": 112,
+      "fa": "پدرم و پسرم",
+      "summary": "خانوادهٔ یک روزنامه‌نگار چپ‌گرا، پس از کودتای نظامی در ترکیهٔ دههٔ ۱۹۸۰، از هم می‌پاشد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q797577"
       }
     },
     {
@@ -6394,25 +6394,9 @@
       }
     },
     {
-      "id": "tt0098904",
-      "type": "tv",
-      "rank": 47,
-      "title": "Seinfeld",
-      "year": 1989,
-      "rating": 8.8,
-      "poster": "./posters/tt0098904.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 22,
-      "fa": "ساینفلد",
-      "summary": "جری ساینفلد و سه دوستش در نیویورک، بر سر مسائل کوچک زندگی روزمره وارد بحث‌ها، سوءتفاهم‌ها و دردسرهای خنده‌دار می‌شوند.",
-      "summaryLanguage": "fa"
-    },
-    {
       "id": "tt0213338",
       "type": "tv",
-      "rank": 48,
+      "rank": 47,
       "title": "Cowboy Bebop",
       "year": 1998,
       "rating": 8.9,
@@ -6433,6 +6417,22 @@
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q101244908"
       }
+    },
+    {
+      "id": "tt0098904",
+      "type": "tv",
+      "rank": 48,
+      "title": "Seinfeld",
+      "year": 1989,
+      "rating": 8.8,
+      "poster": "./posters/tt0098904.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 22,
+      "fa": "ساینفلد",
+      "summary": "جری ساینفلد و سه دوستش در نیویورک، بر سر مسائل کوچک زندگی روزمره وارد بحث‌ها، سوءتفاهم‌ها و دردسرهای خنده‌دار می‌شوند.",
+      "summaryLanguage": "fa"
     },
     {
       "id": "tt2356777",
@@ -6606,9 +6606,30 @@
       }
     },
     {
-      "id": "tt7920978",
+      "id": "tt5622316",
       "type": "tv",
       "rank": 57,
+      "title": "The Chosen",
+      "year": 2017,
+      "rating": 9.1,
+      "poster": "https://m.media-amazon.com/images/M/MV5BN2I3NjBhYzAtY2RkMC00ZmYwLTkzNTctYzMwODI3YzY0NDJiXkEyXkFqcGc@._V1_.jpg",
+      "genres": [
+        "Biography",
+        "Drama",
+        "History"
+      ],
+      "runtime": 60,
+      "fa": "برگزیدگان",
+      "summary": "زندگی عیسی مسیح از نگاه کسانی دنبال می‌شود که با او آشنا می‌شوند و همراهش می‌مانند؛ در سرزمینی که زیر سلطهٔ امپراتوری روم است.",
+      "summaryLanguage": "fa",
+      "aliases": [
+        "برگزیده"
+      ]
+    },
+    {
+      "id": "tt7920978",
+      "type": "tv",
+      "rank": 58,
       "title": "Persona",
       "year": 2018,
       "rating": 8.9,
@@ -6627,27 +6648,6 @@
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q52152174"
       }
-    },
-    {
-      "id": "tt5622316",
-      "type": "tv",
-      "rank": 58,
-      "title": "The Chosen",
-      "year": 2017,
-      "rating": 9.1,
-      "poster": "https://m.media-amazon.com/images/M/MV5BN2I3NjBhYzAtY2RkMC00ZmYwLTkzNTctYzMwODI3YzY0NDJiXkEyXkFqcGc@._V1_.jpg",
-      "genres": [
-        "Biography",
-        "Drama",
-        "History"
-      ],
-      "runtime": 60,
-      "fa": "برگزیدگان",
-      "summary": "زندگی عیسی مسیح از نگاه کسانی دنبال می‌شود که با او آشنا می‌شوند و همراهش می‌مانند؛ در سرزمینی که زیر سلطهٔ امپراتوری روم است.",
-      "summaryLanguage": "fa",
-      "aliases": [
-        "برگزیده"
-      ]
     },
     {
       "id": "tt0108778",
@@ -7406,30 +7406,9 @@
       "summaryLanguage": "fa"
     },
     {
-      "id": "tt0248654",
-      "type": "tv",
-      "rank": 93,
-      "title": "Six Feet Under",
-      "year": 2001,
-      "rating": 8.7,
-      "poster": "./posters/tt0248654.jpg",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "runtime": 60,
-      "fa": "شش فوت زیر زمین",
-      "summary": "اعضای خانواده‌ای در لس‌آنجلس، کسب‌وکار خانوادگی کفن‌ودفن را اداره می‌کنند و در کنار کارشان، با مشکلات و رابطه‌های شخصی خودشان درگیرند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q216919"
-      }
-    },
-    {
       "id": "tt0434706",
       "type": "tv",
-      "rank": 94,
+      "rank": 93,
       "title": "Monster",
       "year": 2004,
       "rating": 8.8,
@@ -7448,6 +7427,27 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt0434706/"
+      }
+    },
+    {
+      "id": "tt0248654",
+      "type": "tv",
+      "rank": 94,
+      "title": "Six Feet Under",
+      "year": 2001,
+      "rating": 8.7,
+      "poster": "./posters/tt0248654.jpg",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "runtime": 60,
+      "fa": "شش فوت زیر زمین",
+      "summary": "اعضای خانواده‌ای در لس‌آنجلس، کسب‌وکار خانوادگی کفن‌ودفن را اداره می‌کنند و در کنار کارشان، با مشکلات و رابطه‌های شخصی خودشان درگیرند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q216919"
       }
     },
     {
@@ -7658,34 +7658,9 @@
       }
     },
     {
-      "id": "tt38268282",
-      "type": "tv",
-      "rank": 104,
-      "title": "Steel Ball Run: JoJo's Bizarre Adventure",
-      "year": 2026,
-      "rating": 9.3,
-      "poster": "./posters/tt38268282.jpg",
-      "genres": [
-        "Animation",
-        "Action",
-        "Adventure",
-        "Comedy",
-        "Drama",
-        "Fantasy"
-      ],
-      "runtime": null,
-      "fa": "دویدن با توپ فولادی: ماجراجویی عجیب جوجو",
-      "summary": "در آمریکای سال ۱۸۹۰، جانی جوستار، سوارکار سابقی که توان راه‌رفتن را از دست داده، با جیرو زپلی همراه می‌شود و در مسابقه‌ای خطرناک و رازآلود برای عبور از قاره شرکت می‌کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt38268282/"
-      }
-    },
-    {
       "id": "tt0407362",
       "type": "tv",
-      "rank": 105,
+      "rank": 104,
       "title": "Battlestar Galactica",
       "year": 2004,
       "rating": 8.7,
@@ -7703,6 +7678,29 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q237072"
+      }
+    },
+    {
+      "id": "tt0092455",
+      "type": "tv",
+      "rank": 105,
+      "title": "Star Trek: The Next Generation",
+      "year": 1987,
+      "rating": 8.7,
+      "poster": "./posters/tt0092455.jpg",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "runtime": 45,
+      "fa": "پیشتازان فضا: نسل بعدی",
+      "summary": "نزدیک به صد سال پس از مأموریت کاپیتان کرک، نسل تازه‌ای از افسران ناوگان ستاره‌ای با سفینهٔ انترپرایز به جست‌وجوی ناشناخته‌ها می‌روند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q16290"
       }
     },
     {
@@ -7727,26 +7725,28 @@
       }
     },
     {
-      "id": "tt0092455",
+      "id": "tt38268282",
       "type": "tv",
       "rank": 107,
-      "title": "Star Trek: The Next Generation",
-      "year": 1987,
-      "rating": 8.7,
-      "poster": "./posters/tt0092455.jpg",
+      "title": "Steel Ball Run: JoJo's Bizarre Adventure",
+      "year": 2026,
+      "rating": 9.3,
+      "poster": "./posters/tt38268282.jpg",
       "genres": [
+        "Animation",
         "Action",
         "Adventure",
+        "Comedy",
         "Drama",
-        "Sci-Fi"
+        "Fantasy"
       ],
-      "runtime": 45,
-      "fa": "پیشتازان فضا: نسل بعدی",
-      "summary": "نزدیک به صد سال پس از مأموریت کاپیتان کرک، نسل تازه‌ای از افسران ناوگان ستاره‌ای با سفینهٔ انترپرایز به جست‌وجوی ناشناخته‌ها می‌روند.",
+      "runtime": null,
+      "fa": "دویدن با توپ فولادی: ماجراجویی عجیب جوجو",
+      "summary": "در آمریکای سال ۱۸۹۰، جانی جوستار، سوارکار سابقی که توان راه‌رفتن را از دست داده، با جیرو زپلی همراه می‌شود و در مسابقه‌ای خطرناک و رازآلود برای عبور از قاره شرکت می‌کند.",
       "summaryLanguage": "fa",
       "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q16290"
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt38268282/"
       }
     },
     {
@@ -7790,29 +7790,9 @@
       }
     },
     {
-      "id": "tt0281491",
-      "type": "tv",
-      "rank": 110,
-      "title": "Still Game",
-      "year": 2002,
-      "rating": 8.9,
-      "poster": "./posters/tt0281491.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 29,
-      "fa": "بازی هنوز",
-      "summary": "جک و ویکتور، دو دوست بازنشسته در محله‌ای از گلاسگو، با دردسرهای سالمندی، همسایه‌ها و تغییرات دنیای امروز روبه‌رو می‌شوند و با شوخی و رفاقت، روزگار می‌گذرانند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt0281491/"
-      }
-    },
-    {
       "id": "tt16026746",
       "type": "tv",
-      "rank": 111,
+      "rank": 110,
       "title": "X-Men '97",
       "year": 2024,
       "rating": 8.7,
@@ -7831,6 +7811,26 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q109558622"
+      }
+    },
+    {
+      "id": "tt0281491",
+      "type": "tv",
+      "rank": 111,
+      "title": "Still Game",
+      "year": 2002,
+      "rating": 8.9,
+      "poster": "./posters/tt0281491.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 29,
+      "fa": "بازی هنوز",
+      "summary": "جک و ویکتور، دو دوست بازنشسته در محله‌ای از گلاسگو، با دردسرهای سالمندی، همسایه‌ها و تغییرات دنیای امروز روبه‌رو می‌شوند و با شوخی و رفاقت، روزگار می‌گذرانند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt0281491/"
       }
     },
     {
@@ -7994,9 +7994,31 @@
       }
     },
     {
-      "id": "tt0268093",
+      "id": "tt0086661",
       "type": "tv",
       "rank": 119,
+      "title": "The Adventures of Sherlock Holmes",
+      "year": 1984,
+      "rating": 8.7,
+      "poster": "./posters/tt0086661.jpg",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "runtime": 60,
+      "fa": "ماجراهای شرلوک هلمز",
+      "summary": "شرلوک هولمز و دکتر واتسون مجموعه‌ای از معماها و پرونده‌های دشوار را با مشاهده و استدلال حل می‌کنند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q387306"
+      }
+    },
+    {
+      "id": "tt0268093",
+      "type": "tv",
+      "rank": 120,
       "title": "Ramayan",
       "year": 1987,
       "rating": 9,
@@ -8016,28 +8038,6 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt0268093/"
-      }
-    },
-    {
-      "id": "tt0086661",
-      "type": "tv",
-      "rank": 120,
-      "title": "The Adventures of Sherlock Holmes",
-      "year": 1984,
-      "rating": 8.7,
-      "poster": "./posters/tt0086661.jpg",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "runtime": 60,
-      "fa": "ماجراهای شرلوک هلمز",
-      "summary": "شرلوک هولمز و دکتر واتسون مجموعه‌ای از معماها و پرونده‌های دشوار را با مشاهده و استدلال حل می‌کنند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q387306"
       }
     },
     {
@@ -9874,31 +9874,9 @@
       }
     },
     {
-      "id": "tt35495073",
-      "type": "tv",
-      "rank": 204,
-      "title": "Heated Rivalry",
-      "year": 2025,
-      "rating": 8.7,
-      "poster": "./posters/tt35495073.jpg",
-      "genres": [
-        "Drama",
-        "Romance",
-        "Sport"
-      ],
-      "runtime": 50,
-      "fa": "رقابت داغ",
-      "summary": "دو مرد که ستاره‌های رقیب هاکی هستند، به یکدیگر دل می‌بندند. آن‌ها باید رابطه‌شان را پنهان نگه دارند و هم‌زمان از پس فشار رقابت حرفه‌ای بربیایند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q136813219"
-      }
-    },
-    {
       "id": "tt13868972",
       "type": "tv",
-      "rank": 205,
+      "rank": 204,
       "title": "Rocket Boys",
       "year": 2022,
       "rating": 8.8,
@@ -9915,6 +9893,28 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt13868972/"
+      }
+    },
+    {
+      "id": "tt35495073",
+      "type": "tv",
+      "rank": 205,
+      "title": "Heated Rivalry",
+      "year": 2025,
+      "rating": 8.7,
+      "poster": "./posters/tt35495073.jpg",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Sport"
+      ],
+      "runtime": 50,
+      "fa": "رقابت داغ",
+      "summary": "دو مرد که ستاره‌های رقیب هاکی هستند، به یکدیگر دل می‌بندند. آن‌ها باید رابطه‌شان را پنهان نگه دارند و هم‌زمان از پس فشار رقابت حرفه‌ای بربیایند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q136813219"
       }
     },
     {
@@ -10571,9 +10571,30 @@
       }
     },
     {
-      "id": "tt1190634",
+      "id": "tt0290988",
       "type": "tv",
       "rank": 236,
+      "title": "Trailer Park Boys",
+      "year": 2001,
+      "rating": 8.5,
+      "poster": "./posters/tt0290988.jpg",
+      "genres": [
+        "Comedy",
+        "Crime"
+      ],
+      "runtime": 30,
+      "fa": "دیشت تو تریلـر پارک به یارو داد.",
+      "summary": "یک گروه مستندساز زندگی سه خلافکار خرده‌پا را در شهرکی از خانه‌های سیار دنبال می‌کند؛ جایی که نقشه‌های پول‌درآوردن و دردسرهای همسایگی، مدام آن‌ها را به گرفتاری تازه‌ای می‌کشانند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt0290988/"
+      }
+    },
+    {
+      "id": "tt1190634",
+      "type": "tv",
+      "rank": 237,
       "title": "The Boys",
       "year": 2019,
       "rating": 8.5,
@@ -10594,50 +10615,9 @@
       }
     },
     {
-      "id": "tt0290988",
-      "type": "tv",
-      "rank": 237,
-      "title": "Trailer Park Boys",
-      "year": 2001,
-      "rating": 8.5,
-      "poster": "./posters/tt0290988.jpg",
-      "genres": [
-        "Comedy",
-        "Crime"
-      ],
-      "runtime": 30,
-      "fa": "دیشت تو تریلـر پارک به یارو داد.",
-      "summary": "یک گروه مستندساز زندگی سه خلافکار خرده‌پا را در شهرکی از خانه‌های سیار دنبال می‌کند؛ جایی که نقشه‌های پول‌درآوردن و دردسرهای همسایگی، مدام آن‌ها را به گرفتاری تازه‌ای می‌کشانند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt0290988/"
-      }
-    },
-    {
-      "id": "tt3526078",
-      "type": "tv",
-      "rank": 238,
-      "title": "Schitt's Creek",
-      "year": 2015,
-      "rating": 8.5,
-      "poster": "./posters/tt3526078.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 22,
-      "fa": "شتز کریک",
-      "summary": "خانوادهٔ رز ثروتشان را از دست می‌دهند و به شهر کوچکی می‌روند که تنها دارایی باقی‌مانده‌شان است. عادت‌کردن به این زندگی تازه برای هیچ‌کدام آسان نیست.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q17111973"
-      }
-    },
-    {
       "id": "tt1492966",
       "type": "tv",
-      "rank": 239,
+      "rank": 238,
       "title": "Louie",
       "year": 2010,
       "rating": 8.5,
@@ -10653,6 +10633,26 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q23536"
+      }
+    },
+    {
+      "id": "tt3526078",
+      "type": "tv",
+      "rank": 239,
+      "title": "Schitt's Creek",
+      "year": 2015,
+      "rating": 8.5,
+      "poster": "./posters/tt3526078.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 22,
+      "fa": "شتز کریک",
+      "summary": "خانوادهٔ رز ثروتشان را از دست می‌دهند و به شهر کوچکی می‌روند که تنها دارایی باقی‌مانده‌شان است. عادت‌کردن به این زندگی تازه برای هیچ‌کدام آسان نیست.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q17111973"
       }
     },
     {
@@ -10743,9 +10743,32 @@
       }
     },
     {
-      "id": "tt2359704",
+      "id": "tt0373732",
       "type": "tv",
       "rank": 244,
+      "title": "The Boondocks",
+      "year": 2005,
+      "rating": 8.5,
+      "poster": "./posters/tt0373732.jpg",
+      "genres": [
+        "Animation",
+        "Action",
+        "Comedy",
+        "Drama"
+      ],
+      "runtime": 22,
+      "fa": "بونداک‌ها",
+      "summary": "هویی و رایلی به خانهٔ پدربزرگشان در حومهٔ شهر می‌روند. تفاوت نگاه دو برادر با پدربزرگ و همسایه‌ها، ماجراهای طنزآمیز تازه‌ای می‌سازد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt0373732/"
+      }
+    },
+    {
+      "id": "tt2359704",
+      "type": "tv",
+      "rank": 245,
       "title": "JoJo's Bizarre Adventure",
       "year": 2012,
       "rating": 8.6,
@@ -10766,29 +10789,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q28930028"
-      }
-    },
-    {
-      "id": "tt0373732",
-      "type": "tv",
-      "rank": 245,
-      "title": "The Boondocks",
-      "year": 2005,
-      "rating": 8.5,
-      "poster": "./posters/tt0373732.jpg",
-      "genres": [
-        "Animation",
-        "Action",
-        "Comedy",
-        "Drama"
-      ],
-      "runtime": 22,
-      "fa": "بونداک‌ها",
-      "summary": "هویی و رایلی به خانهٔ پدربزرگشان در حومهٔ شهر می‌روند. تفاوت نگاه دو برادر با پدربزرگ و همسایه‌ها، ماجراهای طنزآمیز تازه‌ای می‌سازد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt0373732/"
       }
     },
     {
@@ -10859,30 +10859,9 @@
       }
     },
     {
-      "id": "tt0088727",
-      "type": "tv",
-      "rank": 249,
-      "title": "Anne of Green Gables",
-      "year": 1985,
-      "rating": 8.6,
-      "poster": "./posters/tt0088727.jpg",
-      "genres": [
-        "Drama",
-        "Family"
-      ],
-      "runtime": 100,
-      "fa": "رویای سبز",
-      "summary": "آن شرلی، دختری یتیم و خیال‌پرداز، وارد خانهٔ یک خواهر و برادر در جزیرهٔ پرنس ادوارد می‌شود. او در خانهٔ تازه دوست و خانواده پیدا می‌کند و زندگی اطرافیانش را تغییر می‌دهد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q264901"
-      }
-    },
-    {
       "id": "tt0203082",
       "type": "tv",
-      "rank": 250,
+      "rank": 249,
       "title": "Rurouni Kenshin: Trust & Betrayal",
       "year": 1999,
       "rating": 8.6,
@@ -10904,6 +10883,27 @@
         "faUrl": "https://www.wikidata.org/entity/Q960246",
         "summarySource": "wikipedia-fa",
         "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D8%B1%D9%88%D8%B1%D9%88%D8%A6%D9%88%D9%86%DB%8C+%DA%A9%D9%86%D8%B4%DB%8C%D9%86%3A+%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF+%D9%88+%D8%AE%DB%8C%D8%A7%D9%86%D8%AA&oldid=44434874"
+      }
+    },
+    {
+      "id": "tt0088727",
+      "type": "tv",
+      "rank": 250,
+      "title": "Anne of Green Gables",
+      "year": 1985,
+      "rating": 8.6,
+      "poster": "./posters/tt0088727.jpg",
+      "genres": [
+        "Drama",
+        "Family"
+      ],
+      "runtime": 100,
+      "fa": "رویای سبز",
+      "summary": "آن شرلی، دختری یتیم و خیال‌پرداز، وارد خانهٔ یک خواهر و برادر در جزیرهٔ پرنس ادوارد می‌شود. او در خانهٔ تازه دوست و خانواده پیدا می‌کند و زندگی اطرافیانش را تغییر می‌دهد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q264901"
       }
     }
   ],
