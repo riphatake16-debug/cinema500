@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": "7a67074e6cea8f43a32d159d02a606f131a0e06251dd93edd7ef03f88051a32e",
+  "version": "c62be611758f76e830da96293bc3771fd646e6a7e69944f13682f00f4aa6a095",
   "status": "ok",
-  "retrievedAt": "2026-12-12T14:54:38+00:00",
-  "checkedAt": "2026-12-12T14:54:38+00:00",
+  "retrievedAt": "2026-12-13T05:59:35+00:00",
+  "checkedAt": "2026-12-13T05:59:35+00:00",
   "refreshMinutes": 60,
   "source": {
     "provider": "imdb-public-chart-cache",
@@ -1891,33 +1891,9 @@
       }
     },
     {
-      "id": "tt2056785",
-      "type": "movie",
-      "rank": 91,
-      "title": "Wildwood",
-      "year": 2026,
-      "rating": 8.5,
-      "poster": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_.jpg",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Fantasy"
-      ],
-      "runtime": 130,
-      "fa": "وایلدوود (فیلم)",
-      "summary": "وایلدوود (به انگلیسی: Wildwood) یک فیلم پویانمایی استاپ‌موشن آمریکایی محصول ۲۰۲۶ در ژانر فانتزی تاریک حماسی به کارگردانی تراویس نایت و نویسندگی کریس باتلر است که بر اساس رمانی به همین نام اثر کالین ملوی و کارسون الیس ساخته شده است. این انیمیشن توسط لایکا تولید شده که ششمین پویانمایی استاپ‌موشن خود را می‌سازد. در این فیلم کری مولیگان، پیتون الیزابت لی، جیکوب ترمبلی، ریچارد ئی. گرانت، آکوافینا، آماندلا استنبرگ، تام ویتس، چارلی دی، بلایث دانر، آرتور نایت، آنجلا باست و ماهرشالا علی. صداپیشگی می‌کنند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q123058740",
-        "summarySource": "wikipedia-fa",
-        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%88%D8%A7%DB%8C%D9%84%D8%AF%D9%88%D9%88%D8%AF+%28%D9%81%DB%8C%D9%84%D9%85%29&oldid=44851306"
-      }
-    },
-    {
       "id": "tt0087843",
       "type": "movie",
-      "rank": 92,
+      "rank": 91,
       "title": "Once Upon a Time in America",
       "year": 1984,
       "rating": 8.3,
@@ -1938,7 +1914,7 @@
     {
       "id": "tt7286456",
       "type": "movie",
-      "rank": 93,
+      "rank": 92,
       "title": "Joker",
       "year": 2019,
       "rating": 8.3,
@@ -1951,6 +1927,30 @@
       "fa": "جوکر",
       "summary": "آرتور فلک تلاش می‌کند در گاتهام کمدین شود، اما زندگی‌اش با بی‌اعتنایی و بدرفتاری دیگران همراه است. اتفاق‌های پی‌درپی او را به خشونت و هویت تازهٔ جوکر نزدیک می‌کنند.",
       "summaryLanguage": "fa"
+    },
+    {
+      "id": "tt2056785",
+      "type": "movie",
+      "rank": 93,
+      "title": "Wildwood",
+      "year": 2026,
+      "rating": 8.5,
+      "poster": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_.jpg",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "runtime": 130,
+      "fa": "وایلدوود (فیلم)",
+      "summary": "وایلدوود (به انگلیسی: Wildwood) یک فیلم پویانمایی استاپ‌موشن آمریکایی محصول ۲۰۲۶ در ژانر فانتزی تاریک حماسی به کارگردانی تراویس نایت و نویسندگی کریس باتلر است که بر اساس رمانی به همین نام اثر کالین ملوی و کارسون الیس ساخته شده است. این انیمیشن توسط لایکا تولید شده که ششمین پویانمایی استاپ‌موشن خود را می‌سازد. در این فیلم کری مولیگان، پیتون الیزابت لی، جیکوب ترمبلی، ریچارد ئی. گرانت، آکوافینا، آماندلا استنبرگ، تام ویتس، چارلی دی، بلایث دانر، آرتور نایت، آنجلا باست و ماهرشالا علی. صداپیشگی می‌کنند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q123058740",
+        "summarySource": "wikipedia-fa",
+        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%88%D8%A7%DB%8C%D9%84%D8%AF%D9%88%D9%88%D8%AF+%28%D9%81%DB%8C%D9%84%D9%85%29&oldid=44851306"
+      }
     },
     {
       "id": "tt0435761",
@@ -2835,9 +2835,30 @@
       }
     },
     {
-      "id": "tt0055031",
+      "id": "tt0107290",
       "type": "movie",
       "rank": 135,
+      "title": "Jurassic Park",
+      "year": 1993,
+      "rating": 8.2,
+      "poster": "./posters/tt0107290.jpg",
+      "genres": [
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "runtime": 127,
+      "fa": "پارک ژوراسیک",
+      "summary": "با قطع برق یک پارک تفریحی و فرار دایناسورهای شبیه‌سازی‌شده، یک دیرینه‌شناس باید از دو کودک محافظت کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q167726"
+      }
+    },
+    {
+      "id": "tt0055031",
+      "type": "movie",
+      "rank": 136,
       "title": "Judgment at Nuremberg",
       "year": 1961,
       "rating": 8.3,
@@ -2854,27 +2875,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q309545"
-      }
-    },
-    {
-      "id": "tt0107290",
-      "type": "movie",
-      "rank": 136,
-      "title": "Jurassic Park",
-      "year": 1993,
-      "rating": 8.2,
-      "poster": "./posters/tt0107290.jpg",
-      "genres": [
-        "Adventure",
-        "Sci-Fi"
-      ],
-      "runtime": 127,
-      "fa": "پارک ژوراسیک",
-      "summary": "با قطع برق یک پارک تفریحی و فرار دایناسورهای شبیه‌سازی‌شده، یک دیرینه‌شناس باید از دو کودک محافظت کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q167726"
       }
     },
     {
@@ -5026,30 +5026,9 @@
       }
     },
     {
-      "id": "tt0118715",
-      "type": "movie",
-      "rank": 234,
-      "title": "The Big Lebowski",
-      "year": 1998,
-      "rating": 8.1,
-      "poster": "./posters/tt0118715.jpg",
-      "genres": [
-        "Comedy",
-        "Crime"
-      ],
-      "runtime": 117,
-      "fa": "لباوسکی بزرگ",
-      "summary": "جف لبوسکی، معروف به «دود»، با میلیونری هم‌نام اشتباه گرفته می‌شود و برای جبران خسارت فرشش، از دوستان بولینگ‌بازش کمک می‌گیرد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q337078"
-      }
-    },
-    {
       "id": "tt1028532",
       "type": "movie",
-      "rank": 235,
+      "rank": 234,
       "title": "Hachi: A Dog's Tale",
       "year": 2009,
       "rating": 8.1,
@@ -5066,6 +5045,27 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q59249"
+      }
+    },
+    {
+      "id": "tt0118715",
+      "type": "movie",
+      "rank": 235,
+      "title": "The Big Lebowski",
+      "year": 1998,
+      "rating": 8.1,
+      "poster": "./posters/tt0118715.jpg",
+      "genres": [
+        "Comedy",
+        "Crime"
+      ],
+      "runtime": 117,
+      "fa": "لباوسکی بزرگ",
+      "summary": "جف لبوسکی، معروف به «دود»، با میلیونری هم‌نام اشتباه گرفته می‌شود و برای جبران خسارت فرشش، از دوستان بولینگ‌بازش کمک می‌گیرد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q337078"
       }
     },
     {
@@ -5372,29 +5372,27 @@
       }
     },
     {
-      "id": "tt20850406",
+      "id": "tt1954470",
       "type": "movie",
       "rank": 250,
-      "title": "Sita Ramam",
-      "year": 2022,
-      "rating": 8.5,
-      "poster": "https://m.media-amazon.com/images/M/MV5BMTZhYzViMWMtMjNhMi00ZGMwLWJhMGItNzUwYWJlMjJjNGI1XkEyXkFqcGc@._V1_.jpg",
+      "title": "Gangs of Wasseypur",
+      "year": 2012,
+      "rating": 8.2,
+      "poster": "./posters/tt1954470.jpg",
       "genres": [
         "Action",
+        "Comedy",
+        "Crime",
         "Drama",
-        "Musical",
-        "Mystery",
-        "Romance"
+        "Thriller"
       ],
-      "runtime": 163,
-      "fa": "سیتا رامام",
-      "summary": "سیتا رامام (به انگلیسی: Sita Ramam) فیلمی هندی محصول سال ۲۰۲۲ و به کارگردانی هانا راغواپودی است. در این فیلم بازیگرانی همچون دولکوئر سلمان، مرونال تاکور، راشمیکا ماندانا، سومانت، ساچین خدکار، پراکاش راج، بومیکا چاولا، تینو آناند و جیشو سنگوپتا ایفای نقش کرده‌اند.",
+      "runtime": 321,
+      "fa": "گنگ‌های پلیس، که توسط خبرچینان بی‌شمار هدایت می‌شدند،.",
+      "summary": "درگیری سلطان و شاهد خان به اخراج خان از واسپور می‌انجامد و دشمنی خونینی را شعله‌ور می‌کند که سه نسل ادامه می‌یابد.",
       "summaryLanguage": "fa",
       "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q113455828",
-        "summarySource": "wikipedia-fa",
-        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D8%B3%DB%8C%D8%AA%D8%A7+%D8%B1%D8%A7%D9%85%D8%A7%D9%85&oldid=43483691"
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt1954470/"
       }
     },
     {
@@ -6606,30 +6604,9 @@
       }
     },
     {
-      "id": "tt5622316",
-      "type": "tv",
-      "rank": 57,
-      "title": "The Chosen",
-      "year": 2017,
-      "rating": 9.1,
-      "poster": "https://m.media-amazon.com/images/M/MV5BN2I3NjBhYzAtY2RkMC00ZmYwLTkzNTctYzMwODI3YzY0NDJiXkEyXkFqcGc@._V1_.jpg",
-      "genres": [
-        "Biography",
-        "Drama",
-        "History"
-      ],
-      "runtime": 60,
-      "fa": "برگزیدگان",
-      "summary": "زندگی عیسی مسیح از نگاه کسانی دنبال می‌شود که با او آشنا می‌شوند و همراهش می‌مانند؛ در سرزمینی که زیر سلطهٔ امپراتوری روم است.",
-      "summaryLanguage": "fa",
-      "aliases": [
-        "برگزیده"
-      ]
-    },
-    {
       "id": "tt7920978",
       "type": "tv",
-      "rank": 58,
+      "rank": 57,
       "title": "Persona",
       "year": 2018,
       "rating": 8.9,
@@ -6648,6 +6625,27 @@
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q52152174"
       }
+    },
+    {
+      "id": "tt5622316",
+      "type": "tv",
+      "rank": 58,
+      "title": "The Chosen",
+      "year": 2017,
+      "rating": 9.1,
+      "poster": "https://m.media-amazon.com/images/M/MV5BN2I3NjBhYzAtY2RkMC00ZmYwLTkzNTctYzMwODI3YzY0NDJiXkEyXkFqcGc@._V1_.jpg",
+      "genres": [
+        "Biography",
+        "Drama",
+        "History"
+      ],
+      "runtime": 60,
+      "fa": "برگزیدگان",
+      "summary": "زندگی عیسی مسیح از نگاه کسانی دنبال می‌شود که با او آشنا می‌شوند و همراهش می‌مانند؛ در سرزمینی که زیر سلطهٔ امپراتوری روم است.",
+      "summaryLanguage": "fa",
+      "aliases": [
+        "برگزیده"
+      ]
     },
     {
       "id": "tt0108778",
@@ -7406,9 +7404,30 @@
       "summaryLanguage": "fa"
     },
     {
-      "id": "tt0434706",
+      "id": "tt0248654",
       "type": "tv",
       "rank": 93,
+      "title": "Six Feet Under",
+      "year": 2001,
+      "rating": 8.7,
+      "poster": "./posters/tt0248654.jpg",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "runtime": 60,
+      "fa": "شش فوت زیر زمین",
+      "summary": "اعضای خانواده‌ای در لس‌آنجلس، کسب‌وکار خانوادگی کفن‌ودفن را اداره می‌کنند و در کنار کارشان، با مشکلات و رابطه‌های شخصی خودشان درگیرند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q216919"
+      }
+    },
+    {
+      "id": "tt0434706",
+      "type": "tv",
+      "rank": 94,
       "title": "Monster",
       "year": 2004,
       "rating": 8.8,
@@ -7427,27 +7446,6 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt0434706/"
-      }
-    },
-    {
-      "id": "tt0248654",
-      "type": "tv",
-      "rank": 94,
-      "title": "Six Feet Under",
-      "year": 2001,
-      "rating": 8.7,
-      "poster": "./posters/tt0248654.jpg",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "runtime": 60,
-      "fa": "شش فوت زیر زمین",
-      "summary": "اعضای خانواده‌ای در لس‌آنجلس، کسب‌وکار خانوادگی کفن‌ودفن را اداره می‌کنند و در کنار کارشان، با مشکلات و رابطه‌های شخصی خودشان درگیرند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q216919"
       }
     },
     {
@@ -7790,9 +7788,29 @@
       }
     },
     {
-      "id": "tt16026746",
+      "id": "tt0281491",
       "type": "tv",
       "rank": 110,
+      "title": "Still Game",
+      "year": 2002,
+      "rating": 8.9,
+      "poster": "./posters/tt0281491.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 29,
+      "fa": "بازی هنوز",
+      "summary": "جک و ویکتور، دو دوست بازنشسته در محله‌ای از گلاسگو، با دردسرهای سالمندی، همسایه‌ها و تغییرات دنیای امروز روبه‌رو می‌شوند و با شوخی و رفاقت، روزگار می‌گذرانند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt0281491/"
+      }
+    },
+    {
+      "id": "tt16026746",
+      "type": "tv",
+      "rank": 111,
       "title": "X-Men '97",
       "year": 2024,
       "rating": 8.7,
@@ -7811,26 +7829,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q109558622"
-      }
-    },
-    {
-      "id": "tt0281491",
-      "type": "tv",
-      "rank": 111,
-      "title": "Still Game",
-      "year": 2002,
-      "rating": 8.9,
-      "poster": "./posters/tt0281491.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 29,
-      "fa": "بازی هنوز",
-      "summary": "جک و ویکتور، دو دوست بازنشسته در محله‌ای از گلاسگو، با دردسرهای سالمندی، همسایه‌ها و تغییرات دنیای امروز روبه‌رو می‌شوند و با شوخی و رفاقت، روزگار می‌گذرانند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt0281491/"
       }
     },
     {
@@ -8452,26 +8450,9 @@
       }
     },
     {
-      "id": "tt13991232",
-      "type": "tv",
-      "rank": 140,
-      "title": "1883",
-      "year": 2021,
-      "rating": 8.6,
-      "poster": "./posters/tt13991232.jpg",
-      "genres": [
-        "Drama",
-        "Western"
-      ],
-      "runtime": 60,
-      "fa": "",
-      "summary": "خانوادهٔ داتن در آمریکای پس از جنگ داخلی، همراه کاروانی از مهاجران راهی غرب می‌شوند؛ سفری سخت و خطرناک به امید پیدا کردن جایی برای زندگی بهتر.",
-      "summaryLanguage": "fa"
-    },
-    {
       "id": "tt30263074",
       "type": "tv",
-      "rank": 141,
+      "rank": 140,
       "title": "Sapne Vs Everyone",
       "year": 2023,
       "rating": 9.2,
@@ -8487,6 +8468,23 @@
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt30263074/"
       }
+    },
+    {
+      "id": "tt13991232",
+      "type": "tv",
+      "rank": 141,
+      "title": "1883",
+      "year": 2021,
+      "rating": 8.6,
+      "poster": "./posters/tt13991232.jpg",
+      "genres": [
+        "Drama",
+        "Western"
+      ],
+      "runtime": 60,
+      "fa": "",
+      "summary": "خانوادهٔ داتن در آمریکای پس از جنگ داخلی، همراه کاروانی از مهاجران راهی غرب می‌شوند؛ سفری سخت و خطرناک به امید پیدا کردن جایی برای زندگی بهتر.",
+      "summaryLanguage": "fa"
     },
     {
       "id": "tt3322312",
@@ -9519,9 +9517,31 @@
       }
     },
     {
-      "id": "tt0314979",
+      "id": "tt2701582",
       "type": "tv",
       "rank": 189,
+      "title": "Endeavour",
+      "year": 2012,
+      "rating": 8.6,
+      "poster": "./posters/tt2701582.jpg",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "runtime": 90,
+      "fa": "اندور (سریال تلویزیونی)",
+      "summary": "در دههٔ ۱۹۶۰، اندور مورسِ جوان همراه با همکار باتجربه‌اش فرد ترزدی، در آغاز دوران خدمتش پرونده‌هایی را در آکسفورد بررسی می‌کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q2151914"
+      }
+    },
+    {
+      "id": "tt0314979",
+      "type": "tv",
+      "rank": 190,
       "title": "Battlestar Galactica",
       "year": 2003,
       "rating": 8.5,
@@ -9539,28 +9559,6 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt0314979/"
-      }
-    },
-    {
-      "id": "tt2701582",
-      "type": "tv",
-      "rank": 190,
-      "title": "Endeavour",
-      "year": 2012,
-      "rating": 8.6,
-      "poster": "./posters/tt2701582.jpg",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "runtime": 90,
-      "fa": "اندور (سریال تلویزیونی)",
-      "summary": "در دههٔ ۱۹۶۰، اندور مورسِ جوان همراه با همکار باتجربه‌اش فرد ترزدی، در آغاز دوران خدمتش پرونده‌هایی را در آکسفورد بررسی می‌کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q2151914"
       }
     },
     {
@@ -9810,29 +9808,9 @@
       }
     },
     {
-      "id": "tt4082744",
-      "type": "tv",
-      "rank": 201,
-      "title": "Detectorists",
-      "year": 2014,
-      "rating": 8.6,
-      "poster": "./posters/tt4082744.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 30,
-      "fa": "آشکارسازها",
-      "summary": "دو دوست با دستگاه فلزیاب در مزرعه‌ها و دشت‌ها دنبال گنج می‌گردند؛ به امید کشفی بزرگ و فرصتی برای فاصله‌گرفتن از یکنواختی زندگی.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt4082744/"
-      }
-    },
-    {
       "id": "tt9335498",
       "type": "tv",
-      "rank": 202,
+      "rank": 201,
       "title": "Demon Slayer: Kimetsu no Yaiba",
       "year": 2019,
       "rating": 8.5,
@@ -9851,6 +9829,26 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt9335498/"
+      }
+    },
+    {
+      "id": "tt4082744",
+      "type": "tv",
+      "rank": 202,
+      "title": "Detectorists",
+      "year": 2014,
+      "rating": 8.6,
+      "poster": "./posters/tt4082744.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 30,
+      "fa": "آشکارسازها",
+      "summary": "دو دوست با دستگاه فلزیاب در مزرعه‌ها و دشت‌ها دنبال گنج می‌گردند؛ به امید کشفی بزرگ و فرصتی برای فاصله‌گرفتن از یکنواختی زندگی.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt4082744/"
       }
     },
     {
@@ -9874,31 +9872,9 @@
       }
     },
     {
-      "id": "tt13868972",
-      "type": "tv",
-      "rank": 204,
-      "title": "Rocket Boys",
-      "year": 2022,
-      "rating": 8.8,
-      "poster": "./posters/tt13868972.jpg",
-      "genres": [
-        "Biography",
-        "Drama",
-        "History"
-      ],
-      "runtime": 45,
-      "fa": "پسران موشک",
-      "summary": "زندگی و همکاری هومی بابا و ویکرام سارابهای، دو دانشمند برجستهٔ هند، در مسیر شکل‌گیری برنامه‌های هسته‌ای و فضایی کشورشان و در میان چالش‌های علمی، سیاسی و شخصی روایت می‌شود.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt13868972/"
-      }
-    },
-    {
       "id": "tt35495073",
       "type": "tv",
-      "rank": 205,
+      "rank": 204,
       "title": "Heated Rivalry",
       "year": 2025,
       "rating": 8.7,
@@ -9915,6 +9891,28 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q136813219"
+      }
+    },
+    {
+      "id": "tt13868972",
+      "type": "tv",
+      "rank": 205,
+      "title": "Rocket Boys",
+      "year": 2022,
+      "rating": 8.8,
+      "poster": "./posters/tt13868972.jpg",
+      "genres": [
+        "Biography",
+        "Drama",
+        "History"
+      ],
+      "runtime": 45,
+      "fa": "پسران موشک",
+      "summary": "زندگی و همکاری هومی بابا و ویکرام سارابهای، دو دانشمند برجستهٔ هند، در مسیر شکل‌گیری برنامه‌های هسته‌ای و فضایی کشورشان و در میان چالش‌های علمی، سیاسی و شخصی روایت می‌شود.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt13868972/"
       }
     },
     {
@@ -10859,30 +10857,27 @@
       }
     },
     {
-      "id": "tt0203082",
+      "id": "tt3212600",
       "type": "tv",
       "rank": 249,
-      "title": "Rurouni Kenshin: Trust & Betrayal",
-      "year": 1999,
-      "rating": 8.6,
-      "poster": "https://m.media-amazon.com/images/M/MV5BOGNmMzUzOTItMjJjOC00MzMwLWJhMmQtNDE0NjFhNjM5YzhhXkEyXkFqcGc@._V1_.jpg",
+      "title": "Mahabharat",
+      "year": 2013,
+      "rating": 8.7,
+      "poster": "https://m.media-amazon.com/images/M/MV5BYzM1MmNhMGQtNDliNy00ZDIwLTg1MDQtN2NjZjUyNTg2MGMxXkEyXkFqcGc@._V1_.jpg",
       "genres": [
-        "Animation",
-        "Action",
-        "Adventure",
         "Drama",
         "History",
-        "Romance"
+        "War"
       ],
-      "runtime": 30,
-      "fa": "روروئونی کنشین: اعتماد و خیانت",
-      "summary": "روروئونی کنشین: اعتماد و خیانت (ژاپنی: るろうに剣心 -明治剣客浪漫譚- 追憶編, هپبورن: Rurōni Kenshin -Meiji Kenkaku Rōman Tan- Tsuioku-hen) ؛(به انگلیسی: Rurouni Kenshin: Trust & Betrayal) یک اووی‌ای (انیمه) ژاپنی به کارگردانی کازوهیرو فوروهاشی است که بر اساس مجموعه مانگای روروئونی کنشین اثر نوبوهیرو واستوکی ساخته شده است.",
+      "runtime": 20,
+      "fa": "مهاباراتا",
+      "summary": "مادر همه جنگ‌ها، مظهر همه رقابت‌ها، کانون احساسات، ناامنی‌ها، حسادت‌ها و بازی قدرت - مهاباراتا.",
       "summaryLanguage": "fa",
       "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q960246",
-        "summarySource": "wikipedia-fa",
-        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D8%B1%D9%88%D8%B1%D9%88%D8%A6%D9%88%D9%86%DB%8C+%DA%A9%D9%86%D8%B4%DB%8C%D9%86%3A+%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF+%D9%88+%D8%AE%DB%8C%D8%A7%D9%86%D8%AA&oldid=44434874"
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt3212600/",
+        "summarySource": "mymemory",
+        "summaryUrl": "https://www.imdb.com/title/tt3212600/"
       }
     },
     {
@@ -11012,30 +11007,6 @@
       "summarySource": "https://v3-cinemeta.strem.io/meta/movie/tt10431500.json"
     },
     {
-      "id": "tt3212600",
-      "type": "tv",
-      "rank": null,
-      "title": "Mahabharat",
-      "year": 2013,
-      "rating": 8.7,
-      "poster": "https://m.media-amazon.com/images/M/MV5BYzM1MmNhMGQtNDliNy00ZDIwLTg1MDQtN2NjZjUyNTg2MGMxXkEyXkFqcGc@._V1_.jpg",
-      "genres": [
-        "Drama",
-        "History",
-        "War"
-      ],
-      "runtime": 20,
-      "fa": "مهاباراتا",
-      "summary": "مادر همه جنگ‌ها، مظهر همه رقابت‌ها، کانون احساسات، ناامنی‌ها، حسادت‌ها و بازی قدرت - مهاباراتا.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt3212600/",
-        "summarySource": "mymemory",
-        "summaryUrl": "https://www.imdb.com/title/tt3212600/"
-      }
-    },
-    {
       "id": "tt1983079",
       "type": "tv",
       "rank": null,
@@ -11145,24 +11116,6 @@
       }
     },
     {
-      "id": "tt1954470",
-      "type": "movie",
-      "rank": null,
-      "title": "Gangs of Wasseypur",
-      "year": 2012,
-      "rating": 8.2,
-      "poster": "./posters/tt1954470.jpg",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Crime"
-      ],
-      "runtime": 321,
-      "fa": "",
-      "summary": "درگیری سلطان و شاهد خان به اخراج خان از واسپور می‌انجامد و دشمنی خونینی را شعله‌ور می‌کند که سه نسل ادامه می‌یابد.",
-      "summaryLanguage": "fa"
-    },
-    {
       "id": "tt7019842",
       "type": "movie",
       "rank": null,
@@ -11203,6 +11156,59 @@
       "summary": "کارکنان یک شرکت کوچک وظیفه دارند آدم‌ها را خوشحال کنند؛ اما هر مشتری آن‌ها را وارد ماجرایی عجیب و گاهی خطرناک می‌کند.",
       "summaryLanguage": "fa",
       "summarySource": "https://v3-cinemeta.strem.io/meta/series/tt12074628.json"
+    },
+    {
+      "id": "tt20850406",
+      "type": "movie",
+      "rank": null,
+      "title": "Sita Ramam",
+      "year": 2022,
+      "rating": 8.5,
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTZhYzViMWMtMjNhMi00ZGMwLWJhMGItNzUwYWJlMjJjNGI1XkEyXkFqcGc@._V1_.jpg",
+      "genres": [
+        "Action",
+        "Drama",
+        "Musical",
+        "Mystery",
+        "Romance"
+      ],
+      "runtime": 163,
+      "fa": "سیتا رامام",
+      "summary": "سیتا رامام (به انگلیسی: Sita Ramam) فیلمی هندی محصول سال ۲۰۲۲ و به کارگردانی هانا راغواپودی است. در این فیلم بازیگرانی همچون دولکوئر سلمان، مرونال تاکور، راشمیکا ماندانا، سومانت، ساچین خدکار، پراکاش راج، بومیکا چاولا، تینو آناند و جیشو سنگوپتا ایفای نقش کرده‌اند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q113455828",
+        "summarySource": "wikipedia-fa",
+        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D8%B3%DB%8C%D8%AA%D8%A7+%D8%B1%D8%A7%D9%85%D8%A7%D9%85&oldid=43483691"
+      }
+    },
+    {
+      "id": "tt0203082",
+      "type": "tv",
+      "rank": null,
+      "title": "Rurouni Kenshin: Trust & Betrayal",
+      "year": 1999,
+      "rating": 8.6,
+      "poster": "https://m.media-amazon.com/images/M/MV5BOGNmMzUzOTItMjJjOC00MzMwLWJhMmQtNDE0NjFhNjM5YzhhXkEyXkFqcGc@._V1_.jpg",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Drama",
+        "History",
+        "Romance"
+      ],
+      "runtime": 30,
+      "fa": "روروئونی کنشین: اعتماد و خیانت",
+      "summary": "روروئونی کنشین: اعتماد و خیانت (ژاپنی: るろうに剣心 -明治剣客浪漫譚- 追憶編, هپبورن: Rurōni Kenshin -Meiji Kenkaku Rōman Tan- Tsuioku-hen) ؛(به انگلیسی: Rurouni Kenshin: Trust & Betrayal) یک اووی‌ای (انیمه) ژاپنی به کارگردانی کازوهیرو فوروهاشی است که بر اساس مجموعه مانگای روروئونی کنشین اثر نوبوهیرو واستوکی ساخته شده است.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q960246",
+        "summarySource": "wikipedia-fa",
+        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D8%B1%D9%88%D8%B1%D9%88%D8%A6%D9%88%D9%86%DB%8C+%DA%A9%D9%86%D8%B4%DB%8C%D9%86%3A+%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF+%D9%88+%D8%AE%DB%8C%D8%A7%D9%86%D8%AA&oldid=44434874"
+      }
     }
   ]
 }
