@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": "c62be611758f76e830da96293bc3771fd646e6a7e69944f13682f00f4aa6a095",
+  "version": "f91f743a79f85d943ee093cc016adcc5452cbfe09a22981bbc7da615432c1abd",
   "status": "ok",
-  "retrievedAt": "2026-12-13T05:59:35+00:00",
-  "checkedAt": "2026-12-13T05:59:35+00:00",
+  "retrievedAt": "2026-12-14T10:01:40+00:00",
+  "checkedAt": "2026-12-14T10:01:40+00:00",
   "refreshMinutes": 60,
   "source": {
     "provider": "imdb-public-chart-cache",
@@ -1859,7 +1859,7 @@
         "Drama",
         "Fantasy"
       ],
-      "runtime": 172,
+      "runtime": 173,
       "fa": "ادیسه",
       "summary": "اودیسئوس پس از جنگ تروا سفری پرخطر را برای بازگشت به خانه در ایتاکا آغاز می‌کند؛ سفری در میان هیولاها، وسوسه‌ها و نیروهای اساطیری، با الهام از حماسهٔ هومر.",
       "summaryLanguage": "fa",
@@ -1929,33 +1929,9 @@
       "summaryLanguage": "fa"
     },
     {
-      "id": "tt2056785",
-      "type": "movie",
-      "rank": 93,
-      "title": "Wildwood",
-      "year": 2026,
-      "rating": 8.5,
-      "poster": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_.jpg",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Fantasy"
-      ],
-      "runtime": 130,
-      "fa": "وایلدوود (فیلم)",
-      "summary": "وایلدوود (به انگلیسی: Wildwood) یک فیلم پویانمایی استاپ‌موشن آمریکایی محصول ۲۰۲۶ در ژانر فانتزی تاریک حماسی به کارگردانی تراویس نایت و نویسندگی کریس باتلر است که بر اساس رمانی به همین نام اثر کالین ملوی و کارسون الیس ساخته شده است. این انیمیشن توسط لایکا تولید شده که ششمین پویانمایی استاپ‌موشن خود را می‌سازد. در این فیلم کری مولیگان، پیتون الیزابت لی، جیکوب ترمبلی، ریچارد ئی. گرانت، آکوافینا، آماندلا استنبرگ، تام ویتس، چارلی دی، بلایث دانر، آرتور نایت، آنجلا باست و ماهرشالا علی. صداپیشگی می‌کنند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q123058740",
-        "summarySource": "wikipedia-fa",
-        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%88%D8%A7%DB%8C%D9%84%D8%AF%D9%88%D9%88%D8%AF+%28%D9%81%DB%8C%D9%84%D9%85%29&oldid=44851306"
-      }
-    },
-    {
       "id": "tt0435761",
       "type": "movie",
-      "rank": 94,
+      "rank": 93,
       "title": "Toy Story 3",
       "year": 2010,
       "rating": 8.3,
@@ -1979,7 +1955,7 @@
     {
       "id": "tt0086190",
       "type": "movie",
-      "rank": 95,
+      "rank": 94,
       "title": "Star Wars: Episode VI - Return of the Jedi",
       "year": 1983,
       "rating": 8.3,
@@ -2002,7 +1978,7 @@
     {
       "id": "tt0091251",
       "type": "movie",
-      "rank": 96,
+      "rank": 95,
       "title": "Come and See",
       "year": 1985,
       "rating": 8.3,
@@ -2024,7 +2000,7 @@
     {
       "id": "tt1255953",
       "type": "movie",
-      "rank": 97,
+      "rank": 96,
       "title": "Incendies",
       "year": 2010,
       "rating": 8.3,
@@ -2046,7 +2022,7 @@
     {
       "id": "tt0180093",
       "type": "movie",
-      "rank": 98,
+      "rank": 97,
       "title": "Requiem for a Dream",
       "year": 2000,
       "rating": 8.3,
@@ -2066,7 +2042,7 @@
     {
       "id": "tt0044741",
       "type": "movie",
-      "rank": 99,
+      "rank": 98,
       "title": "Ikiru",
       "year": 1952,
       "rating": 8.3,
@@ -2086,7 +2062,7 @@
     {
       "id": "tt2106476",
       "type": "movie",
-      "rank": 100,
+      "rank": 99,
       "title": "The Hunt",
       "year": 2012,
       "rating": 8.3,
@@ -2101,6 +2077,30 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q32303"
+      }
+    },
+    {
+      "id": "tt2056785",
+      "type": "movie",
+      "rank": 100,
+      "title": "Wildwood",
+      "year": 2026,
+      "rating": 8.5,
+      "poster": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_.jpg",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "runtime": 130,
+      "fa": "وایلدوود (فیلم)",
+      "summary": "وایلدوود (به انگلیسی: Wildwood) یک فیلم پویانمایی استاپ‌موشن آمریکایی محصول ۲۰۲۶ در ژانر فانتزی تاریک حماسی به کارگردانی تراویس نایت و نویسندگی کریس باتلر است که بر اساس رمانی به همین نام اثر کالین ملوی و کارسون الیس ساخته شده است. این انیمیشن توسط لایکا تولید شده که ششمین پویانمایی استاپ‌موشن خود را می‌سازد. در این فیلم کری مولیگان، پیتون الیزابت لی، جیکوب ترمبلی، ریچارد ئی. گرانت، آکوافینا، آماندلا استنبرگ، تام ویتس، چارلی دی، بلایث دانر، آرتور نایت، آنجلا باست و ماهرشالا علی. صداپیشگی می‌کنند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q123058740",
+        "summarySource": "wikipedia-fa",
+        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%88%D8%A7%DB%8C%D9%84%D8%AF%D9%88%D9%88%D8%AF+%28%D9%81%DB%8C%D9%84%D9%85%29&oldid=44851306"
       }
     },
     {
@@ -2371,25 +2371,9 @@
       }
     },
     {
-      "id": "tt1832382",
-      "type": "movie",
-      "rank": 113,
-      "title": "A Separation",
-      "year": 2011,
-      "rating": 8.3,
-      "poster": "./posters/tt1832382.jpg",
-      "genres": [
-        "Drama"
-      ],
-      "runtime": 123,
-      "fa": "جدایی نادر از سیمین",
-      "summary": "زوجی ایرانی در برابر تصمیمی دشوار قرار می‌گیرند: مهاجرت برای آیندهٔ بهتر فرزندشان یا ماندن و مراقبت از پدری که به آلزایمر مبتلاست.",
-      "summaryLanguage": "fa"
-    },
-    {
       "id": "tt31514146",
       "type": "movie",
-      "rank": 114,
+      "rank": 113,
       "title": "I Swear",
       "year": 2025,
       "rating": 8.3,
@@ -2406,6 +2390,22 @@
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q135321335"
       }
+    },
+    {
+      "id": "tt1832382",
+      "type": "movie",
+      "rank": 114,
+      "title": "A Separation",
+      "year": 2011,
+      "rating": 8.3,
+      "poster": "./posters/tt1832382.jpg",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": 123,
+      "fa": "جدایی نادر از سیمین",
+      "summary": "زوجی ایرانی در برابر تصمیمی دشوار قرار می‌گیرند: مهاجرت برای آیندهٔ بهتر فرزندشان یا ماندن و مراقبت از پدری که به آلزایمر مبتلاست.",
+      "summaryLanguage": "fa"
     },
     {
       "id": "tt0095016",
@@ -3155,31 +3155,9 @@
       }
     },
     {
-      "id": "tt0084787",
-      "type": "movie",
-      "rank": 150,
-      "title": "The Thing",
-      "year": 1982,
-      "rating": 8.2,
-      "poster": "./posters/tt0084787.jpg",
-      "genres": [
-        "Horror",
-        "Mystery",
-        "Sci-Fi"
-      ],
-      "runtime": 109,
-      "fa": "موجود",
-      "summary": "گروهی پژوهشگر در قطب جنوب با موجودی فضایی روبه‌رو می‌شوند که می‌تواند ظاهر قربانیانش را تقلید کند. خیلی زود دیگر نمی‌دانند به چه کسی اعتماد کنند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q210756"
-      }
-    },
-    {
       "id": "tt1392214",
       "type": "movie",
-      "rank": 151,
+      "rank": 150,
       "title": "Prisoners",
       "year": 2013,
       "rating": 8.2,
@@ -3197,6 +3175,28 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q3404003"
+      }
+    },
+    {
+      "id": "tt0084787",
+      "type": "movie",
+      "rank": 151,
+      "title": "The Thing",
+      "year": 1982,
+      "rating": 8.2,
+      "poster": "./posters/tt0084787.jpg",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "runtime": 109,
+      "fa": "موجود",
+      "summary": "گروهی پژوهشگر در قطب جنوب با موجودی فضایی روبه‌رو می‌شوند که می‌تواند ظاهر قربانیانش را تقلید کند. خیلی زود دیگر نمی‌دانند به چه کسی اعتماد کنند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q210756"
       }
     },
     {
@@ -5026,9 +5026,30 @@
       }
     },
     {
-      "id": "tt1028532",
+      "id": "tt0118715",
       "type": "movie",
       "rank": 234,
+      "title": "The Big Lebowski",
+      "year": 1998,
+      "rating": 8.1,
+      "poster": "./posters/tt0118715.jpg",
+      "genres": [
+        "Comedy",
+        "Crime"
+      ],
+      "runtime": 117,
+      "fa": "لباوسکی بزرگ",
+      "summary": "جف لبوسکی، معروف به «دود»، با میلیونری هم‌نام اشتباه گرفته می‌شود و برای جبران خسارت فرشش، از دوستان بولینگ‌بازش کمک می‌گیرد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q337078"
+      }
+    },
+    {
+      "id": "tt1028532",
+      "type": "movie",
+      "rank": 235,
       "title": "Hachi: A Dog's Tale",
       "year": 2009,
       "rating": 8.1,
@@ -5045,27 +5066,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q59249"
-      }
-    },
-    {
-      "id": "tt0118715",
-      "type": "movie",
-      "rank": 235,
-      "title": "The Big Lebowski",
-      "year": 1998,
-      "rating": 8.1,
-      "poster": "./posters/tt0118715.jpg",
-      "genres": [
-        "Comedy",
-        "Crime"
-      ],
-      "runtime": 117,
-      "fa": "لباوسکی بزرگ",
-      "summary": "جف لبوسکی، معروف به «دود»، با میلیونری هم‌نام اشتباه گرفته می‌شود و برای جبران خسارت فرشش، از دوستان بولینگ‌بازش کمک می‌گیرد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q337078"
       }
     },
     {
@@ -5265,30 +5265,9 @@
       }
     },
     {
-      "id": "tt0092005",
-      "type": "movie",
-      "rank": 245,
-      "title": "Stand by Me",
-      "year": 1986,
-      "rating": 8.1,
-      "poster": "./posters/tt0092005.jpg",
-      "genres": [
-        "Adventure",
-        "Drama"
-      ],
-      "runtime": 89,
-      "fa": "کنار من بمان",
-      "summary": "نویسنده‌ای سفری از دوران کودکی‌اش را به یاد می‌آورد؛ زمانی که همراه دوستانش برای یافتن جسد پسری گمشده راهی شد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q494722"
-      }
-    },
-    {
       "id": "tt0050976",
       "type": "movie",
-      "rank": 246,
+      "rank": 245,
       "title": "The Seventh Seal",
       "year": 1957,
       "rating": 8.1,
@@ -5304,6 +5283,27 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q217189"
+      }
+    },
+    {
+      "id": "tt0092005",
+      "type": "movie",
+      "rank": 246,
+      "title": "Stand by Me",
+      "year": 1986,
+      "rating": 8.1,
+      "poster": "./posters/tt0092005.jpg",
+      "genres": [
+        "Adventure",
+        "Drama"
+      ],
+      "runtime": 89,
+      "fa": "کنار من بمان",
+      "summary": "نویسنده‌ای سفری از دوران کودکی‌اش را به یاد می‌آورد؛ زمانی که همراه دوستانش برای یافتن جسد پسری گمشده راهی شد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q494722"
       }
     },
     {
@@ -5372,27 +5372,28 @@
       }
     },
     {
-      "id": "tt1954470",
+      "id": "tt0242519",
       "type": "movie",
       "rank": 250,
-      "title": "Gangs of Wasseypur",
-      "year": 2012,
+      "title": "Hera Pheri",
+      "year": 2000,
       "rating": 8.2,
-      "poster": "./posters/tt1954470.jpg",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNDZmMGEwMjQtNjFlNi00ZGIxLTlkZjItNmU3Mzg4Y2E0ZjUzXkEyXkFqcGc@._V1_.jpg",
       "genres": [
         "Action",
         "Comedy",
         "Crime",
-        "Drama",
-        "Thriller"
+        "Drama"
       ],
-      "runtime": 321,
-      "fa": "گنگ‌های پلیس، که توسط خبرچینان بی‌شمار هدایت می‌شدند،.",
-      "summary": "درگیری سلطان و شاهد خان به اخراج خان از واسپور می‌انجامد و دشمنی خونینی را شعله‌ور می‌کند که سه نسل ادامه می‌یابد.",
+      "runtime": 156,
+      "fa": "کلک",
+      "summary": "کلک (به هندی: Hera Pheri)فیلمی محصول سال ۲۰۰۰ و به کارگردانی پریادارشان است. در این فیلم بازیگرانی همچون آکشی کومار، سونیل شتی، پارش راوال، تابو، گلشن گروور، کولبوشان کارباندا، اوم پوری، آسرانی، کاشمیرا شاه، نامراتا شیرودکار، موکش خانا، مشتاق خان ایفای نقش کرده‌اند. این فیلم یکی از ۲۵۰ فیلم برتر دنیاست و جزو معروفترین آثار کمدی هندی محسوب می‌شود.",
       "summaryLanguage": "fa",
       "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt1954470/"
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q5732486",
+        "summarySource": "wikipedia-fa",
+        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%DA%A9%D9%84%DA%A9+%28%D9%81%DB%8C%D9%84%D9%85+%DB%B2%DB%B0%DB%B0%DB%B0%29&oldid=44720071"
       }
     },
     {
@@ -6237,9 +6238,29 @@
       }
     },
     {
-      "id": "tt0303461",
+      "id": "tt13675832",
       "type": "tv",
       "rank": 40,
+      "title": "As If",
+      "year": 2021,
+      "rating": 9,
+      "poster": "./posters/tt13675832.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 30,
+      "fa": "مثل اینکه",
+      "summary": "ییلماز، ایلکان و دوستانشان با اتفاق‌های کوچک و عجیب زندگی روزمره درگیر می‌شوند؛ سوءتفاهم‌ها و بحث‌های پایان‌ناپذیری که هر بار مسئله‌ای ساده را به بحرانی خنده‌دار تبدیل می‌کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt13675832/"
+      }
+    },
+    {
+      "id": "tt0303461",
+      "type": "tv",
+      "rank": 41,
       "title": "Firefly",
       "year": 2002,
       "rating": 8.9,
@@ -6255,26 +6276,6 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt0303461/"
-      }
-    },
-    {
-      "id": "tt13675832",
-      "type": "tv",
-      "rank": 41,
-      "title": "As If",
-      "year": 2021,
-      "rating": 9,
-      "poster": "./posters/tt13675832.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 30,
-      "fa": "مثل اینکه",
-      "summary": "ییلماز، ایلکان و دوستانشان با اتفاق‌های کوچک و عجیب زندگی روزمره درگیر می‌شوند؛ سوءتفاهم‌ها و بحث‌های پایان‌ناپذیری که هر بار مسئله‌ای ساده را به بحرانی خنده‌دار تبدیل می‌کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt13675832/"
       }
     },
     {
@@ -6604,9 +6605,30 @@
       }
     },
     {
-      "id": "tt7920978",
+      "id": "tt5622316",
       "type": "tv",
       "rank": 57,
+      "title": "The Chosen",
+      "year": 2017,
+      "rating": 9.1,
+      "poster": "https://m.media-amazon.com/images/M/MV5BN2I3NjBhYzAtY2RkMC00ZmYwLTkzNTctYzMwODI3YzY0NDJiXkEyXkFqcGc@._V1_.jpg",
+      "genres": [
+        "Biography",
+        "Drama",
+        "History"
+      ],
+      "runtime": 60,
+      "fa": "برگزیدگان",
+      "summary": "زندگی عیسی مسیح از نگاه کسانی دنبال می‌شود که با او آشنا می‌شوند و همراهش می‌مانند؛ در سرزمینی که زیر سلطهٔ امپراتوری روم است.",
+      "summaryLanguage": "fa",
+      "aliases": [
+        "برگزیده"
+      ]
+    },
+    {
+      "id": "tt7920978",
+      "type": "tv",
+      "rank": 58,
       "title": "Persona",
       "year": 2018,
       "rating": 8.9,
@@ -6625,27 +6647,6 @@
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q52152174"
       }
-    },
-    {
-      "id": "tt5622316",
-      "type": "tv",
-      "rank": 58,
-      "title": "The Chosen",
-      "year": 2017,
-      "rating": 9.1,
-      "poster": "https://m.media-amazon.com/images/M/MV5BN2I3NjBhYzAtY2RkMC00ZmYwLTkzNTctYzMwODI3YzY0NDJiXkEyXkFqcGc@._V1_.jpg",
-      "genres": [
-        "Biography",
-        "Drama",
-        "History"
-      ],
-      "runtime": 60,
-      "fa": "برگزیدگان",
-      "summary": "زندگی عیسی مسیح از نگاه کسانی دنبال می‌شود که با او آشنا می‌شوند و همراهش می‌مانند؛ در سرزمینی که زیر سلطهٔ امپراتوری روم است.",
-      "summaryLanguage": "fa",
-      "aliases": [
-        "برگزیده"
-      ]
     },
     {
       "id": "tt0108778",
@@ -7404,30 +7405,9 @@
       "summaryLanguage": "fa"
     },
     {
-      "id": "tt0248654",
-      "type": "tv",
-      "rank": 93,
-      "title": "Six Feet Under",
-      "year": 2001,
-      "rating": 8.7,
-      "poster": "./posters/tt0248654.jpg",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "runtime": 60,
-      "fa": "شش فوت زیر زمین",
-      "summary": "اعضای خانواده‌ای در لس‌آنجلس، کسب‌وکار خانوادگی کفن‌ودفن را اداره می‌کنند و در کنار کارشان، با مشکلات و رابطه‌های شخصی خودشان درگیرند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q216919"
-      }
-    },
-    {
       "id": "tt0434706",
       "type": "tv",
-      "rank": 94,
+      "rank": 93,
       "title": "Monster",
       "year": 2004,
       "rating": 8.8,
@@ -7446,6 +7426,27 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt0434706/"
+      }
+    },
+    {
+      "id": "tt0248654",
+      "type": "tv",
+      "rank": 94,
+      "title": "Six Feet Under",
+      "year": 2001,
+      "rating": 8.7,
+      "poster": "./posters/tt0248654.jpg",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "runtime": 60,
+      "fa": "شش فوت زیر زمین",
+      "summary": "اعضای خانواده‌ای در لس‌آنجلس، کسب‌وکار خانوادگی کفن‌ودفن را اداره می‌کنند و در کنار کارشان، با مشکلات و رابطه‌های شخصی خودشان درگیرند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q216919"
       }
     },
     {
@@ -7992,31 +7993,9 @@
       }
     },
     {
-      "id": "tt0086661",
-      "type": "tv",
-      "rank": 119,
-      "title": "The Adventures of Sherlock Holmes",
-      "year": 1984,
-      "rating": 8.7,
-      "poster": "./posters/tt0086661.jpg",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "runtime": 60,
-      "fa": "ماجراهای شرلوک هلمز",
-      "summary": "شرلوک هولمز و دکتر واتسون مجموعه‌ای از معماها و پرونده‌های دشوار را با مشاهده و استدلال حل می‌کنند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q387306"
-      }
-    },
-    {
       "id": "tt0268093",
       "type": "tv",
-      "rank": 120,
+      "rank": 119,
       "title": "Ramayan",
       "year": 1987,
       "rating": 9,
@@ -8036,6 +8015,28 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt0268093/"
+      }
+    },
+    {
+      "id": "tt0086661",
+      "type": "tv",
+      "rank": 120,
+      "title": "The Adventures of Sherlock Holmes",
+      "year": 1984,
+      "rating": 8.7,
+      "poster": "./posters/tt0086661.jpg",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "runtime": 60,
+      "fa": "ماجراهای شرلوک هلمز",
+      "summary": "شرلوک هولمز و دکتر واتسون مجموعه‌ای از معماها و پرونده‌های دشوار را با مشاهده و استدلال حل می‌کنند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q387306"
       }
     },
     {
@@ -8487,9 +8488,29 @@
       "summaryLanguage": "fa"
     },
     {
-      "id": "tt3322312",
+      "id": "tt1518542",
       "type": "tv",
       "rank": 142,
+      "title": "Sarabhai V/S Sarabhai",
+      "year": 2004,
+      "rating": 8.8,
+      "poster": "./posters/tt1518542.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 30,
+      "fa": "سارابهای در مقابل سارابهای",
+      "summary": "ورود عروسی از خانواده‌ای با درآمد متوسط به یک خانوادهٔ بسیار ثروتمند در بمبئی، اختلاف سلیقه‌ها و عادت‌های آن‌ها را به ماجراهایی خنده‌دار تبدیل می‌کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt1518542/"
+      }
+    },
+    {
+      "id": "tt3322312",
+      "type": "tv",
+      "rank": 143,
       "title": "Daredevil",
       "year": 2015,
       "rating": 8.6,
@@ -8513,7 +8534,7 @@
     {
       "id": "tt4786824",
       "type": "tv",
-      "rank": 143,
+      "rank": 144,
       "title": "The Crown",
       "year": 2016,
       "rating": 8.6,
@@ -8530,26 +8551,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q20707362"
-      }
-    },
-    {
-      "id": "tt1518542",
-      "type": "tv",
-      "rank": 144,
-      "title": "Sarabhai V/S Sarabhai",
-      "year": 2004,
-      "rating": 8.8,
-      "poster": "./posters/tt1518542.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 30,
-      "fa": "سارابهای در مقابل سارابهای",
-      "summary": "ورود عروسی از خانواده‌ای با درآمد متوسط به یک خانوادهٔ بسیار ثروتمند در بمبئی، اختلاف سلیقه‌ها و عادت‌های آن‌ها را به ماجراهایی خنده‌دار تبدیل می‌کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt1518542/"
       }
     },
     {
@@ -8907,9 +8908,29 @@
       }
     },
     {
-      "id": "tt13111040",
+      "id": "tt0080306",
       "type": "tv",
       "rank": 161,
+      "title": "Yes Minister",
+      "year": 1980,
+      "rating": 8.6,
+      "poster": "./posters/tt0080306.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 30,
+      "fa": "بله آقای وزیر",
+      "summary": "جیمز هکر وزیر می‌شود و فکر می‌کند می‌تواند تغییرهای بزرگی ایجاد کند. اما خیلی زود می‌فهمد پیش‌بردن تصمیم‌هایش در میان سیاست‌مداران و کارمندان دولت چقدر سخت است.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q732383"
+      }
+    },
+    {
+      "id": "tt13111040",
+      "type": "tv",
+      "rank": 162,
       "title": "The Offer",
       "year": 2022,
       "rating": 8.6,
@@ -8926,26 +8947,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q107740038"
-      }
-    },
-    {
-      "id": "tt0080306",
-      "type": "tv",
-      "rank": 162,
-      "title": "Yes Minister",
-      "year": 1980,
-      "rating": 8.6,
-      "poster": "./posters/tt0080306.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 30,
-      "fa": "بله آقای وزیر",
-      "summary": "جیمز هکر وزیر می‌شود و فکر می‌کند می‌تواند تغییرهای بزرگی ایجاد کند. اما خیلی زود می‌فهمد پیش‌بردن تصمیم‌هایش در میان سیاست‌مداران و کارمندان دولت چقدر سخت است.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q732383"
       }
     },
     {
@@ -9146,7 +9147,7 @@
       "rank": 172,
       "title": "The Penguin",
       "year": 2024,
-      "rating": 8.6,
+      "rating": 8.5,
       "poster": "./posters/tt15435876.jpg",
       "genres": [
         "Crime",
@@ -9271,29 +9272,9 @@
       }
     },
     {
-      "id": "tt9174558",
-      "type": "tv",
-      "rank": 178,
-      "title": "Dopesick",
-      "year": 2021,
-      "rating": 8.6,
-      "poster": "./posters/tt9174558.jpg",
-      "genres": [
-        "Drama"
-      ],
-      "runtime": 60,
-      "fa": "دوپسیک",
-      "summary": "بحران اعتیاد به داروهای مخدر در آمریکا از نگاه یک شرکت دارویی، پزشکان، بیماران و مأموران تحقیق دنبال می‌شود؛ از تبلیغ دارو تا تأثیرش بر زندگی مردم.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q101420707"
-      }
-    },
-    {
       "id": "tt8595766",
       "type": "tv",
-      "rank": 179,
+      "rank": 178,
       "title": "Yeh Meri Family",
       "year": 2018,
       "rating": 8.9,
@@ -9312,6 +9293,26 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt8595766/"
+      }
+    },
+    {
+      "id": "tt9174558",
+      "type": "tv",
+      "rank": 179,
+      "title": "Dopesick",
+      "year": 2021,
+      "rating": 8.6,
+      "poster": "./posters/tt9174558.jpg",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": 60,
+      "fa": "دوپسیک",
+      "summary": "بحران اعتیاد به داروهای مخدر در آمریکا از نگاه یک شرکت دارویی، پزشکان، بیماران و مأموران تحقیق دنبال می‌شود؛ از تبلیغ دارو تا تأثیرش بر زندگی مردم.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q101420707"
       }
     },
     {
@@ -9539,32 +9540,9 @@
       }
     },
     {
-      "id": "tt0314979",
-      "type": "tv",
-      "rank": 190,
-      "title": "Battlestar Galactica",
-      "year": 2003,
-      "rating": 8.5,
-      "poster": "./posters/tt0314979.jpg",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Drama",
-        "Sci-Fi"
-      ],
-      "runtime": 90,
-      "fa": "جنگ ستارگان. باشه.",
-      "summary": "پس از نابودی دوازده مستعمره به دست سای‌لون‌ها، ناوگانی از آخرین بازماندگان بشر از تعقیب دشمن فرار می‌کند و در جست‌وجوی زمین است.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt0314979/"
-      }
-    },
-    {
       "id": "tt1710308",
       "type": "tv",
-      "rank": 191,
+      "rank": 190,
       "title": "Regular Show",
       "year": 2010,
       "rating": 8.6,
@@ -9586,6 +9564,29 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q82617"
+      }
+    },
+    {
+      "id": "tt0314979",
+      "type": "tv",
+      "rank": 191,
+      "title": "Battlestar Galactica",
+      "year": 2003,
+      "rating": 8.5,
+      "poster": "./posters/tt0314979.jpg",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "runtime": 90,
+      "fa": "جنگ ستارگان. باشه.",
+      "summary": "پس از نابودی دوازده مستعمره به دست سای‌لون‌ها، ناوگانی از آخرین بازماندگان بشر از تعقیب دشمن فرار می‌کند و در جست‌وجوی زمین است.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt0314979/"
       }
     },
     {
@@ -9706,34 +9707,9 @@
       }
     },
     {
-      "id": "tt0423731",
-      "type": "tv",
-      "rank": 197,
-      "title": "Samurai Champloo",
-      "year": 2004,
-      "rating": 8.5,
-      "poster": "./posters/tt0423731.jpg",
-      "genres": [
-        "Animation",
-        "Action",
-        "Adventure",
-        "Comedy",
-        "Drama",
-        "Thriller"
-      ],
-      "runtime": 24,
-      "fa": "سامورایی چامپلو",
-      "summary": "فو، پیشخدمت یک چایخانه، دو شمشیرزن ماهر به نام موگن و جین را از اعدام نجات می‌دهد تا برای یافتن «سامورایی‌ای با بوی گل آفتاب‌گردان» به او کمک کنند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q143276"
-      }
-    },
-    {
       "id": "tt0280249",
       "type": "tv",
-      "rank": 198,
+      "rank": 197,
       "title": "Dragon Ball",
       "year": 1995,
       "rating": 8.5,
@@ -9753,6 +9729,31 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt0280249/"
+      }
+    },
+    {
+      "id": "tt0423731",
+      "type": "tv",
+      "rank": 198,
+      "title": "Samurai Champloo",
+      "year": 2004,
+      "rating": 8.5,
+      "poster": "./posters/tt0423731.jpg",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Drama",
+        "Thriller"
+      ],
+      "runtime": 24,
+      "fa": "سامورایی چامپلو",
+      "summary": "فو، پیشخدمت یک چایخانه، دو شمشیرزن ماهر به نام موگن و جین را از اعدام نجات می‌دهد تا برای یافتن «سامورایی‌ای با بوی گل آفتاب‌گردان» به او کمک کنند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q143276"
       }
     },
     {
@@ -9808,9 +9809,29 @@
       }
     },
     {
-      "id": "tt9335498",
+      "id": "tt4082744",
       "type": "tv",
       "rank": 201,
+      "title": "Detectorists",
+      "year": 2014,
+      "rating": 8.6,
+      "poster": "./posters/tt4082744.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 30,
+      "fa": "آشکارسازها",
+      "summary": "دو دوست با دستگاه فلزیاب در مزرعه‌ها و دشت‌ها دنبال گنج می‌گردند؛ به امید کشفی بزرگ و فرصتی برای فاصله‌گرفتن از یکنواختی زندگی.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt4082744/"
+      }
+    },
+    {
+      "id": "tt9335498",
+      "type": "tv",
+      "rank": 202,
       "title": "Demon Slayer: Kimetsu no Yaiba",
       "year": 2019,
       "rating": 8.5,
@@ -9829,26 +9850,6 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt9335498/"
-      }
-    },
-    {
-      "id": "tt4082744",
-      "type": "tv",
-      "rank": 202,
-      "title": "Detectorists",
-      "year": 2014,
-      "rating": 8.6,
-      "poster": "./posters/tt4082744.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 30,
-      "fa": "آشکارسازها",
-      "summary": "دو دوست با دستگاه فلزیاب در مزرعه‌ها و دشت‌ها دنبال گنج می‌گردند؛ به امید کشفی بزرگ و فرصتی برای فاصله‌گرفتن از یکنواختی زندگی.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt4082744/"
       }
     },
     {
@@ -10741,9 +10742,29 @@
       }
     },
     {
-      "id": "tt0373732",
+      "id": "tt0118273",
       "type": "tv",
       "rank": 244,
+      "title": "Brass Eye",
+      "year": 1997,
+      "rating": 8.6,
+      "poster": "./posters/tt0118273.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 25,
+      "fa": "برنج",
+      "summary": "برنامه‌ای طنز که با تقلید از گزارش‌های جدی تلویزیونی، شیوهٔ پوشش مسائل روز و رفتار چهره‌های مشهور را دست می‌اندازد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt0118273/"
+      }
+    },
+    {
+      "id": "tt0373732",
+      "type": "tv",
+      "rank": 245,
       "title": "The Boondocks",
       "year": 2005,
       "rating": 8.5,
@@ -10766,7 +10787,7 @@
     {
       "id": "tt2359704",
       "type": "tv",
-      "rank": 245,
+      "rank": 246,
       "title": "JoJo's Bizarre Adventure",
       "year": 2012,
       "rating": 8.6,
@@ -10790,29 +10811,33 @@
       }
     },
     {
-      "id": "tt0118273",
+      "id": "tt3212600",
       "type": "tv",
-      "rank": 246,
-      "title": "Brass Eye",
-      "year": 1997,
-      "rating": 8.6,
-      "poster": "./posters/tt0118273.jpg",
+      "rank": 247,
+      "title": "Mahabharat",
+      "year": 2013,
+      "rating": 8.7,
+      "poster": "https://m.media-amazon.com/images/M/MV5BYzM1MmNhMGQtNDliNy00ZDIwLTg1MDQtN2NjZjUyNTg2MGMxXkEyXkFqcGc@._V1_.jpg",
       "genres": [
-        "Comedy"
+        "Drama",
+        "History",
+        "War"
       ],
-      "runtime": 25,
-      "fa": "برنج",
-      "summary": "برنامه‌ای طنز که با تقلید از گزارش‌های جدی تلویزیونی، شیوهٔ پوشش مسائل روز و رفتار چهره‌های مشهور را دست می‌اندازد.",
+      "runtime": 20,
+      "fa": "مهاباراتا",
+      "summary": "مادر همه جنگ‌ها، مظهر همه رقابت‌ها، کانون احساسات، ناامنی‌ها، حسادت‌ها و بازی قدرت - مهاباراتا.",
       "summaryLanguage": "fa",
       "localization": {
         "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt0118273/"
+        "faUrl": "https://www.imdb.com/title/tt3212600/",
+        "summarySource": "mymemory",
+        "summaryUrl": "https://www.imdb.com/title/tt3212600/"
       }
     },
     {
       "id": "tt3230854",
       "type": "tv",
-      "rank": 247,
+      "rank": 248,
       "title": "The Expanse",
       "year": 2015,
       "rating": 8.5,
@@ -10834,7 +10859,7 @@
     {
       "id": "tt0310455",
       "type": "tv",
-      "rank": 248,
+      "rank": 249,
       "title": "Foyle's War",
       "year": 2002,
       "rating": 8.6,
@@ -10854,30 +10879,6 @@
         "faUrl": "https://www.wikidata.org/entity/Q2377188",
         "summarySource": "wikipedia-fa",
         "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D8%A8%D8%A7%D8%B2%D8%B1%D8%B3+%D9%81%D9%88%DB%8C%D9%84&oldid=40508712"
-      }
-    },
-    {
-      "id": "tt3212600",
-      "type": "tv",
-      "rank": 249,
-      "title": "Mahabharat",
-      "year": 2013,
-      "rating": 8.7,
-      "poster": "https://m.media-amazon.com/images/M/MV5BYzM1MmNhMGQtNDliNy00ZDIwLTg1MDQtN2NjZjUyNTg2MGMxXkEyXkFqcGc@._V1_.jpg",
-      "genres": [
-        "Drama",
-        "History",
-        "War"
-      ],
-      "runtime": 20,
-      "fa": "مهاباراتا",
-      "summary": "مادر همه جنگ‌ها، مظهر همه رقابت‌ها، کانون احساسات، ناامنی‌ها، حسادت‌ها و بازی قدرت - مهاباراتا.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt3212600/",
-        "summarySource": "mymemory",
-        "summaryUrl": "https://www.imdb.com/title/tt3212600/"
       }
     },
     {
@@ -11027,31 +11028,6 @@
         "faUrl": "https://www.imdb.com/title/tt1983079/",
         "summarySource": "mymemory",
         "summaryUrl": "https://www.imdb.com/title/tt1983079/"
-      }
-    },
-    {
-      "id": "tt0242519",
-      "type": "movie",
-      "rank": null,
-      "title": "Hera Pheri",
-      "year": 2000,
-      "rating": 8.2,
-      "poster": "https://m.media-amazon.com/images/M/MV5BNDZmMGEwMjQtNjFlNi00ZGIxLTlkZjItNmU3Mzg4Y2E0ZjUzXkEyXkFqcGc@._V1_.jpg",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Crime",
-        "Drama"
-      ],
-      "runtime": 156,
-      "fa": "کلک",
-      "summary": "کلک (به هندی: Hera Pheri)فیلمی محصول سال ۲۰۰۰ و به کارگردانی پریادارشان است. در این فیلم بازیگرانی همچون آکشی کومار، سونیل شتی، پارش راوال، تابو، گلشن گروور، کولبوشان کارباندا، اوم پوری، آسرانی، کاشمیرا شاه، نامراتا شیرودکار، موکش خانا، مشتاق خان ایفای نقش کرده‌اند. این فیلم یکی از ۲۵۰ فیلم برتر دنیاست و جزو معروفترین آثار کمدی هندی محسوب می‌شود.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q5732486",
-        "summarySource": "wikipedia-fa",
-        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%DA%A9%D9%84%DA%A9+%28%D9%81%DB%8C%D9%84%D9%85+%DB%B2%DB%B0%DB%B0%DB%B0%29&oldid=44720071"
       }
     },
     {
@@ -11209,6 +11185,24 @@
         "summarySource": "wikipedia-fa",
         "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D8%B1%D9%88%D8%B1%D9%88%D8%A6%D9%88%D9%86%DB%8C+%DA%A9%D9%86%D8%B4%DB%8C%D9%86%3A+%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF+%D9%88+%D8%AE%DB%8C%D8%A7%D9%86%D8%AA&oldid=44434874"
       }
+    },
+    {
+      "id": "tt1954470",
+      "type": "movie",
+      "rank": null,
+      "title": "Gangs of Wasseypur",
+      "year": 2012,
+      "rating": 8.2,
+      "poster": "./posters/tt1954470.jpg",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "runtime": 321,
+      "fa": "",
+      "summary": "درگیری سلطان و شاهد خان به اخراج خان از واسپور می‌انجامد و دشمنی خونینی را شعله‌ور می‌کند که سه نسل ادامه می‌یابد.",
+      "summaryLanguage": "fa"
     }
   ]
 }
