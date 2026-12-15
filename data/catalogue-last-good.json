@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": "f91f743a79f85d943ee093cc016adcc5452cbfe09a22981bbc7da615432c1abd",
+  "version": "a3decfde6ac4ee35b294e85cf56e79d598bf4fafed23bfdc9323a996ab279fe4",
   "status": "ok",
-  "retrievedAt": "2026-12-14T10:01:40+00:00",
-  "checkedAt": "2026-12-14T10:01:40+00:00",
+  "retrievedAt": "2026-12-15T07:44:57+00:00",
+  "checkedAt": "2026-12-15T07:44:57+00:00",
   "refreshMinutes": 60,
   "source": {
     "provider": "imdb-public-chart-cache",
@@ -53,7 +53,9 @@
       "rating": 9.1,
       "poster": "./posters/tt0468569.jpg",
       "genres": [
+        "Action",
         "Crime",
+        "Drama",
         "Thriller"
       ],
       "runtime": 152,
@@ -1595,7 +1597,9 @@
       "rating": 8.4,
       "poster": "./posters/tt1345836.jpg",
       "genres": [
+        "Action",
         "Crime",
+        "Drama",
         "Thriller"
       ],
       "runtime": 164,
@@ -2085,7 +2089,7 @@
       "rank": 100,
       "title": "Wildwood",
       "year": 2026,
-      "rating": 8.5,
+      "rating": 8.4,
       "poster": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_.jpg",
       "genres": [
         "Animation",
@@ -2371,9 +2375,25 @@
       }
     },
     {
-      "id": "tt31514146",
+      "id": "tt1832382",
       "type": "movie",
       "rank": 113,
+      "title": "A Separation",
+      "year": 2011,
+      "rating": 8.3,
+      "poster": "./posters/tt1832382.jpg",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": 123,
+      "fa": "جدایی نادر از سیمین",
+      "summary": "زوجی ایرانی در برابر تصمیمی دشوار قرار می‌گیرند: مهاجرت برای آیندهٔ بهتر فرزندشان یا ماندن و مراقبت از پدری که به آلزایمر مبتلاست.",
+      "summaryLanguage": "fa"
+    },
+    {
+      "id": "tt31514146",
+      "type": "movie",
+      "rank": 114,
       "title": "I Swear",
       "year": 2025,
       "rating": 8.3,
@@ -2390,22 +2410,6 @@
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q135321335"
       }
-    },
-    {
-      "id": "tt1832382",
-      "type": "movie",
-      "rank": 114,
-      "title": "A Separation",
-      "year": 2011,
-      "rating": 8.3,
-      "poster": "./posters/tt1832382.jpg",
-      "genres": [
-        "Drama"
-      ],
-      "runtime": 123,
-      "fa": "جدایی نادر از سیمین",
-      "summary": "زوجی ایرانی در برابر تصمیمی دشوار قرار می‌گیرند: مهاجرت برای آیندهٔ بهتر فرزندشان یا ماندن و مراقبت از پدری که به آلزایمر مبتلاست.",
-      "summaryLanguage": "fa"
     },
     {
       "id": "tt0095016",
@@ -2886,7 +2890,10 @@
       "rating": 8.2,
       "poster": "./posters/tt0372784.jpg",
       "genres": [
-        "Crime"
+        "Action",
+        "Crime",
+        "Drama",
+        "Thriller"
       ],
       "runtime": 140,
       "fa": "بتمن آغاز میکند",
@@ -3200,9 +3207,30 @@
       }
     },
     {
-      "id": "tt0477348",
+      "id": "tt0112641",
       "type": "movie",
       "rank": 152,
+      "title": "Casino",
+      "year": 1995,
+      "rating": 8.2,
+      "poster": "./posters/tt0112641.jpg",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "runtime": 178,
+      "fa": "کازینو",
+      "summary": "دو دوست در دنیای کازینوهای لاس‌وگاس، بر سر پول، قدرت و عشق با هم درگیر می‌شوند. طمع و خیانت، رابطهٔ آن‌ها و کسب‌وکارشان را به خطر می‌اندازد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q220910"
+      }
+    },
+    {
+      "id": "tt0477348",
+      "type": "movie",
+      "rank": 153,
       "title": "No Country for Old Men",
       "year": 2007,
       "rating": 8.2,
@@ -3219,27 +3247,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q183081"
-      }
-    },
-    {
-      "id": "tt0112641",
-      "type": "movie",
-      "rank": 153,
-      "title": "Casino",
-      "year": 1995,
-      "rating": 8.2,
-      "poster": "./posters/tt0112641.jpg",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "runtime": 178,
-      "fa": "کازینو",
-      "summary": "دو دوست در دنیای کازینوهای لاس‌وگاس، بر سر پول، قدرت و عشق با هم درگیر می‌شوند. طمع و خیانت، رابطهٔ آن‌ها و کسب‌وکارشان را به خطر می‌اندازد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q220910"
       }
     },
     {
@@ -5242,9 +5249,30 @@
       }
     },
     {
-      "id": "tt0032138",
+      "id": "tt0050976",
       "type": "movie",
       "rank": 244,
+      "title": "The Seventh Seal",
+      "year": 1957,
+      "rating": 8.1,
+      "poster": "./posters/tt0050976.jpg",
+      "genres": [
+        "Drama",
+        "Fantasy"
+      ],
+      "runtime": 96,
+      "fa": "مهر هفتم",
+      "summary": "در دوران طاعون سیاه، مردی هنگام بازی شطرنج با مرگ، در جست‌وجوی پاسخ پرسش‌هایی دربارهٔ زندگی، مرگ و وجود خداست.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q217189"
+      }
+    },
+    {
+      "id": "tt0032138",
+      "type": "movie",
+      "rank": 245,
       "title": "The Wizard of Oz",
       "year": 1939,
       "rating": 8.1,
@@ -5262,27 +5290,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q193695"
-      }
-    },
-    {
-      "id": "tt0050976",
-      "type": "movie",
-      "rank": 245,
-      "title": "The Seventh Seal",
-      "year": 1957,
-      "rating": 8.1,
-      "poster": "./posters/tt0050976.jpg",
-      "genres": [
-        "Drama",
-        "Fantasy"
-      ],
-      "runtime": 96,
-      "fa": "مهر هفتم",
-      "summary": "در دوران طاعون سیاه، مردی هنگام بازی شطرنج با مرگ، در جست‌وجوی پاسخ پرسش‌هایی دربارهٔ زندگی، مرگ و وجود خداست.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q217189"
       }
     },
     {
@@ -5372,28 +5379,26 @@
       }
     },
     {
-      "id": "tt0242519",
+      "id": "tt21626284",
       "type": "movie",
       "rank": 250,
-      "title": "Hera Pheri",
-      "year": 2000,
-      "rating": 8.2,
-      "poster": "https://m.media-amazon.com/images/M/MV5BNDZmMGEwMjQtNjFlNi00ZGIxLTlkZjItNmU3Mzg4Y2E0ZjUzXkEyXkFqcGc@._V1_.jpg",
+      "title": "Lost Ladies",
+      "year": 2023,
+      "rating": 8.3,
+      "poster": "https://m.media-amazon.com/images/M/MV5BZGI5NzVmNDktZWY2Ni00ZGMwLTlhMzctNzJhYTgzZmQ2ZjNjXkEyXkFqcGc@._V1_.jpg",
       "genres": [
-        "Action",
         "Comedy",
-        "Crime",
         "Drama"
       ],
-      "runtime": 156,
-      "fa": "کلک",
-      "summary": "کلک (به هندی: Hera Pheri)فیلمی محصول سال ۲۰۰۰ و به کارگردانی پریادارشان است. در این فیلم بازیگرانی همچون آکشی کومار، سونیل شتی، پارش راوال، تابو، گلشن گروور، کولبوشان کارباندا، اوم پوری، آسرانی، کاشمیرا شاه، نامراتا شیرودکار، موکش خانا، مشتاق خان ایفای نقش کرده‌اند. این فیلم یکی از ۲۵۰ فیلم برتر دنیاست و جزو معروفترین آثار کمدی هندی محسوب می‌شود.",
+      "runtime": 122,
+      "fa": "لااپاتا خانمها",
+      "summary": "لااپاتا خانم‌ها (به انگلیسی: Laapataa Ladies) که خانم‌های گمشده نیز شناخته می‌شود. یک فیلم کمدی-درام به کارگردانی کیران رائو محصول ۲۰۲۴ است. و تولید شده توسط رائو، عامر خان و جیوتی دشپنده. با بازی نیتانشی گوئل، پراتیبا رانتا، اسپارش شریواستاو، چهایا کادام و راوی کیشان می‌گوید. داستان دو عروس جوان که در حین قطار سواری به خانه شوهرشان رد و بدل می‌شوند.",
       "summaryLanguage": "fa",
       "localization": {
         "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q5732486",
+        "faUrl": "https://www.wikidata.org/entity/Q124714626",
         "summarySource": "wikipedia-fa",
-        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%DA%A9%D9%84%DA%A9+%28%D9%81%DB%8C%D9%84%D9%85+%DB%B2%DB%B0%DB%B0%DB%B0%29&oldid=44720071"
+        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%84%D8%A7%D8%A7%D9%BE%D8%A7%D8%AA%D8%A7+%D8%AE%D8%A7%D9%86%D9%85%E2%80%8C%D9%87%D8%A7&oldid=44210686"
       }
     },
     {
@@ -6218,29 +6223,9 @@
       }
     },
     {
-      "id": "tt31938062",
-      "type": "tv",
-      "rank": 39,
-      "title": "The Pitt",
-      "year": 2025,
-      "rating": 8.9,
-      "poster": "./posters/tt31938062.jpg",
-      "genres": [
-        "Drama"
-      ],
-      "runtime": 50,
-      "fa": "پیت",
-      "summary": "پزشکان و پرستاران اورژانس بیمارستانی در پیتسبرگ، باید زیر فشار کاری شدید به بیماران رسیدگی کنند؛ در حالی که هرکدام مشکلات شخصی خودشان را هم دارند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt31938062/"
-      }
-    },
-    {
       "id": "tt13675832",
       "type": "tv",
-      "rank": 40,
+      "rank": 39,
       "title": "As If",
       "year": 2021,
       "rating": 9,
@@ -6255,6 +6240,26 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt13675832/"
+      }
+    },
+    {
+      "id": "tt31938062",
+      "type": "tv",
+      "rank": 40,
+      "title": "The Pitt",
+      "year": 2025,
+      "rating": 8.9,
+      "poster": "./posters/tt31938062.jpg",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": 50,
+      "fa": "پیت",
+      "summary": "پزشکان و پرستاران اورژانس بیمارستانی در پیتسبرگ، باید زیر فشار کاری شدید به بیماران رسیدگی کنند؛ در حالی که هرکدام مشکلات شخصی خودشان را هم دارند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt31938062/"
       }
     },
     {
@@ -6605,30 +6610,9 @@
       }
     },
     {
-      "id": "tt5622316",
-      "type": "tv",
-      "rank": 57,
-      "title": "The Chosen",
-      "year": 2017,
-      "rating": 9.1,
-      "poster": "https://m.media-amazon.com/images/M/MV5BN2I3NjBhYzAtY2RkMC00ZmYwLTkzNTctYzMwODI3YzY0NDJiXkEyXkFqcGc@._V1_.jpg",
-      "genres": [
-        "Biography",
-        "Drama",
-        "History"
-      ],
-      "runtime": 60,
-      "fa": "برگزیدگان",
-      "summary": "زندگی عیسی مسیح از نگاه کسانی دنبال می‌شود که با او آشنا می‌شوند و همراهش می‌مانند؛ در سرزمینی که زیر سلطهٔ امپراتوری روم است.",
-      "summaryLanguage": "fa",
-      "aliases": [
-        "برگزیده"
-      ]
-    },
-    {
       "id": "tt7920978",
       "type": "tv",
-      "rank": 58,
+      "rank": 57,
       "title": "Persona",
       "year": 2018,
       "rating": 8.9,
@@ -6651,7 +6635,7 @@
     {
       "id": "tt0108778",
       "type": "tv",
-      "rank": 59,
+      "rank": 58,
       "title": "Friends",
       "year": 1994,
       "rating": 8.8,
@@ -6667,6 +6651,27 @@
       "aliases": [
         "فرندز دوستان",
         "دوستان"
+      ]
+    },
+    {
+      "id": "tt5622316",
+      "type": "tv",
+      "rank": 59,
+      "title": "The Chosen",
+      "year": 2017,
+      "rating": 9.1,
+      "poster": "https://m.media-amazon.com/images/M/MV5BN2I3NjBhYzAtY2RkMC00ZmYwLTkzNTctYzMwODI3YzY0NDJiXkEyXkFqcGc@._V1_.jpg",
+      "genres": [
+        "Biography",
+        "Drama",
+        "History"
+      ],
+      "runtime": 60,
+      "fa": "برگزیدگان",
+      "summary": "زندگی عیسی مسیح از نگاه کسانی دنبال می‌شود که با او آشنا می‌شوند و همراهش می‌مانند؛ در سرزمینی که زیر سلطهٔ امپراتوری روم است.",
+      "summaryLanguage": "fa",
+      "aliases": [
+        "برگزیده"
       ]
     },
     {
@@ -7945,9 +7950,32 @@
       }
     },
     {
-      "id": "tt0994314",
+      "id": "tt0481256",
       "type": "tv",
       "rank": 117,
+      "title": "Fighting Spirit",
+      "year": 2000,
+      "rating": 8.8,
+      "poster": "./posters/tt0481256.jpg",
+      "genres": [
+        "Animation",
+        "Action",
+        "Comedy",
+        "Sport"
+      ],
+      "runtime": 30,
+      "fa": "روحیه مبارزه",
+      "summary": "ایپو، نوجوانی خجالتی که دیگران آزارش می‌دهند، با کمک یک بوکسور به این ورزش علاقه‌مند می‌شود. تمرین و مسابقه به او کمک می‌کنند اعتمادبه‌نفس پیدا کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt0481256/"
+      }
+    },
+    {
+      "id": "tt0994314",
+      "type": "tv",
+      "rank": 118,
       "title": "Code Geass: Lelouch of the Rebellion",
       "year": 2006,
       "rating": 8.7,
@@ -7967,29 +7995,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q4384067"
-      }
-    },
-    {
-      "id": "tt0481256",
-      "type": "tv",
-      "rank": 118,
-      "title": "Fighting Spirit",
-      "year": 2000,
-      "rating": 8.8,
-      "poster": "./posters/tt0481256.jpg",
-      "genres": [
-        "Animation",
-        "Action",
-        "Comedy",
-        "Sport"
-      ],
-      "runtime": 30,
-      "fa": "روحیه مبارزه",
-      "summary": "ایپو، نوجوانی خجالتی که دیگران آزارش می‌دهند، با کمک یک بوکسور به این ورزش علاقه‌مند می‌شود. تمرین و مسابقه به او کمک می‌کنند اعتمادبه‌نفس پیدا کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt0481256/"
       }
     },
     {
@@ -8263,9 +8268,29 @@
       }
     },
     {
-      "id": "tt10801534",
+      "id": "tt14392248",
       "type": "tv",
       "rank": 131,
+      "title": "Aspirants",
+      "year": 2021,
+      "rating": 9.1,
+      "poster": "./posters/tt14392248.jpg",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": 45,
+      "fa": "داوطلبان",
+      "summary": "سه دوست برای آزمون سخت استخدام در مشاغل دولتی هند آماده می‌شوند. رقابت و فشار این مسیر، بر دوستی و انتخاب‌های آینده‌شان هم اثر می‌گذارد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt14392248/"
+      }
+    },
+    {
+      "id": "tt10801534",
+      "type": "tv",
+      "rank": 132,
       "title": "How to with John Wilson",
       "year": 2020,
       "rating": 8.7,
@@ -8281,26 +8306,6 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt10801534/"
-      }
-    },
-    {
-      "id": "tt14392248",
-      "type": "tv",
-      "rank": 132,
-      "title": "Aspirants",
-      "year": 2021,
-      "rating": 9.1,
-      "poster": "./posters/tt14392248.jpg",
-      "genres": [
-        "Drama"
-      ],
-      "runtime": 45,
-      "fa": "داوطلبان",
-      "summary": "سه دوست برای آزمون سخت استخدام در مشاغل دولتی هند آماده می‌شوند. رقابت و فشار این مسیر، بر دوستی و انتخاب‌های آینده‌شان هم اثر می‌گذارد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt14392248/"
       }
     },
     {
@@ -8908,29 +8913,9 @@
       }
     },
     {
-      "id": "tt0080306",
-      "type": "tv",
-      "rank": 161,
-      "title": "Yes Minister",
-      "year": 1980,
-      "rating": 8.6,
-      "poster": "./posters/tt0080306.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 30,
-      "fa": "بله آقای وزیر",
-      "summary": "جیمز هکر وزیر می‌شود و فکر می‌کند می‌تواند تغییرهای بزرگی ایجاد کند. اما خیلی زود می‌فهمد پیش‌بردن تصمیم‌هایش در میان سیاست‌مداران و کارمندان دولت چقدر سخت است.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q732383"
-      }
-    },
-    {
       "id": "tt13111040",
       "type": "tv",
-      "rank": 162,
+      "rank": 161,
       "title": "The Offer",
       "year": 2022,
       "rating": 8.6,
@@ -8947,6 +8932,26 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q107740038"
+      }
+    },
+    {
+      "id": "tt0080306",
+      "type": "tv",
+      "rank": 162,
+      "title": "Yes Minister",
+      "year": 1980,
+      "rating": 8.6,
+      "poster": "./posters/tt0080306.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 30,
+      "fa": "بله آقای وزیر",
+      "summary": "جیمز هکر وزیر می‌شود و فکر می‌کند می‌تواند تغییرهای بزرگی ایجاد کند. اما خیلی زود می‌فهمد پیش‌بردن تصمیم‌هایش در میان سیاست‌مداران و کارمندان دولت چقدر سخت است.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q732383"
       }
     },
     {
@@ -9540,9 +9545,32 @@
       }
     },
     {
-      "id": "tt1710308",
+      "id": "tt0314979",
       "type": "tv",
       "rank": 190,
+      "title": "Battlestar Galactica",
+      "year": 2003,
+      "rating": 8.5,
+      "poster": "./posters/tt0314979.jpg",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "runtime": 90,
+      "fa": "جنگ ستارگان. باشه.",
+      "summary": "پس از نابودی دوازده مستعمره به دست سای‌لون‌ها، ناوگانی از آخرین بازماندگان بشر از تعقیب دشمن فرار می‌کند و در جست‌وجوی زمین است.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt0314979/"
+      }
+    },
+    {
+      "id": "tt1710308",
+      "type": "tv",
+      "rank": 191,
       "title": "Regular Show",
       "year": 2010,
       "rating": 8.6,
@@ -9564,29 +9592,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q82617"
-      }
-    },
-    {
-      "id": "tt0314979",
-      "type": "tv",
-      "rank": 191,
-      "title": "Battlestar Galactica",
-      "year": 2003,
-      "rating": 8.5,
-      "poster": "./posters/tt0314979.jpg",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Drama",
-        "Sci-Fi"
-      ],
-      "runtime": 90,
-      "fa": "جنگ ستارگان. باشه.",
-      "summary": "پس از نابودی دوازده مستعمره به دست سای‌لون‌ها، ناوگانی از آخرین بازماندگان بشر از تعقیب دشمن فرار می‌کند و در جست‌وجوی زمین است.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt0314979/"
       }
     },
     {
@@ -9665,9 +9670,29 @@
       }
     },
     {
-      "id": "tt7908628",
+      "id": "tt0086831",
       "type": "tv",
       "rank": 195,
+      "title": "Yes, Prime Minister",
+      "year": 1986,
+      "rating": 8.6,
+      "poster": "./posters/tt0086831.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 30,
+      "fa": "بله، نخست وزیر.",
+      "summary": "جیمز هکر حالا نخست‌وزیر بریتانیاست، اما رسیدن به این مقام به معنی خلاص‌شدن از بازی‌های سیاسی و مانع‌تراشی اطرافیان نیست.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt0086831/"
+      }
+    },
+    {
+      "id": "tt7908628",
+      "type": "tv",
+      "rank": 196,
       "title": "What We Do in the Shadows",
       "year": 2019,
       "rating": 8.5,
@@ -9684,26 +9709,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q55637582"
-      }
-    },
-    {
-      "id": "tt0086831",
-      "type": "tv",
-      "rank": 196,
-      "title": "Yes, Prime Minister",
-      "year": 1986,
-      "rating": 8.6,
-      "poster": "./posters/tt0086831.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 30,
-      "fa": "بله، نخست وزیر.",
-      "summary": "جیمز هکر حالا نخست‌وزیر بریتانیاست، اما رسیدن به این مقام به معنی خلاص‌شدن از بازی‌های سیاسی و مانع‌تراشی اطرافیان نیست.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt0086831/"
       }
     },
     {
@@ -10530,29 +10535,9 @@
       }
     },
     {
-      "id": "tt0075537",
-      "type": "tv",
-      "rank": 234,
-      "title": "Mind Your Language",
-      "year": 1977,
-      "rating": 8.6,
-      "poster": "./posters/tt0075537.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 30,
-      "fa": "حواست به حرفات باشه",
-      "summary": "جرمی براون به گروهی از مهاجران انگلیسی یاد می‌دهد. تفاوت زبان‌ها و فرهنگ‌های شاگردان، کلاس او را پر از سوءتفاهم و اتفاق‌های خنده‌دار می‌کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q2512029"
-      }
-    },
-    {
       "id": "tt7278862",
       "type": "tv",
-      "rank": 235,
+      "rank": 234,
       "title": "My Brilliant Friend",
       "year": 2018,
       "rating": 8.6,
@@ -10570,30 +10555,29 @@
       }
     },
     {
-      "id": "tt0290988",
+      "id": "tt0075537",
       "type": "tv",
-      "rank": 236,
-      "title": "Trailer Park Boys",
-      "year": 2001,
-      "rating": 8.5,
-      "poster": "./posters/tt0290988.jpg",
+      "rank": 235,
+      "title": "Mind Your Language",
+      "year": 1977,
+      "rating": 8.6,
+      "poster": "./posters/tt0075537.jpg",
       "genres": [
-        "Comedy",
-        "Crime"
+        "Comedy"
       ],
       "runtime": 30,
-      "fa": "دیشت تو تریلـر پارک به یارو داد.",
-      "summary": "یک گروه مستندساز زندگی سه خلافکار خرده‌پا را در شهرکی از خانه‌های سیار دنبال می‌کند؛ جایی که نقشه‌های پول‌درآوردن و دردسرهای همسایگی، مدام آن‌ها را به گرفتاری تازه‌ای می‌کشانند.",
+      "fa": "حواست به حرفات باشه",
+      "summary": "جرمی براون به گروهی از مهاجران انگلیسی یاد می‌دهد. تفاوت زبان‌ها و فرهنگ‌های شاگردان، کلاس او را پر از سوءتفاهم و اتفاق‌های خنده‌دار می‌کند.",
       "summaryLanguage": "fa",
       "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt0290988/"
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q2512029"
       }
     },
     {
       "id": "tt1190634",
       "type": "tv",
-      "rank": 237,
+      "rank": 236,
       "title": "The Boys",
       "year": 2019,
       "rating": 8.5,
@@ -10614,9 +10598,50 @@
       }
     },
     {
-      "id": "tt1492966",
+      "id": "tt0290988",
+      "type": "tv",
+      "rank": 237,
+      "title": "Trailer Park Boys",
+      "year": 2001,
+      "rating": 8.5,
+      "poster": "./posters/tt0290988.jpg",
+      "genres": [
+        "Comedy",
+        "Crime"
+      ],
+      "runtime": 30,
+      "fa": "دیشت تو تریلـر پارک به یارو داد.",
+      "summary": "یک گروه مستندساز زندگی سه خلافکار خرده‌پا را در شهرکی از خانه‌های سیار دنبال می‌کند؛ جایی که نقشه‌های پول‌درآوردن و دردسرهای همسایگی، مدام آن‌ها را به گرفتاری تازه‌ای می‌کشانند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt0290988/"
+      }
+    },
+    {
+      "id": "tt3526078",
       "type": "tv",
       "rank": 238,
+      "title": "Schitt's Creek",
+      "year": 2015,
+      "rating": 8.5,
+      "poster": "./posters/tt3526078.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 22,
+      "fa": "شتز کریک",
+      "summary": "خانوادهٔ رز ثروتشان را از دست می‌دهند و به شهر کوچکی می‌روند که تنها دارایی باقی‌مانده‌شان است. عادت‌کردن به این زندگی تازه برای هیچ‌کدام آسان نیست.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q17111973"
+      }
+    },
+    {
+      "id": "tt1492966",
+      "type": "tv",
+      "rank": 239,
       "title": "Louie",
       "year": 2010,
       "rating": 8.5,
@@ -10632,26 +10657,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q23536"
-      }
-    },
-    {
-      "id": "tt3526078",
-      "type": "tv",
-      "rank": 239,
-      "title": "Schitt's Creek",
-      "year": 2015,
-      "rating": 8.5,
-      "poster": "./posters/tt3526078.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 22,
-      "fa": "شتز کریک",
-      "summary": "خانوادهٔ رز ثروتشان را از دست می‌دهند و به شهر کوچکی می‌روند که تنها دارایی باقی‌مانده‌شان است. عادت‌کردن به این زندگی تازه برای هیچ‌کدام آسان نیست.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q17111973"
       }
     },
     {
@@ -10742,52 +10747,33 @@
       }
     },
     {
-      "id": "tt0118273",
+      "id": "tt3212600",
       "type": "tv",
       "rank": 244,
-      "title": "Brass Eye",
-      "year": 1997,
-      "rating": 8.6,
-      "poster": "./posters/tt0118273.jpg",
+      "title": "Mahabharat",
+      "year": 2013,
+      "rating": 8.7,
+      "poster": "https://m.media-amazon.com/images/M/MV5BYzM1MmNhMGQtNDliNy00ZDIwLTg1MDQtN2NjZjUyNTg2MGMxXkEyXkFqcGc@._V1_.jpg",
       "genres": [
-        "Comedy"
+        "Drama",
+        "History",
+        "War"
       ],
-      "runtime": 25,
-      "fa": "برنج",
-      "summary": "برنامه‌ای طنز که با تقلید از گزارش‌های جدی تلویزیونی، شیوهٔ پوشش مسائل روز و رفتار چهره‌های مشهور را دست می‌اندازد.",
+      "runtime": 20,
+      "fa": "مهاباراتا",
+      "summary": "مادر همه جنگ‌ها، مظهر همه رقابت‌ها، کانون احساسات، ناامنی‌ها، حسادت‌ها و بازی قدرت - مهاباراتا.",
       "summaryLanguage": "fa",
       "localization": {
         "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt0118273/"
-      }
-    },
-    {
-      "id": "tt0373732",
-      "type": "tv",
-      "rank": 245,
-      "title": "The Boondocks",
-      "year": 2005,
-      "rating": 8.5,
-      "poster": "./posters/tt0373732.jpg",
-      "genres": [
-        "Animation",
-        "Action",
-        "Comedy",
-        "Drama"
-      ],
-      "runtime": 22,
-      "fa": "بونداک‌ها",
-      "summary": "هویی و رایلی به خانهٔ پدربزرگشان در حومهٔ شهر می‌روند. تفاوت نگاه دو برادر با پدربزرگ و همسایه‌ها، ماجراهای طنزآمیز تازه‌ای می‌سازد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt0373732/"
+        "faUrl": "https://www.imdb.com/title/tt3212600/",
+        "summarySource": "mymemory",
+        "summaryUrl": "https://www.imdb.com/title/tt3212600/"
       }
     },
     {
       "id": "tt2359704",
       "type": "tv",
-      "rank": 246,
+      "rank": 245,
       "title": "JoJo's Bizarre Adventure",
       "year": 2012,
       "rating": 8.6,
@@ -10811,27 +10797,46 @@
       }
     },
     {
-      "id": "tt3212600",
+      "id": "tt0118273",
       "type": "tv",
-      "rank": 247,
-      "title": "Mahabharat",
-      "year": 2013,
-      "rating": 8.7,
-      "poster": "https://m.media-amazon.com/images/M/MV5BYzM1MmNhMGQtNDliNy00ZDIwLTg1MDQtN2NjZjUyNTg2MGMxXkEyXkFqcGc@._V1_.jpg",
+      "rank": 246,
+      "title": "Brass Eye",
+      "year": 1997,
+      "rating": 8.6,
+      "poster": "./posters/tt0118273.jpg",
       "genres": [
-        "Drama",
-        "History",
-        "War"
+        "Comedy"
       ],
-      "runtime": 20,
-      "fa": "مهاباراتا",
-      "summary": "مادر همه جنگ‌ها، مظهر همه رقابت‌ها، کانون احساسات، ناامنی‌ها، حسادت‌ها و بازی قدرت - مهاباراتا.",
+      "runtime": 25,
+      "fa": "برنج",
+      "summary": "برنامه‌ای طنز که با تقلید از گزارش‌های جدی تلویزیونی، شیوهٔ پوشش مسائل روز و رفتار چهره‌های مشهور را دست می‌اندازد.",
       "summaryLanguage": "fa",
       "localization": {
         "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt3212600/",
-        "summarySource": "mymemory",
-        "summaryUrl": "https://www.imdb.com/title/tt3212600/"
+        "faUrl": "https://www.imdb.com/title/tt0118273/"
+      }
+    },
+    {
+      "id": "tt0373732",
+      "type": "tv",
+      "rank": 247,
+      "title": "The Boondocks",
+      "year": 2005,
+      "rating": 8.5,
+      "poster": "./posters/tt0373732.jpg",
+      "genres": [
+        "Animation",
+        "Action",
+        "Comedy",
+        "Drama"
+      ],
+      "runtime": 22,
+      "fa": "بونداک‌ها",
+      "summary": "هویی و رایلی به خانهٔ پدربزرگشان در حومهٔ شهر می‌روند. تفاوت نگاه دو برادر با پدربزرگ و همسایه‌ها، ماجراهای طنزآمیز تازه‌ای می‌سازد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt0373732/"
       }
     },
     {
@@ -11069,29 +11074,6 @@
       ]
     },
     {
-      "id": "tt21626284",
-      "type": "movie",
-      "rank": null,
-      "title": "Lost Ladies",
-      "year": 2023,
-      "rating": 8.3,
-      "poster": "https://m.media-amazon.com/images/M/MV5BZGI5NzVmNDktZWY2Ni00ZGMwLTlhMzctNzJhYTgzZmQ2ZjNjXkEyXkFqcGc@._V1_.jpg",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "runtime": 122,
-      "fa": "لااپاتا خانمها",
-      "summary": "لااپاتا خانم‌ها (به انگلیسی: Laapataa Ladies) که خانم‌های گمشده نیز شناخته می‌شود. یک فیلم کمدی-درام به کارگردانی کیران رائو محصول ۲۰۲۴ است. و تولید شده توسط رائو، عامر خان و جیوتی دشپنده. با بازی نیتانشی گوئل، پراتیبا رانتا، اسپارش شریواستاو، چهایا کادام و راوی کیشان می‌گوید. داستان دو عروس جوان که در حین قطار سواری به خانه شوهرشان رد و بدل می‌شوند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q124714626",
-        "summarySource": "wikipedia-fa",
-        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%84%D8%A7%D8%A7%D9%BE%D8%A7%D8%AA%D8%A7+%D8%AE%D8%A7%D9%86%D9%85%E2%80%8C%D9%87%D8%A7&oldid=44210686"
-      }
-    },
-    {
       "id": "tt7019842",
       "type": "movie",
       "rank": null,
@@ -11203,6 +11185,31 @@
       "fa": "",
       "summary": "درگیری سلطان و شاهد خان به اخراج خان از واسپور می‌انجامد و دشمنی خونینی را شعله‌ور می‌کند که سه نسل ادامه می‌یابد.",
       "summaryLanguage": "fa"
+    },
+    {
+      "id": "tt0242519",
+      "type": "movie",
+      "rank": null,
+      "title": "Hera Pheri",
+      "year": 2000,
+      "rating": 8.2,
+      "poster": "https://m.media-amazon.com/images/M/MV5BNDZmMGEwMjQtNjFlNi00ZGIxLTlkZjItNmU3Mzg4Y2E0ZjUzXkEyXkFqcGc@._V1_.jpg",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime",
+        "Drama"
+      ],
+      "runtime": 156,
+      "fa": "کلک",
+      "summary": "کلک (به هندی: Hera Pheri)فیلمی محصول سال ۲۰۰۰ و به کارگردانی پریادارشان است. در این فیلم بازیگرانی همچون آکشی کومار، سونیل شتی، پارش راوال، تابو، گلشن گروور، کولبوشان کارباندا، اوم پوری، آسرانی، کاشمیرا شاه، نامراتا شیرودکار، موکش خانا، مشتاق خان ایفای نقش کرده‌اند. این فیلم یکی از ۲۵۰ فیلم برتر دنیاست و جزو معروفترین آثار کمدی هندی محسوب می‌شود.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q5732486",
+        "summarySource": "wikipedia-fa",
+        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%DA%A9%D9%84%DA%A9+%28%D9%81%DB%8C%D9%84%D9%85+%DB%B2%DB%B0%DB%B0%DB%B0%29&oldid=44720071"
+      }
     }
   ]
 }
