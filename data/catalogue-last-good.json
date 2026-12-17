@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": "cb5671cf80b0a79efd8ed2658c2cf5e420875e8501e089369579ac8d0acefa5f",
+  "version": "b583d1bb767bd040f962d66e7b884f63bc2271be8e19e854674ec9b98a29b587",
   "status": "ok",
-  "retrievedAt": "2026-12-16T03:47:34+00:00",
-  "checkedAt": "2026-12-16T03:47:34+00:00",
+  "retrievedAt": "2026-12-17T03:18:55+00:00",
+  "checkedAt": "2026-12-17T03:18:55+00:00",
   "refreshMinutes": 60,
   "source": {
     "provider": "imdb-public-chart-cache",
@@ -647,9 +647,30 @@
       "summaryLanguage": "fa"
     },
     {
-      "id": "tt6019206",
+      "id": "tt6751668",
       "type": "movie",
       "rank": 34,
+      "title": "Parasite",
+      "year": 2019,
+      "rating": 8.5,
+      "poster": "./posters/tt6751668.jpg",
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "runtime": 132,
+      "fa": "انگل",
+      "summary": "زندگی یک خانوادهٔ فقیر با خانواده‌ای ثروتمند گره می‌خورد. هرچه رابطهٔ آن‌ها نزدیک‌تر می‌شود، طمع و اختلاف طبقاتی دردسرهای بیشتری درست می‌کند.",
+      "summaryLanguage": "fa",
+      "aliases": [
+        "انگل پارازیت",
+        "پارازیت"
+      ]
+    },
+    {
+      "id": "tt6019206",
+      "type": "movie",
+      "rank": 35,
       "title": "Kill Bill: The Whole Bloody Affair",
       "year": 2004,
       "rating": 8.7,
@@ -667,27 +688,6 @@
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt6019206/"
       }
-    },
-    {
-      "id": "tt6751668",
-      "type": "movie",
-      "rank": 35,
-      "title": "Parasite",
-      "year": 2019,
-      "rating": 8.5,
-      "poster": "./posters/tt6751668.jpg",
-      "genres": [
-        "Drama",
-        "Thriller"
-      ],
-      "runtime": 132,
-      "fa": "انگل",
-      "summary": "زندگی یک خانوادهٔ فقیر با خانواده‌ای ثروتمند گره می‌خورد. هرچه رابطهٔ آن‌ها نزدیک‌تر می‌شود، طمع و اختلاف طبقاتی دردسرهای بیشتری درست می‌کند.",
-      "summaryLanguage": "fa",
-      "aliases": [
-        "انگل پارازیت",
-        "پارازیت"
-      ]
     },
     {
       "id": "tt0095327",
@@ -1199,7 +1199,7 @@
         "Mystery",
         "Thriller"
       ],
-      "runtime": 114,
+      "runtime": 113,
       "fa": "ممنتو",
       "summary": "مردی که حافظهٔ کوتاه‌مدتش را از دست داده، تلاش می‌کند قاتل همسرش را پیدا کند.",
       "summaryLanguage": "fa",
@@ -1850,9 +1850,31 @@
       }
     },
     {
-      "id": "tt33764258",
+      "id": "tt0045152",
       "type": "movie",
       "rank": 89,
+      "title": "Singin' in the Rain",
+      "year": 1952,
+      "rating": 8.3,
+      "poster": "./posters/tt0045152.jpg",
+      "genres": [
+        "Comedy",
+        "Musical",
+        "Romance"
+      ],
+      "runtime": 103,
+      "fa": "آواز در باران",
+      "summary": "با ورود صدا به سینما، یک شرکت فیلم‌سازی و ستاره‌های فیلم‌های صامتش باید خود را با شرایط تازه وفق بدهند؛ کاری که برای همه آسان نیست.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q309153"
+      }
+    },
+    {
+      "id": "tt33764258",
+      "type": "movie",
+      "rank": 90,
       "title": "The Odyssey",
       "year": 2026,
       "rating": 8.3,
@@ -1870,28 +1892,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q131547207"
-      }
-    },
-    {
-      "id": "tt0045152",
-      "type": "movie",
-      "rank": 90,
-      "title": "Singin' in the Rain",
-      "year": 1952,
-      "rating": 8.3,
-      "poster": "./posters/tt0045152.jpg",
-      "genres": [
-        "Comedy",
-        "Musical",
-        "Romance"
-      ],
-      "runtime": 103,
-      "fa": "آواز در باران",
-      "summary": "با ورود صدا به سینما، یک شرکت فیلم‌سازی و ستاره‌های فیلم‌های صامتش باید خود را با شرایط تازه وفق بدهند؛ کاری که برای همه آسان نیست.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q309153"
       }
     },
     {
@@ -2173,9 +2173,30 @@
       }
     },
     {
-      "id": "tt2056785",
+      "id": "tt0086250",
       "type": "movie",
       "rank": 104,
+      "title": "Scarface",
+      "year": 1983,
+      "rating": 8.3,
+      "poster": "./posters/tt0086250.jpg",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "runtime": 170,
+      "fa": "صورتزخمی",
+      "summary": "مهاجری کوبایی و بلندپرواز در میامیِ سال ۱۹۸۰، کنترل یک شبکهٔ مواد مخدر را به دست می‌گیرد و گرفتار طمع می‌شود.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q47075"
+      }
+    },
+    {
+      "id": "tt2056785",
+      "type": "movie",
+      "rank": 105,
       "title": "Wildwood",
       "year": 2026,
       "rating": 8.4,
@@ -2194,27 +2215,6 @@
         "faUrl": "https://www.wikidata.org/entity/Q123058740",
         "summarySource": "wikipedia-fa",
         "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%88%D8%A7%DB%8C%D9%84%D8%AF%D9%88%D9%88%D8%AF+%28%D9%81%DB%8C%D9%84%D9%85%29&oldid=44851306"
-      }
-    },
-    {
-      "id": "tt0086250",
-      "type": "movie",
-      "rank": 105,
-      "title": "Scarface",
-      "year": 1983,
-      "rating": 8.3,
-      "poster": "./posters/tt0086250.jpg",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "runtime": 170,
-      "fa": "صورتزخمی",
-      "summary": "مهاجری کوبایی و بلندپرواز در میامیِ سال ۱۹۸۰، کنترل یک شبکهٔ مواد مخدر را به دست می‌گیرد و گرفتار طمع می‌شود.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q47075"
       }
     },
     {
@@ -2391,30 +2391,9 @@
       "summaryLanguage": "fa"
     },
     {
-      "id": "tt31514146",
-      "type": "movie",
-      "rank": 114,
-      "title": "I Swear",
-      "year": 2025,
-      "rating": 8.3,
-      "poster": "./posters/tt31514146.jpg",
-      "genres": [
-        "Biography",
-        "Drama"
-      ],
-      "runtime": 120,
-      "fa": "قسم میخورم (فیلم)",
-      "summary": "جان دیویدسن از نوجوانی با سندرم تورت زندگی می‌کند. این فیلم زندگی او و تلاشش برای شناساندن شرایطی را دنبال می‌کند که بسیاری از اطرافیانش درک نمی‌کنند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q135321335"
-      }
-    },
-    {
       "id": "tt0095016",
       "type": "movie",
-      "rank": 115,
+      "rank": 114,
       "title": "Die Hard",
       "year": 1988,
       "rating": 8.2,
@@ -2430,6 +2409,27 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q105598"
+      }
+    },
+    {
+      "id": "tt31514146",
+      "type": "movie",
+      "rank": 115,
+      "title": "I Swear",
+      "year": 2025,
+      "rating": 8.3,
+      "poster": "./posters/tt31514146.jpg",
+      "genres": [
+        "Biography",
+        "Drama"
+      ],
+      "runtime": 120,
+      "fa": "قسم میخورم (فیلم)",
+      "summary": "جان دیویدسن از نوجوانی با سندرم تورت زندگی می‌کند. این فیلم زندگی او و تلاشش برای شناساندن شرایطی را دنبال می‌کند که بسیاری از اطرافیانش درک نمی‌کنند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q135321335"
       }
     },
     {
@@ -2839,9 +2839,30 @@
       }
     },
     {
-      "id": "tt0055031",
+      "id": "tt0107290",
       "type": "movie",
       "rank": 135,
+      "title": "Jurassic Park",
+      "year": 1993,
+      "rating": 8.2,
+      "poster": "./posters/tt0107290.jpg",
+      "genres": [
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "runtime": 127,
+      "fa": "پارک ژوراسیک",
+      "summary": "با قطع برق یک پارک تفریحی و فرار دایناسورهای شبیه‌سازی‌شده، یک دیرینه‌شناس باید از دو کودک محافظت کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q167726"
+      }
+    },
+    {
+      "id": "tt0055031",
+      "type": "movie",
+      "rank": 136,
       "title": "Judgment at Nuremberg",
       "year": 1961,
       "rating": 8.3,
@@ -2858,27 +2879,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q309545"
-      }
-    },
-    {
-      "id": "tt0107290",
-      "type": "movie",
-      "rank": 136,
-      "title": "Jurassic Park",
-      "year": 1993,
-      "rating": 8.2,
-      "poster": "./posters/tt0107290.jpg",
-      "genres": [
-        "Adventure",
-        "Sci-Fi"
-      ],
-      "runtime": 127,
-      "fa": "پارک ژوراسیک",
-      "summary": "با قطع برق یک پارک تفریحی و فرار دایناسورهای شبیه‌سازی‌شده، یک دیرینه‌شناس باید از دو کودک محافظت کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q167726"
       }
     },
     {
@@ -5272,30 +5272,9 @@
       }
     },
     {
-      "id": "tt0092005",
-      "type": "movie",
-      "rank": 245,
-      "title": "Stand by Me",
-      "year": 1986,
-      "rating": 8.1,
-      "poster": "./posters/tt0092005.jpg",
-      "genres": [
-        "Adventure",
-        "Drama"
-      ],
-      "runtime": 89,
-      "fa": "کنار من بمان",
-      "summary": "نویسنده‌ای سفری از دوران کودکی‌اش را به یاد می‌آورد؛ زمانی که همراه دوستانش برای یافتن جسد پسری گمشده راهی شد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q494722"
-      }
-    },
-    {
       "id": "tt0050976",
       "type": "movie",
-      "rank": 246,
+      "rank": 245,
       "title": "The Seventh Seal",
       "year": 1957,
       "rating": 8.1,
@@ -5311,6 +5290,27 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q217189"
+      }
+    },
+    {
+      "id": "tt0092005",
+      "type": "movie",
+      "rank": 246,
+      "title": "Stand by Me",
+      "year": 1986,
+      "rating": 8.1,
+      "poster": "./posters/tt0092005.jpg",
+      "genres": [
+        "Adventure",
+        "Drama"
+      ],
+      "runtime": 89,
+      "fa": "کنار من بمان",
+      "summary": "نویسنده‌ای سفری از دوران کودکی‌اش را به یاد می‌آورد؛ زمانی که همراه دوستانش برای یافتن جسد پسری گمشده راهی شد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q494722"
       }
     },
     {
@@ -5379,24 +5379,27 @@
       }
     },
     {
-      "id": "tt10431500",
+      "id": "tt1954470",
       "type": "movie",
       "rank": 250,
-      "title": "Miracle in Cell No. 7",
-      "year": 2019,
+      "title": "Gangs of Wasseypur",
+      "year": 2012,
       "rating": 8.2,
-      "poster": "./posters/tt10431500.jpg",
+      "poster": "./posters/tt1954470.jpg",
       "genres": [
+        "Action",
+        "Comedy",
+        "Crime",
         "Drama",
-        "Romance"
+        "Thriller"
       ],
-      "runtime": 132,
-      "fa": "معجزه در سلول شماره ۷",
-      "summary": "پدری با ناتوانی ذهنی به‌اشتباه به قتل متهم و زندانی می‌شود. پیوند عمیق او با دختر کوچکش، زندگی هم‌بندی‌ها را تحت تأثیر قرار می‌دهد و امید به اثبات بی‌گناهی‌اش را زنده نگه می‌دارد.",
+      "runtime": 321,
+      "fa": "گنگ‌های پلیس، که توسط خبرچینان بی‌شمار هدایت می‌شدند،.",
+      "summary": "درگیری سلطان و شاهد خان به اخراج خان از واسپور می‌انجامد و دشمنی خونینی را شعله‌ور می‌کند که سه نسل ادامه می‌یابد.",
       "summaryLanguage": "fa",
       "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q73804850"
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt1954470/"
       }
     },
     {
@@ -6396,25 +6399,9 @@
       }
     },
     {
-      "id": "tt0098904",
-      "type": "tv",
-      "rank": 47,
-      "title": "Seinfeld",
-      "year": 1989,
-      "rating": 8.8,
-      "poster": "./posters/tt0098904.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 22,
-      "fa": "ساینفلد",
-      "summary": "جری ساینفلد و سه دوستش در نیویورک، بر سر مسائل کوچک زندگی روزمره وارد بحث‌ها، سوءتفاهم‌ها و دردسرهای خنده‌دار می‌شوند.",
-      "summaryLanguage": "fa"
-    },
-    {
       "id": "tt0213338",
       "type": "tv",
-      "rank": 48,
+      "rank": 47,
       "title": "Cowboy Bebop",
       "year": 1998,
       "rating": 8.9,
@@ -6435,6 +6422,22 @@
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q101244908"
       }
+    },
+    {
+      "id": "tt0098904",
+      "type": "tv",
+      "rank": 48,
+      "title": "Seinfeld",
+      "year": 1989,
+      "rating": 8.8,
+      "poster": "./posters/tt0098904.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 22,
+      "fa": "ساینفلد",
+      "summary": "جری ساینفلد و سه دوستش در نیویورک، بر سر مسائل کوچک زندگی روزمره وارد بحث‌ها، سوءتفاهم‌ها و دردسرهای خنده‌دار می‌شوند.",
+      "summaryLanguage": "fa"
     },
     {
       "id": "tt2356777",
@@ -8286,9 +8289,29 @@
       }
     },
     {
-      "id": "tt10801534",
+      "id": "tt0111958",
       "type": "tv",
       "rank": 132,
+      "title": "Father Ted",
+      "year": 1995,
+      "rating": 8.6,
+      "poster": "./posters/tt0111958.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 25,
+      "fa": "پدر تد",
+      "summary": "سه کشیش نامتعارف و خدمتکارشان در جزیرهٔ کراگی زندگی می‌کنند؛ جایی که برخلاف ظاهرش، چندان آرام و بی‌دردسر نیست.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt0111958/"
+      }
+    },
+    {
+      "id": "tt10801534",
+      "type": "tv",
+      "rank": 133,
       "title": "How to with John Wilson",
       "year": 2020,
       "rating": 8.7,
@@ -8304,26 +8327,6 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt10801534/"
-      }
-    },
-    {
-      "id": "tt0111958",
-      "type": "tv",
-      "rank": 133,
-      "title": "Father Ted",
-      "year": 1995,
-      "rating": 8.6,
-      "poster": "./posters/tt0111958.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 25,
-      "fa": "پدر تد",
-      "summary": "سه کشیش نامتعارف و خدمتکارشان در جزیرهٔ کراگی زندگی می‌کنند؛ جایی که برخلاف ظاهرش، چندان آرام و بی‌دردسر نیست.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt0111958/"
       }
     },
     {
@@ -8431,29 +8434,9 @@
       }
     },
     {
-      "id": "tt30263074",
-      "type": "tv",
-      "rank": 139,
-      "title": "Sapne Vs Everyone",
-      "year": 2023,
-      "rating": 9.2,
-      "poster": "./posters/tt30263074.jpg",
-      "genres": [
-        "Drama"
-      ],
-      "runtime": 60,
-      "fa": "ساپنه در مقابل همه",
-      "summary": "دو جوان در کار فروش املاک به‌دنبال آرزوهایشان هستند؛ یکی می‌خواهد بازیگر شود و دیگری ثروتمند. فشار کار و اطرافیان، آن‌ها را به تصمیم‌های سخت می‌کشاند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt30263074/"
-      }
-    },
-    {
       "id": "tt0094525",
       "type": "tv",
-      "rank": 140,
+      "rank": 139,
       "title": "Poirot",
       "year": 1989,
       "rating": 8.6,
@@ -8476,7 +8459,7 @@
     {
       "id": "tt13991232",
       "type": "tv",
-      "rank": 141,
+      "rank": 140,
       "title": "1883",
       "year": 2021,
       "rating": 8.6,
@@ -8489,6 +8472,26 @@
       "fa": "",
       "summary": "خانوادهٔ داتن در آمریکای پس از جنگ داخلی، همراه کاروانی از مهاجران راهی غرب می‌شوند؛ سفری سخت و خطرناک به امید پیدا کردن جایی برای زندگی بهتر.",
       "summaryLanguage": "fa"
+    },
+    {
+      "id": "tt30263074",
+      "type": "tv",
+      "rank": 141,
+      "title": "Sapne Vs Everyone",
+      "year": 2023,
+      "rating": 9.2,
+      "poster": "./posters/tt30263074.jpg",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": 60,
+      "fa": "ساپنه در مقابل همه",
+      "summary": "دو جوان در کار فروش املاک به‌دنبال آرزوهایشان هستند؛ یکی می‌خواهد بازیگر شود و دیگری ثروتمند. فشار کار و اطرافیان، آن‌ها را به تصمیم‌های سخت می‌کشاند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt30263074/"
+      }
     },
     {
       "id": "tt1518542",
@@ -9341,32 +9344,9 @@
       }
     },
     {
-      "id": "tt21056886",
-      "type": "tv",
-      "rank": 181,
-      "title": "Scavengers Reign",
-      "year": 2023,
-      "rating": 8.6,
-      "poster": "./posters/tt21056886.jpg",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Drama",
-        "Sci-Fi"
-      ],
-      "runtime": 24,
-      "fa": "حکمرانی لاشخورها",
-      "summary": "بازماندگان یک سفینهٔ باری در سیاره‌ای زیبا اما ناشناخته پراکنده شده‌اند. آن‌ها برای زنده‌ماندن و پیدا کردن راه بازگشت، باید با طبیعت عجیب و خطرناک آن آشنا شوند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q123110427"
-      }
-    },
-    {
       "id": "tt2063241",
       "type": "tv",
-      "rank": 182,
+      "rank": 181,
       "title": "Farouk Omar",
       "year": 2012,
       "rating": 8.9,
@@ -9384,6 +9364,29 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q3184088"
+      }
+    },
+    {
+      "id": "tt21056886",
+      "type": "tv",
+      "rank": 182,
+      "title": "Scavengers Reign",
+      "year": 2023,
+      "rating": 8.6,
+      "poster": "./posters/tt21056886.jpg",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "runtime": 24,
+      "fa": "حکمرانی لاشخورها",
+      "summary": "بازماندگان یک سفینهٔ باری در سیاره‌ای زیبا اما ناشناخته پراکنده شده‌اند. آن‌ها برای زنده‌ماندن و پیدا کردن راه بازگشت، باید با طبیعت عجیب و خطرناک آن آشنا شوند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q123110427"
       }
     },
     {
@@ -9429,9 +9432,30 @@
       }
     },
     {
-      "id": "tt1489428",
+      "id": "tt10802170",
       "type": "tv",
       "rank": 185,
+      "title": "The Rehearsal",
+      "year": 2022,
+      "rating": 8.5,
+      "poster": "./posters/tt10802170.jpg",
+      "genres": [
+        "Documentary",
+        "Comedy"
+      ],
+      "runtime": 30,
+      "fa": "د ریهرسال",
+      "summary": "نیتن فیلدر فضاها و موقعیت‌های واقعی را با جزئیات بازسازی می‌کند تا آدم‌ها بتوانند اتفاق‌های سخت زندگی‌شان را از قبل تمرین کنند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q112915576"
+      }
+    },
+    {
+      "id": "tt1489428",
+      "type": "tv",
+      "rank": 186,
       "title": "Justified",
       "year": 2010,
       "rating": 8.6,
@@ -9451,27 +9475,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q1535208"
-      }
-    },
-    {
-      "id": "tt10802170",
-      "type": "tv",
-      "rank": 186,
-      "title": "The Rehearsal",
-      "year": 2022,
-      "rating": 8.5,
-      "poster": "./posters/tt10802170.jpg",
-      "genres": [
-        "Documentary",
-        "Comedy"
-      ],
-      "runtime": 30,
-      "fa": "د ریهرسال",
-      "summary": "نیتن فیلدر فضاها و موقعیت‌های واقعی را با جزئیات بازسازی می‌کند تا آدم‌ها بتوانند اتفاق‌های سخت زندگی‌شان را از قبل تمرین کنند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q112915576"
       }
     },
     {
@@ -9898,25 +9901,25 @@
       }
     },
     {
-      "id": "tt35495073",
+      "id": "tt6108262",
       "type": "tv",
       "rank": 205,
-      "title": "Heated Rivalry",
-      "year": 2025,
-      "rating": 8.7,
-      "poster": "./posters/tt35495073.jpg",
+      "title": "Black Sun",
+      "year": 2017,
+      "rating": 8.8,
+      "poster": "./posters/tt6108262.jpg",
       "genres": [
+        "Crime",
         "Drama",
-        "Romance",
-        "Sport"
+        "Thriller"
       ],
-      "runtime": 50,
-      "fa": "رقابت داغ",
-      "summary": "دو مرد که ستاره‌های رقیب هاکی هستند، به یکدیگر دل می‌بندند. آن‌ها باید رابطه‌شان را پنهان نگه دارند و هم‌زمان از پس فشار رقابت حرفه‌ای بربیایند.",
+      "runtime": 60,
+      "fa": "خورشید سیاه",
+      "summary": "در بالکانِ اواخر دههٔ ۱۹۲۰، چند پروندهٔ جنایی پای سیاست‌مداران، صاحبان پول و گروه‌های تبهکار را به ماجرایی مشترک باز می‌کند.",
       "summaryLanguage": "fa",
       "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q136813219"
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt6108262/"
       }
     },
     {
@@ -9942,25 +9945,25 @@
       }
     },
     {
-      "id": "tt6108262",
+      "id": "tt35495073",
       "type": "tv",
       "rank": 207,
-      "title": "Black Sun",
-      "year": 2017,
-      "rating": 8.8,
-      "poster": "./posters/tt6108262.jpg",
+      "title": "Heated Rivalry",
+      "year": 2025,
+      "rating": 8.7,
+      "poster": "./posters/tt35495073.jpg",
       "genres": [
-        "Crime",
         "Drama",
-        "Thriller"
+        "Romance",
+        "Sport"
       ],
-      "runtime": 60,
-      "fa": "خورشید سیاه",
-      "summary": "در بالکانِ اواخر دههٔ ۱۹۲۰، چند پروندهٔ جنایی پای سیاست‌مداران، صاحبان پول و گروه‌های تبهکار را به ماجرایی مشترک باز می‌کند.",
+      "runtime": 50,
+      "fa": "رقابت داغ",
+      "summary": "دو مرد که ستاره‌های رقیب هاکی هستند، به یکدیگر دل می‌بندند. آن‌ها باید رابطه‌شان را پنهان نگه دارند و هم‌زمان از پس فشار رقابت حرفه‌ای بربیایند.",
       "summaryLanguage": "fa",
       "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt6108262/"
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q136813219"
       }
     },
     {
@@ -10573,30 +10576,9 @@
       }
     },
     {
-      "id": "tt0290988",
-      "type": "tv",
-      "rank": 236,
-      "title": "Trailer Park Boys",
-      "year": 2001,
-      "rating": 8.5,
-      "poster": "./posters/tt0290988.jpg",
-      "genres": [
-        "Comedy",
-        "Crime"
-      ],
-      "runtime": 30,
-      "fa": "دیشت تو تریلـر پارک به یارو داد.",
-      "summary": "یک گروه مستندساز زندگی سه خلافکار خرده‌پا را در شهرکی از خانه‌های سیار دنبال می‌کند؛ جایی که نقشه‌های پول‌درآوردن و دردسرهای همسایگی، مدام آن‌ها را به گرفتاری تازه‌ای می‌کشانند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt0290988/"
-      }
-    },
-    {
       "id": "tt1190634",
       "type": "tv",
-      "rank": 237,
+      "rank": 236,
       "title": "The Boys",
       "year": 2019,
       "rating": 8.5,
@@ -10614,6 +10596,27 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q48796994"
+      }
+    },
+    {
+      "id": "tt0290988",
+      "type": "tv",
+      "rank": 237,
+      "title": "Trailer Park Boys",
+      "year": 2001,
+      "rating": 8.5,
+      "poster": "./posters/tt0290988.jpg",
+      "genres": [
+        "Comedy",
+        "Crime"
+      ],
+      "runtime": 30,
+      "fa": "دیشت تو تریلـر پارک به یارو داد.",
+      "summary": "یک گروه مستندساز زندگی سه خلافکار خرده‌پا را در شهرکی از خانه‌های سیار دنبال می‌کند؛ جایی که نقشه‌های پول‌درآوردن و دردسرهای همسایگی، مدام آن‌ها را به گرفتاری تازه‌ای می‌کشانند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt0290988/"
       }
     },
     {
@@ -11150,24 +11153,6 @@
       }
     },
     {
-      "id": "tt1954470",
-      "type": "movie",
-      "rank": null,
-      "title": "Gangs of Wasseypur",
-      "year": 2012,
-      "rating": 8.2,
-      "poster": "./posters/tt1954470.jpg",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Crime"
-      ],
-      "runtime": 321,
-      "fa": "",
-      "summary": "درگیری سلطان و شاهد خان به اخراج خان از واسپور می‌انجامد و دشمنی خونینی را شعله‌ور می‌کند که سه نسل ادامه می‌یابد.",
-      "summaryLanguage": "fa"
-    },
-    {
       "id": "tt0242519",
       "type": "movie",
       "rank": null,
@@ -11214,6 +11199,23 @@
         "summarySource": "wikipedia-fa",
         "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%84%D8%A7%D8%A7%D9%BE%D8%A7%D8%AA%D8%A7+%D8%AE%D8%A7%D9%86%D9%85%E2%80%8C%D9%87%D8%A7&oldid=44210686"
       }
+    },
+    {
+      "id": "tt10431500",
+      "type": "movie",
+      "rank": null,
+      "title": "Miracle in Cell No. 7",
+      "year": 2019,
+      "rating": 8.2,
+      "poster": "./posters/tt10431500.jpg",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": 132,
+      "fa": "",
+      "summary": "پدری با ناتوانی ذهنی به‌اشتباه به قتل متهم و زندانی می‌شود. پیوند عمیق او با دختر کوچکش، زندگی هم‌بندی‌ها را تحت تأثیر قرار می‌دهد و امید به اثبات بی‌گناهی‌اش را زنده نگه می‌دارد.",
+      "summaryLanguage": "fa",
+      "summarySource": "https://v3-cinemeta.strem.io/meta/movie/tt10431500.json"
     }
   ]
 }
