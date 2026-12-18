@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": "b583d1bb767bd040f962d66e7b884f63bc2271be8e19e854674ec9b98a29b587",
+  "version": "68bddac3fe5f50312c0e8b853a39025b4bd17ebd9612b93aefaa3d4d02c77bec",
   "status": "ok",
-  "retrievedAt": "2026-12-17T03:18:55+00:00",
-  "checkedAt": "2026-12-17T03:18:55+00:00",
+  "retrievedAt": "2026-12-18T01:31:49+00:00",
+  "checkedAt": "2026-12-18T01:31:49+00:00",
   "refreshMinutes": 60,
   "source": {
     "provider": "imdb-public-chart-cache",
@@ -2453,9 +2453,30 @@
       }
     },
     {
-      "id": "tt0022100",
+      "id": "tt0056592",
       "type": "movie",
       "rank": 117,
+      "title": "To Kill a Mockingbird",
+      "year": 1962,
+      "rating": 8.2,
+      "poster": "./posters/tt0056592.jpg",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "runtime": 129,
+      "fa": "کشتن مرغ مقلد",
+      "summary": "اتیکوس فینچ، وکیلی در جنوب آمریکا، از مردی سیاه‌پوست در برابر اتهامی نادرست دفاع می‌کند. فرزندانش از نزدیک با تعصب و بی‌عدالتی جامعه آشنا می‌شوند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q177922"
+      }
+    },
+    {
+      "id": "tt0022100",
+      "type": "movie",
+      "rank": 118,
       "title": "M",
       "year": 1931,
       "rating": 8.3,
@@ -2472,27 +2493,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q127021"
-      }
-    },
-    {
-      "id": "tt0056592",
-      "type": "movie",
-      "rank": 118,
-      "title": "To Kill a Mockingbird",
-      "year": 1962,
-      "rating": 8.2,
-      "poster": "./posters/tt0056592.jpg",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "runtime": 129,
-      "fa": "کشتن مرغ مقلد",
-      "summary": "اتیکوس فینچ، وکیلی در جنوب آمریکا، از مردی سیاه‌پوست در برابر اتهامی نادرست دفاع می‌کند. فرزندانش از نزدیک با تعصب و بی‌عدالتی جامعه آشنا می‌شوند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q177922"
       }
     },
     {
@@ -2647,26 +2647,9 @@
       }
     },
     {
-      "id": "tt8579674",
-      "type": "movie",
-      "rank": 126,
-      "title": "1917",
-      "year": 2019,
-      "rating": 8.2,
-      "poster": "./posters/tt8579674.jpg",
-      "genres": [
-        "Drama",
-        "War"
-      ],
-      "runtime": 119,
-      "fa": "",
-      "summary": "در جنگ جهانی اول، دو سرباز باید در زمانی کوتاه پیامی را به خط مقدم برسانند تا ۱۶۰۰ سرباز را از افتادن در تلهٔ دشمن نجات دهند.",
-      "summaryLanguage": "fa"
-    },
-    {
       "id": "tt1130884",
       "type": "movie",
-      "rank": 127,
+      "rank": 126,
       "title": "Shutter Island",
       "year": 2010,
       "rating": 8.2,
@@ -2683,6 +2666,23 @@
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q210364"
       }
+    },
+    {
+      "id": "tt8579674",
+      "type": "movie",
+      "rank": 127,
+      "title": "1917",
+      "year": 2019,
+      "rating": 8.2,
+      "poster": "./posters/tt8579674.jpg",
+      "genres": [
+        "Drama",
+        "War"
+      ],
+      "runtime": 119,
+      "fa": "",
+      "summary": "در جنگ جهانی اول، دو سرباز باید در زمانی کوتاه پیامی را به خط مقدم برسانند تا ۱۶۰۰ سرباز را از افتادن در تلهٔ دشمن نجات دهند.",
+      "summaryLanguage": "fa"
     },
     {
       "id": "tt0017136",
@@ -2968,30 +2968,9 @@
       }
     },
     {
-      "id": "tt0058625",
-      "type": "movie",
-      "rank": 141,
-      "title": "Woman in the Dunes",
-      "year": 1964,
-      "rating": 8.4,
-      "poster": "./posters/tt0058625.jpg",
-      "genres": [
-        "Drama",
-        "Thriller"
-      ],
-      "runtime": 147,
-      "fa": "زن در ریگ روان",
-      "summary": "پژوهشگری که برای بررسی حشره‌ها سفر کرده، به دست روستاییان در خانهٔ زنی میان تپه‌های ماسه گرفتار می‌شود. آن دو باید هر روز شن‌های اطراف خانه را بیرون بریزند تا زیر آن دفن نشوند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q1207936"
-      }
-    },
-    {
       "id": "tt8503618",
       "type": "movie",
-      "rank": 142,
+      "rank": 141,
       "title": "Hamilton",
       "year": 2020,
       "rating": 8.3,
@@ -3009,6 +2988,27 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q84323848"
+      }
+    },
+    {
+      "id": "tt0058625",
+      "type": "movie",
+      "rank": 142,
+      "title": "Woman in the Dunes",
+      "year": 1964,
+      "rating": 8.4,
+      "poster": "./posters/tt0058625.jpg",
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "runtime": 147,
+      "fa": "زن در ریگ روان",
+      "summary": "پژوهشگری که برای بررسی حشره‌ها سفر کرده، به دست روستاییان در خانهٔ زنی میان تپه‌های ماسه گرفتار می‌شود. آن دو باید هر روز شن‌های اطراف خانه را بیرون بریزند تا زیر آن دفن نشوند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q1207936"
       }
     },
     {
@@ -5379,27 +5379,28 @@
       }
     },
     {
-      "id": "tt1954470",
+      "id": "tt0242519",
       "type": "movie",
       "rank": 250,
-      "title": "Gangs of Wasseypur",
-      "year": 2012,
+      "title": "Hera Pheri",
+      "year": 2000,
       "rating": 8.2,
-      "poster": "./posters/tt1954470.jpg",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNDZmMGEwMjQtNjFlNi00ZGIxLTlkZjItNmU3Mzg4Y2E0ZjUzXkEyXkFqcGc@._V1_.jpg",
       "genres": [
         "Action",
         "Comedy",
         "Crime",
-        "Drama",
-        "Thriller"
+        "Drama"
       ],
-      "runtime": 321,
-      "fa": "گنگ‌های پلیس، که توسط خبرچینان بی‌شمار هدایت می‌شدند،.",
-      "summary": "درگیری سلطان و شاهد خان به اخراج خان از واسپور می‌انجامد و دشمنی خونینی را شعله‌ور می‌کند که سه نسل ادامه می‌یابد.",
+      "runtime": 156,
+      "fa": "کلک",
+      "summary": "کلک (به هندی: Hera Pheri)فیلمی محصول سال ۲۰۰۰ و به کارگردانی پریادارشان است. در این فیلم بازیگرانی همچون آکشی کومار، سونیل شتی، پارش راوال، تابو، گلشن گروور، کولبوشان کارباندا، اوم پوری، آسرانی، کاشمیرا شاه، نامراتا شیرودکار، موکش خانا، مشتاق خان ایفای نقش کرده‌اند. این فیلم یکی از ۲۵۰ فیلم برتر دنیاست و جزو معروفترین آثار کمدی هندی محسوب می‌شود.",
       "summaryLanguage": "fa",
       "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt1954470/"
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q5732486",
+        "summarySource": "wikipedia-fa",
+        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%DA%A9%D9%84%DA%A9+%28%D9%81%DB%8C%D9%84%D9%85+%DB%B2%DB%B0%DB%B0%DB%B0%29&oldid=44720071"
       }
     },
     {
@@ -6634,30 +6635,9 @@
       }
     },
     {
-      "id": "tt0108778",
-      "type": "tv",
-      "rank": 58,
-      "title": "Friends",
-      "year": 1994,
-      "rating": 8.8,
-      "poster": "./posters/tt0108778.jpg",
-      "genres": [
-        "Comedy",
-        "Romance"
-      ],
-      "runtime": 22,
-      "fa": "فرندز",
-      "summary": "زندگی شخصی و کاری شش دوست بیست‌وچندساله و سی‌وچندساله در منهتن دنبال می‌شود.",
-      "summaryLanguage": "fa",
-      "aliases": [
-        "فرندز دوستان",
-        "دوستان"
-      ]
-    },
-    {
       "id": "tt5622316",
       "type": "tv",
-      "rank": 59,
+      "rank": 58,
       "title": "The Chosen",
       "year": 2017,
       "rating": 9.1,
@@ -6673,6 +6653,27 @@
       "summaryLanguage": "fa",
       "aliases": [
         "برگزیده"
+      ]
+    },
+    {
+      "id": "tt0108778",
+      "type": "tv",
+      "rank": 59,
+      "title": "Friends",
+      "year": 1994,
+      "rating": 8.8,
+      "poster": "./posters/tt0108778.jpg",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "runtime": 22,
+      "fa": "فرندز",
+      "summary": "زندگی شخصی و کاری شش دوست بیست‌وچندساله و سی‌وچندساله در منهتن دنبال می‌شود.",
+      "summaryLanguage": "fa",
+      "aliases": [
+        "فرندز دوستان",
+        "دوستان"
       ]
     },
     {
@@ -7069,30 +7070,9 @@
       }
     },
     {
-      "id": "tt0193676",
-      "type": "tv",
-      "rank": 78,
-      "title": "Freaks and Geeks",
-      "year": 1999,
-      "rating": 8.7,
-      "poster": "./posters/tt0193676.jpg",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "runtime": 45,
-      "fa": "فریکها و گیکها",
-      "summary": "دختری دبیرستانی و درس‌خوان با گروهی از نوجوانان سرکش معاشرت می‌کند؛ هم‌زمان برادر کوچک‌ترش سال نخست دبیرستان را پشت سر می‌گذارد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q500769"
-      }
-    },
-    {
       "id": "tt5182866",
       "type": "tv",
-      "rank": 79,
+      "rank": 78,
       "title": "Reply 1988",
       "year": 2015,
       "rating": 9,
@@ -7110,6 +7090,27 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q19657395"
+      }
+    },
+    {
+      "id": "tt0193676",
+      "type": "tv",
+      "rank": 79,
+      "title": "Freaks and Geeks",
+      "year": 1999,
+      "rating": 8.7,
+      "poster": "./posters/tt0193676.jpg",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "runtime": 45,
+      "fa": "فریکها و گیکها",
+      "summary": "دختری دبیرستانی و درس‌خوان با گروهی از نوجوانان سرکش معاشرت می‌کند؛ هم‌زمان برادر کوچک‌ترش سال نخست دبیرستان را پشت سر می‌گذارد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q500769"
       }
     },
     {
@@ -7951,32 +7952,9 @@
       }
     },
     {
-      "id": "tt0481256",
-      "type": "tv",
-      "rank": 117,
-      "title": "Fighting Spirit",
-      "year": 2000,
-      "rating": 8.8,
-      "poster": "./posters/tt0481256.jpg",
-      "genres": [
-        "Animation",
-        "Action",
-        "Comedy",
-        "Sport"
-      ],
-      "runtime": 30,
-      "fa": "روحیه مبارزه",
-      "summary": "ایپو، نوجوانی خجالتی که دیگران آزارش می‌دهند، با کمک یک بوکسور به این ورزش علاقه‌مند می‌شود. تمرین و مسابقه به او کمک می‌کنند اعتمادبه‌نفس پیدا کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt0481256/"
-      }
-    },
-    {
       "id": "tt0994314",
       "type": "tv",
-      "rank": 118,
+      "rank": 117,
       "title": "Code Geass: Lelouch of the Rebellion",
       "year": 2006,
       "rating": 8.7,
@@ -7996,6 +7974,29 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q4384067"
+      }
+    },
+    {
+      "id": "tt0481256",
+      "type": "tv",
+      "rank": 118,
+      "title": "Fighting Spirit",
+      "year": 2000,
+      "rating": 8.8,
+      "poster": "./posters/tt0481256.jpg",
+      "genres": [
+        "Animation",
+        "Action",
+        "Comedy",
+        "Sport"
+      ],
+      "runtime": 30,
+      "fa": "روحیه مبارزه",
+      "summary": "ایپو، نوجوانی خجالتی که دیگران آزارش می‌دهند، با کمک یک بوکسور به این ورزش علاقه‌مند می‌شود. تمرین و مسابقه به او کمک می‌کنند اعتمادبه‌نفس پیدا کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt0481256/"
       }
     },
     {
@@ -8289,29 +8290,9 @@
       }
     },
     {
-      "id": "tt0111958",
-      "type": "tv",
-      "rank": 132,
-      "title": "Father Ted",
-      "year": 1995,
-      "rating": 8.6,
-      "poster": "./posters/tt0111958.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 25,
-      "fa": "پدر تد",
-      "summary": "سه کشیش نامتعارف و خدمتکارشان در جزیرهٔ کراگی زندگی می‌کنند؛ جایی که برخلاف ظاهرش، چندان آرام و بی‌دردسر نیست.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt0111958/"
-      }
-    },
-    {
       "id": "tt10801534",
       "type": "tv",
-      "rank": 133,
+      "rank": 132,
       "title": "How to with John Wilson",
       "year": 2020,
       "rating": 8.7,
@@ -8327,6 +8308,26 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt10801534/"
+      }
+    },
+    {
+      "id": "tt0111958",
+      "type": "tv",
+      "rank": 133,
+      "title": "Father Ted",
+      "year": 1995,
+      "rating": 8.6,
+      "poster": "./posters/tt0111958.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 25,
+      "fa": "پدر تد",
+      "summary": "سه کشیش نامتعارف و خدمتکارشان در جزیرهٔ کراگی زندگی می‌کنند؛ جایی که برخلاف ظاهرش، چندان آرام و بی‌دردسر نیست.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt0111958/"
       }
     },
     {
@@ -8350,9 +8351,28 @@
       }
     },
     {
-      "id": "tt1795096",
+      "id": "tt0773262",
       "type": "tv",
       "rank": 135,
+      "title": "Dexter",
+      "year": 2006,
+      "rating": 8.6,
+      "poster": "./posters/tt0773262.jpg",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "runtime": 60,
+      "fa": "دکستر",
+      "summary": "دکستر روزها کارشناس تحلیل آثار خون در پلیس میامی است، اما شب‌ها قاتلی زنجیره‌ای می‌شود که تنها قاتلان دیگر را هدف می‌گیرد.",
+      "summaryLanguage": "fa"
+    },
+    {
+      "id": "tt1795096",
+      "type": "tv",
+      "rank": 136,
       "title": "Behzat Ç: An Ankara Detective Story",
       "year": 2010,
       "rating": 8.8,
@@ -8372,25 +8392,6 @@
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q4881030"
       }
-    },
-    {
-      "id": "tt0773262",
-      "type": "tv",
-      "rank": 136,
-      "title": "Dexter",
-      "year": 2006,
-      "rating": 8.6,
-      "poster": "./posters/tt0773262.jpg",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery",
-        "Thriller"
-      ],
-      "runtime": 60,
-      "fa": "دکستر",
-      "summary": "دکستر روزها کارشناس تحلیل آثار خون در پلیس میامی است، اما شب‌ها قاتلی زنجیره‌ای می‌شود که تنها قاتلان دیگر را هدف می‌گیرد.",
-      "summaryLanguage": "fa"
     },
     {
       "id": "tt0106179",
@@ -8457,26 +8458,9 @@
       }
     },
     {
-      "id": "tt13991232",
-      "type": "tv",
-      "rank": 140,
-      "title": "1883",
-      "year": 2021,
-      "rating": 8.6,
-      "poster": "./posters/tt13991232.jpg",
-      "genres": [
-        "Drama",
-        "Western"
-      ],
-      "runtime": 60,
-      "fa": "",
-      "summary": "خانوادهٔ داتن در آمریکای پس از جنگ داخلی، همراه کاروانی از مهاجران راهی غرب می‌شوند؛ سفری سخت و خطرناک به امید پیدا کردن جایی برای زندگی بهتر.",
-      "summaryLanguage": "fa"
-    },
-    {
       "id": "tt30263074",
       "type": "tv",
-      "rank": 141,
+      "rank": 140,
       "title": "Sapne Vs Everyone",
       "year": 2023,
       "rating": 9.2,
@@ -8492,6 +8476,23 @@
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt30263074/"
       }
+    },
+    {
+      "id": "tt13991232",
+      "type": "tv",
+      "rank": 141,
+      "title": "1883",
+      "year": 2021,
+      "rating": 8.6,
+      "poster": "./posters/tt13991232.jpg",
+      "genres": [
+        "Drama",
+        "Western"
+      ],
+      "runtime": 60,
+      "fa": "",
+      "summary": "خانوادهٔ داتن در آمریکای پس از جنگ داخلی، همراه کاروانی از مهاجران راهی غرب می‌شوند؛ سفری سخت و خطرناک به امید پیدا کردن جایی برای زندگی بهتر.",
+      "summaryLanguage": "fa"
     },
     {
       "id": "tt1518542",
@@ -9815,29 +9816,9 @@
       }
     },
     {
-      "id": "tt4082744",
-      "type": "tv",
-      "rank": 201,
-      "title": "Detectorists",
-      "year": 2014,
-      "rating": 8.6,
-      "poster": "./posters/tt4082744.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 30,
-      "fa": "آشکارسازها",
-      "summary": "دو دوست با دستگاه فلزیاب در مزرعه‌ها و دشت‌ها دنبال گنج می‌گردند؛ به امید کشفی بزرگ و فرصتی برای فاصله‌گرفتن از یکنواختی زندگی.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt4082744/"
-      }
-    },
-    {
       "id": "tt9335498",
       "type": "tv",
-      "rank": 202,
+      "rank": 201,
       "title": "Demon Slayer: Kimetsu no Yaiba",
       "year": 2019,
       "rating": 8.5,
@@ -9856,6 +9837,26 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt9335498/"
+      }
+    },
+    {
+      "id": "tt4082744",
+      "type": "tv",
+      "rank": 202,
+      "title": "Detectorists",
+      "year": 2014,
+      "rating": 8.6,
+      "poster": "./posters/tt4082744.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 30,
+      "fa": "آشکارسازها",
+      "summary": "دو دوست با دستگاه فلزیاب در مزرعه‌ها و دشت‌ها دنبال گنج می‌گردند؛ به امید کشفی بزرگ و فرصتی برای فاصله‌گرفتن از یکنواختی زندگی.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt4082744/"
       }
     },
     {
@@ -9901,31 +9902,9 @@
       }
     },
     {
-      "id": "tt6108262",
-      "type": "tv",
-      "rank": 205,
-      "title": "Black Sun",
-      "year": 2017,
-      "rating": 8.8,
-      "poster": "./posters/tt6108262.jpg",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "runtime": 60,
-      "fa": "خورشید سیاه",
-      "summary": "در بالکانِ اواخر دههٔ ۱۹۲۰، چند پروندهٔ جنایی پای سیاست‌مداران، صاحبان پول و گروه‌های تبهکار را به ماجرایی مشترک باز می‌کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt6108262/"
-      }
-    },
-    {
       "id": "tt0863046",
       "type": "tv",
-      "rank": 206,
+      "rank": 205,
       "title": "Flight of the Conchords",
       "year": 2007,
       "rating": 8.5,
@@ -9942,6 +9921,28 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt0863046/"
+      }
+    },
+    {
+      "id": "tt6108262",
+      "type": "tv",
+      "rank": 206,
+      "title": "Black Sun",
+      "year": 2017,
+      "rating": 8.8,
+      "poster": "./posters/tt6108262.jpg",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "runtime": 60,
+      "fa": "خورشید سیاه",
+      "summary": "در بالکانِ اواخر دههٔ ۱۹۲۰، چند پروندهٔ جنایی پای سیاست‌مداران، صاحبان پول و گروه‌های تبهکار را به ماجرایی مشترک باز می‌کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt6108262/"
       }
     },
     {
@@ -10164,31 +10165,9 @@
       }
     },
     {
-      "id": "tt1534360",
-      "type": "tv",
-      "rank": 217,
-      "title": "Ezel",
-      "year": 2009,
-      "rating": 8.6,
-      "poster": "./posters/tt1534360.jpg",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "runtime": 90,
-      "fa": "ایزل",
-      "summary": "عمر اوچار پس از خیانت دوستان مورد اعتمادش و زنی که دوست داشت، با هویت ازل بازمی‌گردد تا انتقام بگیرد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q840657"
-      }
-    },
-    {
       "id": "tt20859920",
       "type": "tv",
-      "rank": 218,
+      "rank": 217,
       "title": "Alchemy of Souls",
       "year": 2022,
       "rating": 8.7,
@@ -10207,6 +10186,28 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q110890248"
+      }
+    },
+    {
+      "id": "tt1534360",
+      "type": "tv",
+      "rank": 218,
+      "title": "Ezel",
+      "year": 2009,
+      "rating": 8.6,
+      "poster": "./posters/tt1534360.jpg",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "runtime": 90,
+      "fa": "ایزل",
+      "summary": "عمر اوچار پس از خیانت دوستان مورد اعتمادش و زنی که دوست داشت، با هویت ازل بازمی‌گردد تا انتقام بگیرد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q840657"
       }
     },
     {
@@ -10576,9 +10577,30 @@
       }
     },
     {
-      "id": "tt1190634",
+      "id": "tt0290988",
       "type": "tv",
       "rank": 236,
+      "title": "Trailer Park Boys",
+      "year": 2001,
+      "rating": 8.5,
+      "poster": "./posters/tt0290988.jpg",
+      "genres": [
+        "Comedy",
+        "Crime"
+      ],
+      "runtime": 30,
+      "fa": "دیشت تو تریلـر پارک به یارو داد.",
+      "summary": "یک گروه مستندساز زندگی سه خلافکار خرده‌پا را در شهرکی از خانه‌های سیار دنبال می‌کند؛ جایی که نقشه‌های پول‌درآوردن و دردسرهای همسایگی، مدام آن‌ها را به گرفتاری تازه‌ای می‌کشانند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt0290988/"
+      }
+    },
+    {
+      "id": "tt1190634",
+      "type": "tv",
+      "rank": 237,
       "title": "The Boys",
       "year": 2019,
       "rating": 8.5,
@@ -10596,27 +10618,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q48796994"
-      }
-    },
-    {
-      "id": "tt0290988",
-      "type": "tv",
-      "rank": 237,
-      "title": "Trailer Park Boys",
-      "year": 2001,
-      "rating": 8.5,
-      "poster": "./posters/tt0290988.jpg",
-      "genres": [
-        "Comedy",
-        "Crime"
-      ],
-      "runtime": 30,
-      "fa": "دیشت تو تریلـر پارک به یارو داد.",
-      "summary": "یک گروه مستندساز زندگی سه خلافکار خرده‌پا را در شهرکی از خانه‌های سیار دنبال می‌کند؛ جایی که نقشه‌های پول‌درآوردن و دردسرهای همسایگی، مدام آن‌ها را به گرفتاری تازه‌ای می‌کشانند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt0290988/"
       }
     },
     {
@@ -11153,31 +11154,6 @@
       }
     },
     {
-      "id": "tt0242519",
-      "type": "movie",
-      "rank": null,
-      "title": "Hera Pheri",
-      "year": 2000,
-      "rating": 8.2,
-      "poster": "https://m.media-amazon.com/images/M/MV5BNDZmMGEwMjQtNjFlNi00ZGIxLTlkZjItNmU3Mzg4Y2E0ZjUzXkEyXkFqcGc@._V1_.jpg",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Crime",
-        "Drama"
-      ],
-      "runtime": 156,
-      "fa": "کلک",
-      "summary": "کلک (به هندی: Hera Pheri)فیلمی محصول سال ۲۰۰۰ و به کارگردانی پریادارشان است. در این فیلم بازیگرانی همچون آکشی کومار، سونیل شتی، پارش راوال، تابو، گلشن گروور، کولبوشان کارباندا، اوم پوری، آسرانی، کاشمیرا شاه، نامراتا شیرودکار، موکش خانا، مشتاق خان ایفای نقش کرده‌اند. این فیلم یکی از ۲۵۰ فیلم برتر دنیاست و جزو معروفترین آثار کمدی هندی محسوب می‌شود.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q5732486",
-        "summarySource": "wikipedia-fa",
-        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%DA%A9%D9%84%DA%A9+%28%D9%81%DB%8C%D9%84%D9%85+%DB%B2%DB%B0%DB%B0%DB%B0%29&oldid=44720071"
-      }
-    },
-    {
       "id": "tt21626284",
       "type": "movie",
       "rank": null,
@@ -11216,6 +11192,24 @@
       "summary": "پدری با ناتوانی ذهنی به‌اشتباه به قتل متهم و زندانی می‌شود. پیوند عمیق او با دختر کوچکش، زندگی هم‌بندی‌ها را تحت تأثیر قرار می‌دهد و امید به اثبات بی‌گناهی‌اش را زنده نگه می‌دارد.",
       "summaryLanguage": "fa",
       "summarySource": "https://v3-cinemeta.strem.io/meta/movie/tt10431500.json"
+    },
+    {
+      "id": "tt1954470",
+      "type": "movie",
+      "rank": null,
+      "title": "Gangs of Wasseypur",
+      "year": 2012,
+      "rating": 8.2,
+      "poster": "./posters/tt1954470.jpg",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "runtime": 321,
+      "fa": "",
+      "summary": "درگیری سلطان و شاهد خان به اخراج خان از واسپور می‌انجامد و دشمنی خونینی را شعله‌ور می‌کند که سه نسل ادامه می‌یابد.",
+      "summaryLanguage": "fa"
     }
   ]
 }
