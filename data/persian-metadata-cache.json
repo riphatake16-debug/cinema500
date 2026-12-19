@@ -4067,17 +4067,28 @@
         "summarySource": "wikipedia-fa",
         "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D8%B1%D9%88%D8%B1%D9%88%D8%A6%D9%88%D9%86%DB%8C+%DA%A9%D9%86%D8%B4%DB%8C%D9%86%3A+%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF+%D9%88+%D8%AE%DB%8C%D8%A7%D9%86%D8%AA&oldid=44434874"
       }
+    },
+    "tt10189514": {
+      "fa": "شجاعت (فیلم ۲۰۲۰)",
+      "summary": "شجاعت (به تامیلی: Soorarai Pottru) یک فیلم درام هندی به زبان تامیلی محصول سال ۲۰۲۰ به کارگردانی سودها کونگارا است. در این فیلم بازیگرانی همچون سوریا، پارش راوال، آپارنا بالامورالی، اورواشی، موهان بابو و کاروناس ایفای نقش کرده‌اند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q63135778",
+        "summarySource": "wikipedia-fa",
+        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D8%B4%D8%AC%D8%A7%D8%B9%D8%AA+%28%D9%81%DB%8C%D9%84%D9%85+%DB%B2%DB%B0%DB%B2%DB%B0%29&oldid=44035443"
+      }
     }
   },
   "retryAfter": {
-    "tt8579674": "2026-12-19T19:22:11+00:00",
-    "tt13991232": "2026-12-19T19:22:11+00:00",
-    "tt4508902": "2026-12-19T19:22:11+00:00",
+    "tt8579674": "2026-12-20T04:17:04+00:00",
+    "tt13991232": "2026-12-20T04:17:04+00:00",
+    "tt4508902": "2026-12-20T04:17:04+00:00",
     "tt0237123": "2026-12-19T19:22:11+00:00",
     "tt3895150": "2026-12-20T00:33:37+00:00"
   },
   "translationUsage": {
     "date": "2026-12-19",
-    "characters": 42
+    "characters": 46
   }
 }
