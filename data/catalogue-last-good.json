@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": "68bddac3fe5f50312c0e8b853a39025b4bd17ebd9612b93aefaa3d4d02c77bec",
+  "version": "72545555d548518ce5a26be538a6ad9e3ceb6282db4e2133b617f665e85c512a",
   "status": "ok",
-  "retrievedAt": "2026-12-18T01:31:49+00:00",
-  "checkedAt": "2026-12-18T01:31:49+00:00",
+  "retrievedAt": "2026-12-19T00:39:40+00:00",
+  "checkedAt": "2026-12-19T00:39:40+00:00",
   "refreshMinutes": 60,
   "source": {
     "provider": "imdb-public-chart-cache",
@@ -673,7 +673,7 @@
       "rank": 35,
       "title": "Kill Bill: The Whole Bloody Affair",
       "year": 2004,
-      "rating": 8.7,
+      "rating": 8.6,
       "poster": "./posters/tt6019206.jpg",
       "genres": [
         "Action",
@@ -1385,30 +1385,9 @@
       }
     },
     {
-      "id": "tt0081505",
-      "type": "movie",
-      "rank": 68,
-      "title": "The Shining",
-      "year": 1980,
-      "rating": 8.4,
-      "poster": "./posters/tt0081505.jpg",
-      "genres": [
-        "Drama",
-        "Horror"
-      ],
-      "runtime": 146,
-      "fa": "درخشش",
-      "summary": "خانواده‌ای زمستان را در هتلی دورافتاده می‌گذرانند. نیرویی شوم رفتار پدر را خشن‌تر می‌کند و پسرش تصاویر ترسناکی از گذشته و آینده می‌بیند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q186341"
-      }
-    },
-    {
       "id": "tt0032553",
       "type": "movie",
-      "rank": 69,
+      "rank": 68,
       "title": "The Great Dictator",
       "year": 1940,
       "rating": 8.4,
@@ -1425,6 +1404,27 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q109116"
+      }
+    },
+    {
+      "id": "tt0081505",
+      "type": "movie",
+      "rank": 69,
+      "title": "The Shining",
+      "year": 1980,
+      "rating": 8.4,
+      "poster": "./posters/tt0081505.jpg",
+      "genres": [
+        "Drama",
+        "Horror"
+      ],
+      "runtime": 146,
+      "fa": "درخشش",
+      "summary": "خانواده‌ای زمستان را در هتلی دورافتاده می‌گذرانند. نیرویی شوم رفتار پدر را خشن‌تر می‌کند و پسرش تصاویر ترسناکی از گذشته و آینده می‌بیند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q186341"
       }
     },
     {
@@ -2194,33 +2194,9 @@
       }
     },
     {
-      "id": "tt2056785",
-      "type": "movie",
-      "rank": 105,
-      "title": "Wildwood",
-      "year": 2026,
-      "rating": 8.4,
-      "poster": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_.jpg",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Fantasy"
-      ],
-      "runtime": 130,
-      "fa": "وایلدوود (فیلم)",
-      "summary": "وایلدوود (به انگلیسی: Wildwood) یک فیلم پویانمایی استاپ‌موشن آمریکایی محصول ۲۰۲۶ در ژانر فانتزی تاریک حماسی به کارگردانی تراویس نایت و نویسندگی کریس باتلر است که بر اساس رمانی به همین نام اثر کالین ملوی و کارسون الیس ساخته شده است. این انیمیشن توسط لایکا تولید شده که ششمین پویانمایی استاپ‌موشن خود را می‌سازد. در این فیلم کری مولیگان، پیتون الیزابت لی، جیکوب ترمبلی، ریچارد ئی. گرانت، آکوافینا، آماندلا استنبرگ، تام ویتس، چارلی دی، بلایث دانر، آرتور نایت، آنجلا باست و ماهرشالا علی. صداپیشگی می‌کنند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q123058740",
-        "summarySource": "wikipedia-fa",
-        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%88%D8%A7%DB%8C%D9%84%D8%AF%D9%88%D9%88%D8%AF+%28%D9%81%DB%8C%D9%84%D9%85%29&oldid=44851306"
-      }
-    },
-    {
       "id": "tt1049413",
       "type": "movie",
-      "rank": 106,
+      "rank": 105,
       "title": "Up",
       "year": 2009,
       "rating": 8.3,
@@ -2244,7 +2220,7 @@
     {
       "id": "tt0105236",
       "type": "movie",
-      "rank": 107,
+      "rank": 106,
       "title": "Reservoir Dogs",
       "year": 1992,
       "rating": 8.2,
@@ -2266,7 +2242,7 @@
     {
       "id": "tt0062622",
       "type": "movie",
-      "rank": 108,
+      "rank": 107,
       "title": "2001: A Space Odyssey",
       "year": 1968,
       "rating": 8.3,
@@ -2287,7 +2263,7 @@
     {
       "id": "tt0036775",
       "type": "movie",
-      "rank": 109,
+      "rank": 108,
       "title": "Double Indemnity",
       "year": 1944,
       "rating": 8.3,
@@ -2311,7 +2287,7 @@
     {
       "id": "tt0986264",
       "type": "movie",
-      "rank": 110,
+      "rank": 109,
       "title": "Like Stars on Earth",
       "year": 2007,
       "rating": 8.3,
@@ -2327,6 +2303,30 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q1043614"
+      }
+    },
+    {
+      "id": "tt2056785",
+      "type": "movie",
+      "rank": 110,
+      "title": "Wildwood",
+      "year": 2026,
+      "rating": 8.4,
+      "poster": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_.jpg",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "runtime": 130,
+      "fa": "وایلدوود (فیلم)",
+      "summary": "وایلدوود (به انگلیسی: Wildwood) یک فیلم پویانمایی استاپ‌موشن آمریکایی محصول ۲۰۲۶ در ژانر فانتزی تاریک حماسی به کارگردانی تراویس نایت و نویسندگی کریس باتلر است که بر اساس رمانی به همین نام اثر کالین ملوی و کارسون الیس ساخته شده است. این انیمیشن توسط لایکا تولید شده که ششمین پویانمایی استاپ‌موشن خود را می‌سازد. در این فیلم کری مولیگان، پیتون الیزابت لی، جیکوب ترمبلی، ریچارد ئی. گرانت، آکوافینا، آماندلا استنبرگ، تام ویتس، چارلی دی، بلایث دانر، آرتور نایت، آنجلا باست و ماهرشالا علی. صداپیشگی می‌کنند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q123058740",
+        "summarySource": "wikipedia-fa",
+        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%88%D8%A7%DB%8C%D9%84%D8%AF%D9%88%D9%88%D8%AF+%28%D9%81%DB%8C%D9%84%D9%85%29&oldid=44851306"
       }
     },
     {
@@ -2750,32 +2750,9 @@
       }
     },
     {
-      "id": "tt0119488",
-      "type": "movie",
-      "rank": 131,
-      "title": "L.A. Confidential",
-      "year": 1997,
-      "rating": 8.2,
-      "poster": "./posters/tt0119488.jpg",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery",
-        "Thriller"
-      ],
-      "runtime": 138,
-      "fa": "محرمانه لسآنجلس",
-      "summary": "سه پلیس با روش‌های کاری متفاوت، چند قتل را در لس‌آنجلس دههٔ ۱۹۵۰ بررسی می‌کنند و در جریان تحقیقات با فساد گسترده روبه‌رو می‌شوند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q339876"
-      }
-    },
-    {
       "id": "tt6966692",
       "type": "movie",
-      "rank": 132,
+      "rank": 131,
       "title": "Green Book",
       "year": 2018,
       "rating": 8.2,
@@ -2793,6 +2770,29 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q48673898"
+      }
+    },
+    {
+      "id": "tt0119488",
+      "type": "movie",
+      "rank": 132,
+      "title": "L.A. Confidential",
+      "year": 1997,
+      "rating": 8.2,
+      "poster": "./posters/tt0119488.jpg",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "runtime": 138,
+      "fa": "محرمانه لسآنجلس",
+      "summary": "سه پلیس با روش‌های کاری متفاوت، چند قتل را در لس‌آنجلس دههٔ ۱۹۵۰ بررسی می‌کنند و در جریان تحقیقات با فساد گسترده روبه‌رو می‌شوند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q339876"
       }
     },
     {
@@ -5272,30 +5272,9 @@
       }
     },
     {
-      "id": "tt0050976",
-      "type": "movie",
-      "rank": 245,
-      "title": "The Seventh Seal",
-      "year": 1957,
-      "rating": 8.1,
-      "poster": "./posters/tt0050976.jpg",
-      "genres": [
-        "Drama",
-        "Fantasy"
-      ],
-      "runtime": 96,
-      "fa": "مهر هفتم",
-      "summary": "در دوران طاعون سیاه، مردی هنگام بازی شطرنج با مرگ، در جست‌وجوی پاسخ پرسش‌هایی دربارهٔ زندگی، مرگ و وجود خداست.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q217189"
-      }
-    },
-    {
       "id": "tt0092005",
       "type": "movie",
-      "rank": 246,
+      "rank": 245,
       "title": "Stand by Me",
       "year": 1986,
       "rating": 8.1,
@@ -5311,6 +5290,27 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q494722"
+      }
+    },
+    {
+      "id": "tt0050976",
+      "type": "movie",
+      "rank": 246,
+      "title": "The Seventh Seal",
+      "year": 1957,
+      "rating": 8.1,
+      "poster": "./posters/tt0050976.jpg",
+      "genres": [
+        "Drama",
+        "Fantasy"
+      ],
+      "runtime": 96,
+      "fa": "مهر هفتم",
+      "summary": "در دوران طاعون سیاه، مردی هنگام بازی شطرنج با مرگ، در جست‌وجوی پاسخ پرسش‌هایی دربارهٔ زندگی، مرگ و وجود خداست.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q217189"
       }
     },
     {
@@ -5379,28 +5379,27 @@
       }
     },
     {
-      "id": "tt0242519",
+      "id": "tt1954470",
       "type": "movie",
       "rank": 250,
-      "title": "Hera Pheri",
-      "year": 2000,
+      "title": "Gangs of Wasseypur",
+      "year": 2012,
       "rating": 8.2,
-      "poster": "https://m.media-amazon.com/images/M/MV5BNDZmMGEwMjQtNjFlNi00ZGIxLTlkZjItNmU3Mzg4Y2E0ZjUzXkEyXkFqcGc@._V1_.jpg",
+      "poster": "./posters/tt1954470.jpg",
       "genres": [
         "Action",
         "Comedy",
         "Crime",
-        "Drama"
+        "Drama",
+        "Thriller"
       ],
-      "runtime": 156,
-      "fa": "کلک",
-      "summary": "کلک (به هندی: Hera Pheri)فیلمی محصول سال ۲۰۰۰ و به کارگردانی پریادارشان است. در این فیلم بازیگرانی همچون آکشی کومار، سونیل شتی، پارش راوال، تابو، گلشن گروور، کولبوشان کارباندا، اوم پوری، آسرانی، کاشمیرا شاه، نامراتا شیرودکار، موکش خانا، مشتاق خان ایفای نقش کرده‌اند. این فیلم یکی از ۲۵۰ فیلم برتر دنیاست و جزو معروفترین آثار کمدی هندی محسوب می‌شود.",
+      "runtime": 321,
+      "fa": "گنگ‌های پلیس، که توسط خبرچینان بی‌شمار هدایت می‌شدند،.",
+      "summary": "درگیری سلطان و شاهد خان به اخراج خان از واسپور می‌انجامد و دشمنی خونینی را شعله‌ور می‌کند که سه نسل ادامه می‌یابد.",
       "summaryLanguage": "fa",
       "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q5732486",
-        "summarySource": "wikipedia-fa",
-        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%DA%A9%D9%84%DA%A9+%28%D9%81%DB%8C%D9%84%D9%85+%DB%B2%DB%B0%DB%B0%DB%B0%29&oldid=44720071"
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt1954470/"
       }
     },
     {
@@ -7952,9 +7951,32 @@
       }
     },
     {
-      "id": "tt0994314",
+      "id": "tt0481256",
       "type": "tv",
       "rank": 117,
+      "title": "Fighting Spirit",
+      "year": 2000,
+      "rating": 8.8,
+      "poster": "./posters/tt0481256.jpg",
+      "genres": [
+        "Animation",
+        "Action",
+        "Comedy",
+        "Sport"
+      ],
+      "runtime": 30,
+      "fa": "روحیه مبارزه",
+      "summary": "ایپو، نوجوانی خجالتی که دیگران آزارش می‌دهند، با کمک یک بوکسور به این ورزش علاقه‌مند می‌شود. تمرین و مسابقه به او کمک می‌کنند اعتمادبه‌نفس پیدا کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt0481256/"
+      }
+    },
+    {
+      "id": "tt0994314",
+      "type": "tv",
+      "rank": 118,
       "title": "Code Geass: Lelouch of the Rebellion",
       "year": 2006,
       "rating": 8.7,
@@ -7974,29 +7996,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q4384067"
-      }
-    },
-    {
-      "id": "tt0481256",
-      "type": "tv",
-      "rank": 118,
-      "title": "Fighting Spirit",
-      "year": 2000,
-      "rating": 8.8,
-      "poster": "./posters/tt0481256.jpg",
-      "genres": [
-        "Animation",
-        "Action",
-        "Comedy",
-        "Sport"
-      ],
-      "runtime": 30,
-      "fa": "روحیه مبارزه",
-      "summary": "ایپو، نوجوانی خجالتی که دیگران آزارش می‌دهند، با کمک یک بوکسور به این ورزش علاقه‌مند می‌شود. تمرین و مسابقه به او کمک می‌کنند اعتمادبه‌نفس پیدا کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt0481256/"
       }
     },
     {
@@ -9154,7 +9153,7 @@
       "rank": 172,
       "title": "The Penguin",
       "year": 2024,
-      "rating": 8.5,
+      "rating": 8.6,
       "poster": "./posters/tt15435876.jpg",
       "genres": [
         "Crime",
@@ -9412,30 +9411,9 @@
       }
     },
     {
-      "id": "tt0053488",
-      "type": "tv",
-      "rank": 184,
-      "title": "The Bugs Bunny Show",
-      "year": 1960,
-      "rating": 8.5,
-      "poster": "./posters/tt0053488.jpg",
-      "genres": [
-        "Animation",
-        "Comedy"
-      ],
-      "runtime": 30,
-      "fa": "نمایش باگز بانی",
-      "summary": "باگز بانی، خرگوش مشهور کارتونی، همراه دیگر شخصیت‌های انیمیشن برادران وارنر میزبان مجموعه‌ای هفتگی از ماجراهای طنز است.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt0053488/"
-      }
-    },
-    {
       "id": "tt10802170",
       "type": "tv",
-      "rank": 185,
+      "rank": 184,
       "title": "The Rehearsal",
       "year": 2022,
       "rating": 8.5,
@@ -9451,6 +9429,27 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q112915576"
+      }
+    },
+    {
+      "id": "tt0053488",
+      "type": "tv",
+      "rank": 185,
+      "title": "The Bugs Bunny Show",
+      "year": 1960,
+      "rating": 8.5,
+      "poster": "./posters/tt0053488.jpg",
+      "genres": [
+        "Animation",
+        "Comedy"
+      ],
+      "runtime": 30,
+      "fa": "نمایش باگز بانی",
+      "summary": "باگز بانی، خرگوش مشهور کارتونی، همراه دیگر شخصیت‌های انیمیشن برادران وارنر میزبان مجموعه‌ای هفتگی از ماجراهای طنز است.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt0053488/"
       }
     },
     {
@@ -9816,9 +9815,29 @@
       }
     },
     {
-      "id": "tt9335498",
+      "id": "tt4082744",
       "type": "tv",
       "rank": 201,
+      "title": "Detectorists",
+      "year": 2014,
+      "rating": 8.6,
+      "poster": "./posters/tt4082744.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 30,
+      "fa": "آشکارسازها",
+      "summary": "دو دوست با دستگاه فلزیاب در مزرعه‌ها و دشت‌ها دنبال گنج می‌گردند؛ به امید کشفی بزرگ و فرصتی برای فاصله‌گرفتن از یکنواختی زندگی.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt4082744/"
+      }
+    },
+    {
+      "id": "tt9335498",
+      "type": "tv",
+      "rank": 202,
       "title": "Demon Slayer: Kimetsu no Yaiba",
       "year": 2019,
       "rating": 8.5,
@@ -9837,26 +9856,6 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt9335498/"
-      }
-    },
-    {
-      "id": "tt4082744",
-      "type": "tv",
-      "rank": 202,
-      "title": "Detectorists",
-      "year": 2014,
-      "rating": 8.6,
-      "poster": "./posters/tt4082744.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 30,
-      "fa": "آشکارسازها",
-      "summary": "دو دوست با دستگاه فلزیاب در مزرعه‌ها و دشت‌ها دنبال گنج می‌گردند؛ به امید کشفی بزرگ و فرصتی برای فاصله‌گرفتن از یکنواختی زندگی.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt4082744/"
       }
     },
     {
@@ -10165,9 +10164,31 @@
       }
     },
     {
-      "id": "tt20859920",
+      "id": "tt1534360",
       "type": "tv",
       "rank": 217,
+      "title": "Ezel",
+      "year": 2009,
+      "rating": 8.6,
+      "poster": "./posters/tt1534360.jpg",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "runtime": 90,
+      "fa": "ایزل",
+      "summary": "عمر اوچار پس از خیانت دوستان مورد اعتمادش و زنی که دوست داشت، با هویت ازل بازمی‌گردد تا انتقام بگیرد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q840657"
+      }
+    },
+    {
+      "id": "tt20859920",
+      "type": "tv",
+      "rank": 218,
       "title": "Alchemy of Souls",
       "year": 2022,
       "rating": 8.7,
@@ -10186,28 +10207,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q110890248"
-      }
-    },
-    {
-      "id": "tt1534360",
-      "type": "tv",
-      "rank": 218,
-      "title": "Ezel",
-      "year": 2009,
-      "rating": 8.6,
-      "poster": "./posters/tt1534360.jpg",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "runtime": 90,
-      "fa": "ایزل",
-      "summary": "عمر اوچار پس از خیانت دوستان مورد اعتمادش و زنی که دوست داشت، با هویت ازل بازمی‌گردد تا انتقام بگیرد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q840657"
       }
     },
     {
@@ -10775,29 +10774,9 @@
       }
     },
     {
-      "id": "tt0118273",
-      "type": "tv",
-      "rank": 245,
-      "title": "Brass Eye",
-      "year": 1997,
-      "rating": 8.6,
-      "poster": "./posters/tt0118273.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 25,
-      "fa": "برنج",
-      "summary": "برنامه‌ای طنز که با تقلید از گزارش‌های جدی تلویزیونی، شیوهٔ پوشش مسائل روز و رفتار چهره‌های مشهور را دست می‌اندازد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt0118273/"
-      }
-    },
-    {
       "id": "tt0373732",
       "type": "tv",
-      "rank": 246,
+      "rank": 245,
       "title": "The Boondocks",
       "year": 2005,
       "rating": 8.5,
@@ -10818,25 +10797,47 @@
       }
     },
     {
-      "id": "tt3230854",
+      "id": "tt0118273",
       "type": "tv",
-      "rank": 247,
-      "title": "The Expanse",
-      "year": 2015,
-      "rating": 8.5,
-      "poster": "./posters/tt3230854.jpg",
+      "rank": 246,
+      "title": "Brass Eye",
+      "year": 1997,
+      "rating": 8.6,
+      "poster": "./posters/tt0118273.jpg",
       "genres": [
-        "Drama",
-        "Mystery",
-        "Sci-Fi"
+        "Comedy"
       ],
-      "runtime": 60,
-      "fa": "گستره",
-      "summary": "در آینده، انسان‌ها در زمین، مریخ و کمربند سیارکی زندگی می‌کنند. ناپدیدشدن یک زن، یک کارآگاه، خدمهٔ سفینه‌ای و یک سیاست‌مدار را وارد توطئه‌ای مشترک می‌کند.",
+      "runtime": 25,
+      "fa": "برنج",
+      "summary": "برنامه‌ای طنز که با تقلید از گزارش‌های جدی تلویزیونی، شیوهٔ پوشش مسائل روز و رفتار چهره‌های مشهور را دست می‌اندازد.",
       "summaryLanguage": "fa",
       "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q18389644"
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt0118273/"
+      }
+    },
+    {
+      "id": "tt3212600",
+      "type": "tv",
+      "rank": 247,
+      "title": "Mahabharat",
+      "year": 2013,
+      "rating": 8.7,
+      "poster": "https://m.media-amazon.com/images/M/MV5BYzM1MmNhMGQtNDliNy00ZDIwLTg1MDQtN2NjZjUyNTg2MGMxXkEyXkFqcGc@._V1_.jpg",
+      "genres": [
+        "Drama",
+        "History",
+        "War"
+      ],
+      "runtime": 20,
+      "fa": "مهاباراتا",
+      "summary": "مادر همه جنگ‌ها، مظهر همه رقابت‌ها، کانون احساسات، ناامنی‌ها، حسادت‌ها و بازی قدرت - مهاباراتا.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt3212600/",
+        "summarySource": "mymemory",
+        "summaryUrl": "https://www.imdb.com/title/tt3212600/"
       }
     },
     {
@@ -10865,27 +10866,25 @@
       }
     },
     {
-      "id": "tt3212600",
+      "id": "tt3230854",
       "type": "tv",
       "rank": 249,
-      "title": "Mahabharat",
-      "year": 2013,
-      "rating": 8.7,
-      "poster": "https://m.media-amazon.com/images/M/MV5BYzM1MmNhMGQtNDliNy00ZDIwLTg1MDQtN2NjZjUyNTg2MGMxXkEyXkFqcGc@._V1_.jpg",
+      "title": "The Expanse",
+      "year": 2015,
+      "rating": 8.5,
+      "poster": "./posters/tt3230854.jpg",
       "genres": [
         "Drama",
-        "History",
-        "War"
+        "Mystery",
+        "Sci-Fi"
       ],
-      "runtime": 20,
-      "fa": "مهاباراتا",
-      "summary": "مادر همه جنگ‌ها، مظهر همه رقابت‌ها، کانون احساسات، ناامنی‌ها، حسادت‌ها و بازی قدرت - مهاباراتا.",
+      "runtime": 60,
+      "fa": "گستره",
+      "summary": "در آینده، انسان‌ها در زمین، مریخ و کمربند سیارکی زندگی می‌کنند. ناپدیدشدن یک زن، یک کارآگاه، خدمهٔ سفینه‌ای و یک سیاست‌مدار را وارد توطئه‌ای مشترک می‌کند.",
       "summaryLanguage": "fa",
       "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt3212600/",
-        "summarySource": "mymemory",
-        "summaryUrl": "https://www.imdb.com/title/tt3212600/"
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q18389644"
       }
     },
     {
@@ -11194,22 +11193,29 @@
       "summarySource": "https://v3-cinemeta.strem.io/meta/movie/tt10431500.json"
     },
     {
-      "id": "tt1954470",
+      "id": "tt0242519",
       "type": "movie",
       "rank": null,
-      "title": "Gangs of Wasseypur",
-      "year": 2012,
+      "title": "Hera Pheri",
+      "year": 2000,
       "rating": 8.2,
-      "poster": "./posters/tt1954470.jpg",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNDZmMGEwMjQtNjFlNi00ZGIxLTlkZjItNmU3Mzg4Y2E0ZjUzXkEyXkFqcGc@._V1_.jpg",
       "genres": [
         "Action",
         "Comedy",
-        "Crime"
+        "Crime",
+        "Drama"
       ],
-      "runtime": 321,
-      "fa": "",
-      "summary": "درگیری سلطان و شاهد خان به اخراج خان از واسپور می‌انجامد و دشمنی خونینی را شعله‌ور می‌کند که سه نسل ادامه می‌یابد.",
-      "summaryLanguage": "fa"
+      "runtime": 156,
+      "fa": "کلک",
+      "summary": "کلک (به هندی: Hera Pheri)فیلمی محصول سال ۲۰۰۰ و به کارگردانی پریادارشان است. در این فیلم بازیگرانی همچون آکشی کومار، سونیل شتی، پارش راوال، تابو، گلشن گروور، کولبوشان کارباندا، اوم پوری، آسرانی، کاشمیرا شاه، نامراتا شیرودکار، موکش خانا، مشتاق خان ایفای نقش کرده‌اند. این فیلم یکی از ۲۵۰ فیلم برتر دنیاست و جزو معروفترین آثار کمدی هندی محسوب می‌شود.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q5732486",
+        "summarySource": "wikipedia-fa",
+        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%DA%A9%D9%84%DA%A9+%28%D9%81%DB%8C%D9%84%D9%85+%DB%B2%DB%B0%DB%B0%DB%B0%29&oldid=44720071"
+      }
     }
   ]
 }
