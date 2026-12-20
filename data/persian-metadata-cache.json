@@ -4078,17 +4078,25 @@
         "summarySource": "wikipedia-fa",
         "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D8%B4%D8%AC%D8%A7%D8%B9%D8%AA+%28%D9%81%DB%8C%D9%84%D9%85+%DB%B2%DB%B0%DB%B2%DB%B0%29&oldid=44035443"
       }
+    },
+    "tt0237123": {
+      "fa": "کوپلینگ",
+      "summary": "شش دوست صمیمی در جست‌وجوی عشق واقعی، دربارهٔ جنبه‌های مختلف روابط و صمیمیت صحبت می‌کنند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt0237123/"
+      }
     }
   },
   "retryAfter": {
     "tt8579674": "2026-12-20T04:17:04+00:00",
     "tt13991232": "2026-12-20T04:17:04+00:00",
     "tt4508902": "2026-12-20T04:17:04+00:00",
-    "tt0237123": "2026-12-19T19:22:11+00:00",
-    "tt3895150": "2026-12-20T00:33:37+00:00"
+    "tt3895150": "2026-12-20T07:12:09+00:00"
   },
   "translationUsage": {
-    "date": "2026-12-19",
-    "characters": 46
+    "date": "2026-12-20",
+    "characters": 25
   }
 }
