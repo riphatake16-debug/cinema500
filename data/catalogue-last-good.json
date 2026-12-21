@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": "8a14f33df1c0c537771ee1c2736c0b20444764c096e44ed5026c56cd83efc62d",
+  "version": "a85c3b67d0ad903b842e4fdbe1cddc0203e5768508a3ef99a514be6bac73f861",
   "status": "ok",
-  "retrievedAt": "2026-12-20T01:12:09+00:00",
-  "checkedAt": "2026-12-20T01:12:09+00:00",
+  "retrievedAt": "2026-12-21T02:18:58+00:00",
+  "checkedAt": "2026-12-21T02:18:58+00:00",
   "refreshMinutes": 60,
   "source": {
     "provider": "imdb-public-chart-cache",
@@ -2330,33 +2330,9 @@
       }
     },
     {
-      "id": "tt2056785",
-      "type": "movie",
-      "rank": 111,
-      "title": "Wildwood",
-      "year": 2026,
-      "rating": 8.4,
-      "poster": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_.jpg",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Fantasy"
-      ],
-      "runtime": 130,
-      "fa": "وایلدوود (فیلم)",
-      "summary": "وایلدوود (به انگلیسی: Wildwood) یک فیلم پویانمایی استاپ‌موشن آمریکایی محصول ۲۰۲۶ در ژانر فانتزی تاریک حماسی به کارگردانی تراویس نایت و نویسندگی کریس باتلر است که بر اساس رمانی به همین نام اثر کالین ملوی و کارسون الیس ساخته شده است. این انیمیشن توسط لایکا تولید شده که ششمین پویانمایی استاپ‌موشن خود را می‌سازد. در این فیلم کری مولیگان، پیتون الیزابت لی، جیکوب ترمبلی، ریچارد ئی. گرانت، آکوافینا، آماندلا استنبرگ، تام ویتس، چارلی دی، بلایث دانر، آرتور نایت، آنجلا باست و ماهرشالا علی. صداپیشگی می‌کنند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q123058740",
-        "summarySource": "wikipedia-fa",
-        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%88%D8%A7%DB%8C%D9%84%D8%AF%D9%88%D9%88%D8%AF+%28%D9%81%DB%8C%D9%84%D9%85%29&oldid=44851306"
-      }
-    },
-    {
       "id": "tt0093058",
       "type": "movie",
-      "rank": 112,
+      "rank": 111,
       "title": "Full Metal Jacket",
       "year": 1987,
       "rating": 8.2,
@@ -2377,7 +2353,7 @@
     {
       "id": "tt1832382",
       "type": "movie",
-      "rank": 113,
+      "rank": 112,
       "title": "A Separation",
       "year": 2011,
       "rating": 8.3,
@@ -2393,7 +2369,7 @@
     {
       "id": "tt0095016",
       "type": "movie",
-      "rank": 114,
+      "rank": 113,
       "title": "Die Hard",
       "year": 1988,
       "rating": 8.2,
@@ -2414,7 +2390,7 @@
     {
       "id": "tt31514146",
       "type": "movie",
-      "rank": 115,
+      "rank": 114,
       "title": "I Swear",
       "year": 2025,
       "rating": 8.3,
@@ -2430,6 +2406,30 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q135321335"
+      }
+    },
+    {
+      "id": "tt2056785",
+      "type": "movie",
+      "rank": 115,
+      "title": "Wildwood",
+      "year": 2026,
+      "rating": 8.4,
+      "poster": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_.jpg",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "runtime": 130,
+      "fa": "وایلدوود (فیلم)",
+      "summary": "وایلدوود (به انگلیسی: Wildwood) یک فیلم پویانمایی استاپ‌موشن آمریکایی محصول ۲۰۲۶ در ژانر فانتزی تاریک حماسی به کارگردانی تراویس نایت و نویسندگی کریس باتلر است که بر اساس رمانی به همین نام اثر کالین ملوی و کارسون الیس ساخته شده است. این انیمیشن توسط لایکا تولید شده که ششمین پویانمایی استاپ‌موشن خود را می‌سازد. در این فیلم کری مولیگان، پیتون الیزابت لی، جیکوب ترمبلی، ریچارد ئی. گرانت، آکوافینا، آماندلا استنبرگ، تام ویتس، چارلی دی، بلایث دانر، آرتور نایت، آنجلا باست و ماهرشالا علی. صداپیشگی می‌کنند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q123058740",
+        "summarySource": "wikipedia-fa",
+        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%88%D8%A7%DB%8C%D9%84%D8%AF%D9%88%D9%88%D8%AF+%28%D9%81%DB%8C%D9%84%D9%85%29&oldid=44851306"
       }
     },
     {
@@ -2626,30 +2626,9 @@
       }
     },
     {
-      "id": "tt0066921",
-      "type": "movie",
-      "rank": 125,
-      "title": "A Clockwork Orange",
-      "year": 1971,
-      "rating": 8.2,
-      "poster": "./posters/tt0066921.jpg",
-      "genres": [
-        "Crime",
-        "Sci-Fi"
-      ],
-      "runtime": 136,
-      "fa": "پرتقال کوکی",
-      "summary": "در آینده‌ای نزدیک، رهبر خشن یک گروه تبهکار به زندان می‌افتد و برای شرکت در آزمایشی با هدف تغییر رفتارش داوطلب می‌شود؛ اما نتیجه آن چیزی نیست که انتظار دارد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q181086"
-      }
-    },
-    {
       "id": "tt1130884",
       "type": "movie",
-      "rank": 126,
+      "rank": 125,
       "title": "Shutter Island",
       "year": 2010,
       "rating": 8.2,
@@ -2665,6 +2644,27 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q210364"
+      }
+    },
+    {
+      "id": "tt0066921",
+      "type": "movie",
+      "rank": 126,
+      "title": "A Clockwork Orange",
+      "year": 1971,
+      "rating": 8.2,
+      "poster": "./posters/tt0066921.jpg",
+      "genres": [
+        "Crime",
+        "Sci-Fi"
+      ],
+      "runtime": 136,
+      "fa": "پرتقال کوکی",
+      "summary": "در آینده‌ای نزدیک، رهبر خشن یک گروه تبهکار به زندان می‌افتد و برای شرکت در آزمایشی با هدف تغییر رفتارش داوطلب می‌شود؛ اما نتیجه آن چیزی نیست که انتظار دارد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q181086"
       }
     },
     {
@@ -4546,31 +4546,9 @@
       }
     },
     {
-      "id": "tt0978762",
-      "type": "movie",
-      "rank": 212,
-      "title": "Mary and Max",
-      "year": 2009,
-      "rating": 8.1,
-      "poster": "./posters/tt0978762.jpg",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Drama"
-      ],
-      "runtime": 92,
-      "fa": "مری و مکس",
-      "summary": "داستان دوستی مکاتبه‌ای میان مری، دختری تنها و هشت‌ساله در حومهٔ ملبورن، و مکس، مردی ۴۴ساله در نیویورک.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q1128756"
-      }
-    },
-    {
       "id": "tt0015864",
       "type": "movie",
-      "rank": 213,
+      "rank": 212,
       "title": "The Gold Rush",
       "year": 1925,
       "rating": 8.1,
@@ -4589,6 +4567,28 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q214723"
+      }
+    },
+    {
+      "id": "tt0978762",
+      "type": "movie",
+      "rank": 213,
+      "title": "Mary and Max",
+      "year": 2009,
+      "rating": 8.1,
+      "poster": "./posters/tt0978762.jpg",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Drama"
+      ],
+      "runtime": 92,
+      "fa": "مری و مکس",
+      "summary": "داستان دوستی مکاتبه‌ای میان مری، دختری تنها و هشت‌ساله در حومهٔ ملبورن، و مکس، مردی ۴۴ساله در نیویورک.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q1128756"
       }
     },
     {
@@ -4747,9 +4747,30 @@
       }
     },
     {
-      "id": "tt26548265",
+      "id": "tt0031679",
       "type": "movie",
       "rank": 221,
+      "title": "Mr. Smith Goes to Washington",
+      "year": 1939,
+      "rating": 8.1,
+      "poster": "./posters/tt0031679.jpg",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "runtime": 129,
+      "fa": "آقای اسمیت به واشنگتن میرود",
+      "summary": "مردی ساده‌دل به سنای آمریکا راه پیدا می‌کند؛ برنامه‌هایش خیلی زود با فساد سیاسی برخورد می‌کند، اما حاضر به عقب‌نشینی نیست.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q866120"
+      }
+    },
+    {
+      "id": "tt26548265",
+      "type": "movie",
+      "rank": 222,
       "title": "Maharaja",
       "year": 2024,
       "rating": 8.3,
@@ -4768,27 +4789,6 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt26548265/"
-      }
-    },
-    {
-      "id": "tt0031679",
-      "type": "movie",
-      "rank": 222,
-      "title": "Mr. Smith Goes to Washington",
-      "year": 1939,
-      "rating": 8.1,
-      "poster": "./posters/tt0031679.jpg",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "runtime": 129,
-      "fa": "آقای اسمیت به واشنگتن میرود",
-      "summary": "مردی ساده‌دل به سنای آمریکا راه پیدا می‌کند؛ برنامه‌هایش خیلی زود با فساد سیاسی برخورد می‌کند، اما حاضر به عقب‌نشینی نیست.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q866120"
       }
     },
     {
@@ -4999,6 +4999,7 @@
         "Animation",
         "Action",
         "Adventure",
+        "Drama",
         "Family"
       ],
       "runtime": 115,
@@ -5379,25 +5380,24 @@
       }
     },
     {
-      "id": "tt10189514",
+      "id": "tt10431500",
       "type": "movie",
       "rank": 250,
-      "title": "Soorarai Pottru",
-      "year": 2020,
-      "rating": 8.6,
-      "poster": "https://m.media-amazon.com/images/M/MV5BZTU5NTNmMjAtODM0Mi00YzU5LTk1OWQtZWU1NzZhMzBjYjY1XkEyXkFqcGc@._V1_.jpg",
+      "title": "Miracle in Cell No. 7",
+      "year": 2019,
+      "rating": 8.2,
+      "poster": "./posters/tt10431500.jpg",
       "genres": [
-        "Drama"
+        "Drama",
+        "Romance"
       ],
-      "runtime": 153,
-      "fa": "شجاعت (فیلم ۲۰۲۰)",
-      "summary": "شجاعت (به تامیلی: Soorarai Pottru) یک فیلم درام هندی به زبان تامیلی محصول سال ۲۰۲۰ به کارگردانی سودها کونگارا است. در این فیلم بازیگرانی همچون سوریا، پارش راوال، آپارنا بالامورالی، اورواشی، موهان بابو و کاروناس ایفای نقش کرده‌اند.",
+      "runtime": 132,
+      "fa": "معجزه در سلول شماره ۷",
+      "summary": "پدری با ناتوانی ذهنی به‌اشتباه به قتل متهم و زندانی می‌شود. پیوند عمیق او با دختر کوچکش، زندگی هم‌بندی‌ها را تحت تأثیر قرار می‌دهد و امید به اثبات بی‌گناهی‌اش را زنده نگه می‌دارد.",
       "summaryLanguage": "fa",
       "localization": {
         "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q63135778",
-        "summarySource": "wikipedia-fa",
-        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D8%B4%D8%AC%D8%A7%D8%B9%D8%AA+%28%D9%81%DB%8C%D9%84%D9%85+%DB%B2%DB%B0%DB%B2%DB%B0%29&oldid=44035443"
+        "faUrl": "https://www.wikidata.org/entity/Q73804850"
       }
     },
     {
@@ -7067,9 +7067,30 @@
       }
     },
     {
-      "id": "tt5182866",
+      "id": "tt0193676",
       "type": "tv",
       "rank": 78,
+      "title": "Freaks and Geeks",
+      "year": 1999,
+      "rating": 8.7,
+      "poster": "./posters/tt0193676.jpg",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "runtime": 45,
+      "fa": "فریکها و گیکها",
+      "summary": "دختری دبیرستانی و درس‌خوان با گروهی از نوجوانان سرکش معاشرت می‌کند؛ هم‌زمان برادر کوچک‌ترش سال نخست دبیرستان را پشت سر می‌گذارد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q500769"
+      }
+    },
+    {
+      "id": "tt5182866",
+      "type": "tv",
+      "rank": 79,
       "title": "Reply 1988",
       "year": 2015,
       "rating": 9,
@@ -7087,27 +7108,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q19657395"
-      }
-    },
-    {
-      "id": "tt0193676",
-      "type": "tv",
-      "rank": 79,
-      "title": "Freaks and Geeks",
-      "year": 1999,
-      "rating": 8.7,
-      "poster": "./posters/tt0193676.jpg",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "runtime": 45,
-      "fa": "فریکها و گیکها",
-      "summary": "دختری دبیرستانی و درس‌خوان با گروهی از نوجوانان سرکش معاشرت می‌کند؛ هم‌زمان برادر کوچک‌ترش سال نخست دبیرستان را پشت سر می‌گذارد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q500769"
       }
     },
     {
@@ -7949,9 +7949,32 @@
       }
     },
     {
-      "id": "tt0994314",
+      "id": "tt0481256",
       "type": "tv",
       "rank": 117,
+      "title": "Fighting Spirit",
+      "year": 2000,
+      "rating": 8.8,
+      "poster": "./posters/tt0481256.jpg",
+      "genres": [
+        "Animation",
+        "Action",
+        "Comedy",
+        "Sport"
+      ],
+      "runtime": 30,
+      "fa": "روحیه مبارزه",
+      "summary": "ایپو، نوجوانی خجالتی که دیگران آزارش می‌دهند، با کمک یک بوکسور به این ورزش علاقه‌مند می‌شود. تمرین و مسابقه به او کمک می‌کنند اعتمادبه‌نفس پیدا کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt0481256/"
+      }
+    },
+    {
+      "id": "tt0994314",
+      "type": "tv",
+      "rank": 118,
       "title": "Code Geass: Lelouch of the Rebellion",
       "year": 2006,
       "rating": 8.7,
@@ -7971,29 +7994,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q4384067"
-      }
-    },
-    {
-      "id": "tt0481256",
-      "type": "tv",
-      "rank": 118,
-      "title": "Fighting Spirit",
-      "year": 2000,
-      "rating": 8.8,
-      "poster": "./posters/tt0481256.jpg",
-      "genres": [
-        "Animation",
-        "Action",
-        "Comedy",
-        "Sport"
-      ],
-      "runtime": 30,
-      "fa": "روحیه مبارزه",
-      "summary": "ایپو، نوجوانی خجالتی که دیگران آزارش می‌دهند، با کمک یک بوکسور به این ورزش علاقه‌مند می‌شود. تمرین و مسابقه به او کمک می‌کنند اعتمادبه‌نفس پیدا کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt0481256/"
       }
     },
     {
@@ -8267,29 +8267,9 @@
       }
     },
     {
-      "id": "tt14392248",
-      "type": "tv",
-      "rank": 131,
-      "title": "Aspirants",
-      "year": 2021,
-      "rating": 9.1,
-      "poster": "./posters/tt14392248.jpg",
-      "genres": [
-        "Drama"
-      ],
-      "runtime": 45,
-      "fa": "داوطلبان",
-      "summary": "سه دوست برای آزمون سخت استخدام در مشاغل دولتی هند آماده می‌شوند. رقابت و فشار این مسیر، بر دوستی و انتخاب‌های آینده‌شان هم اثر می‌گذارد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt14392248/"
-      }
-    },
-    {
       "id": "tt10801534",
       "type": "tv",
-      "rank": 132,
+      "rank": 131,
       "title": "How to with John Wilson",
       "year": 2020,
       "rating": 8.7,
@@ -8305,6 +8285,26 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt10801534/"
+      }
+    },
+    {
+      "id": "tt14392248",
+      "type": "tv",
+      "rank": 132,
+      "title": "Aspirants",
+      "year": 2021,
+      "rating": 9.1,
+      "poster": "./posters/tt14392248.jpg",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": 45,
+      "fa": "داوطلبان",
+      "summary": "سه دوست برای آزمون سخت استخدام در مشاغل دولتی هند آماده می‌شوند. رقابت و فشار این مسیر، بر دوستی و انتخاب‌های آینده‌شان هم اثر می‌گذارد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt14392248/"
       }
     },
     {
@@ -8912,29 +8912,9 @@
       }
     },
     {
-      "id": "tt0080306",
-      "type": "tv",
-      "rank": 161,
-      "title": "Yes Minister",
-      "year": 1980,
-      "rating": 8.6,
-      "poster": "./posters/tt0080306.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 30,
-      "fa": "بله آقای وزیر",
-      "summary": "جیمز هکر وزیر می‌شود و فکر می‌کند می‌تواند تغییرهای بزرگی ایجاد کند. اما خیلی زود می‌فهمد پیش‌بردن تصمیم‌هایش در میان سیاست‌مداران و کارمندان دولت چقدر سخت است.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q732383"
-      }
-    },
-    {
       "id": "tt13111040",
       "type": "tv",
-      "rank": 162,
+      "rank": 161,
       "title": "The Offer",
       "year": 2022,
       "rating": 8.6,
@@ -8951,6 +8931,26 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q107740038"
+      }
+    },
+    {
+      "id": "tt0080306",
+      "type": "tv",
+      "rank": 162,
+      "title": "Yes Minister",
+      "year": 1980,
+      "rating": 8.6,
+      "poster": "./posters/tt0080306.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 30,
+      "fa": "بله آقای وزیر",
+      "summary": "جیمز هکر وزیر می‌شود و فکر می‌کند می‌تواند تغییرهای بزرگی ایجاد کند. اما خیلی زود می‌فهمد پیش‌بردن تصمیم‌هایش در میان سیاست‌مداران و کارمندان دولت چقدر سخت است.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q732383"
       }
     },
     {
@@ -9151,7 +9151,7 @@
       "rank": 172,
       "title": "The Penguin",
       "year": 2024,
-      "rating": 8.6,
+      "rating": 8.5,
       "poster": "./posters/tt15435876.jpg",
       "genres": [
         "Crime",
@@ -10344,9 +10344,31 @@
       }
     },
     {
-      "id": "tt0988818",
+      "id": "tt36988358",
       "type": "tv",
       "rank": 225,
+      "title": "Takopi's Original Sin",
+      "year": 2025,
+      "rating": 8.7,
+      "poster": "./posters/tt36988358.jpg",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "runtime": 30,
+      "fa": "گناه نخستین تاکوپی",
+      "summary": "تاکوپی، موجودی فضایی که می‌خواهد دیگران را خوشحال کند، با شیزوکا، دختربچه‌ای غمگین، آشنا می‌شود. اما ابزارهای جادویی‌اش به‌سادگی نمی‌توانند مشکل‌های زندگی او را حل کنند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt36988358/"
+      }
+    },
+    {
+      "id": "tt0988818",
+      "type": "tv",
+      "rank": 226,
       "title": "Gintama",
       "year": 2005,
       "rating": 8.7,
@@ -10364,28 +10386,6 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt0988818/"
-      }
-    },
-    {
-      "id": "tt36988358",
-      "type": "tv",
-      "rank": 226,
-      "title": "Takopi's Original Sin",
-      "year": 2025,
-      "rating": 8.7,
-      "poster": "./posters/tt36988358.jpg",
-      "genres": [
-        "Animation",
-        "Drama",
-        "Sci-Fi"
-      ],
-      "runtime": 30,
-      "fa": "گناه نخستین تاکوپی",
-      "summary": "تاکوپی، موجودی فضایی که می‌خواهد دیگران را خوشحال کند، با شیزوکا، دختربچه‌ای غمگین، آشنا می‌شود. اما ابزارهای جادویی‌اش به‌سادگی نمی‌توانند مشکل‌های زندگی او را حل کنند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt36988358/"
       }
     },
     {
@@ -10776,9 +10776,29 @@
       }
     },
     {
-      "id": "tt0373732",
+      "id": "tt0118273",
       "type": "tv",
       "rank": 245,
+      "title": "Brass Eye",
+      "year": 1997,
+      "rating": 8.6,
+      "poster": "./posters/tt0118273.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 25,
+      "fa": "برنج",
+      "summary": "برنامه‌ای طنز که با تقلید از گزارش‌های جدی تلویزیونی، شیوهٔ پوشش مسائل روز و رفتار چهره‌های مشهور را دست می‌اندازد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt0118273/"
+      }
+    },
+    {
+      "id": "tt0373732",
+      "type": "tv",
+      "rank": 246,
       "title": "The Boondocks",
       "year": 2005,
       "rating": 8.5,
@@ -10796,26 +10816,6 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt0373732/"
-      }
-    },
-    {
-      "id": "tt0118273",
-      "type": "tv",
-      "rank": 246,
-      "title": "Brass Eye",
-      "year": 1997,
-      "rating": 8.6,
-      "poster": "./posters/tt0118273.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 25,
-      "fa": "برنج",
-      "summary": "برنامه‌ای طنز که با تقلید از گزارش‌های جدی تلویزیونی، شیوهٔ پوشش مسائل روز و رفتار چهره‌های مشهور را دست می‌اندازد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt0118273/"
       }
     },
     {
@@ -10890,25 +10890,24 @@
       }
     },
     {
-      "id": "tt0088727",
+      "id": "tt2575988",
       "type": "tv",
       "rank": 250,
-      "title": "Anne of Green Gables",
-      "year": 1985,
-      "rating": 8.6,
-      "poster": "./posters/tt0088727.jpg",
+      "title": "Silicon Valley",
+      "year": 2014,
+      "rating": 8.5,
+      "poster": "https://m.media-amazon.com/images/M/MV5BMjhhYmZjZjgtOTc3Mi00ZmY3LWI3MTUtYzcyOGMxYWFmN2YyXkEyXkFqcGc@._V1_.jpg",
       "genres": [
-        "Drama",
-        "Family"
+        "Comedy"
       ],
-      "runtime": 100,
-      "fa": "رویای سبز",
-      "summary": "آن شرلی، دختری یتیم و خیال‌پرداز، وارد خانهٔ یک خواهر و برادر در جزیرهٔ پرنس ادوارد می‌شود. او در خانهٔ تازه دوست و خانواده پیدا می‌کند و زندگی اطرافیانش را تغییر می‌دهد.",
+      "runtime": 30,
+      "fa": "سیلیکون ولی",
+      "summary": "ریچارد، برنامه‌نویسی در سیلیکون ولی، می‌خواهد شرکت خودش را راه بیندازد. او و دوستانش خیلی زود می‌فهمند ادارهٔ یک شرکت فقط به خوب کدزدن بستگی ندارد.",
       "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q264901"
-      }
+      "aliases": [
+        "دره سیلیکون",
+        "درهٔ سیلیکون"
+      ]
     }
   ],
   "archive": [
@@ -11040,26 +11039,6 @@
       "summaryLanguage": "fa"
     },
     {
-      "id": "tt2575988",
-      "type": "tv",
-      "rank": null,
-      "title": "Silicon Valley",
-      "year": 2014,
-      "rating": 8.5,
-      "poster": "https://m.media-amazon.com/images/M/MV5BMjhhYmZjZjgtOTc3Mi00ZmY3LWI3MTUtYzcyOGMxYWFmN2YyXkEyXkFqcGc@._V1_.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 30,
-      "fa": "سیلیکون ولی",
-      "summary": "ریچارد، برنامه‌نویسی در سیلیکون ولی، می‌خواهد شرکت خودش را راه بیندازد. او و دوستانش خیلی زود می‌فهمند ادارهٔ یک شرکت فقط به خوب کدزدن بستگی ندارد.",
-      "summaryLanguage": "fa",
-      "aliases": [
-        "دره سیلیکون",
-        "درهٔ سیلیکون"
-      ]
-    },
-    {
       "id": "tt7019842",
       "type": "movie",
       "rank": null,
@@ -11178,23 +11157,6 @@
       }
     },
     {
-      "id": "tt10431500",
-      "type": "movie",
-      "rank": null,
-      "title": "Miracle in Cell No. 7",
-      "year": 2019,
-      "rating": 8.2,
-      "poster": "./posters/tt10431500.jpg",
-      "genres": [
-        "Drama"
-      ],
-      "runtime": 132,
-      "fa": "",
-      "summary": "پدری با ناتوانی ذهنی به‌اشتباه به قتل متهم و زندانی می‌شود. پیوند عمیق او با دختر کوچکش، زندگی هم‌بندی‌ها را تحت تأثیر قرار می‌دهد و امید به اثبات بی‌گناهی‌اش را زنده نگه می‌دارد.",
-      "summaryLanguage": "fa",
-      "summarySource": "https://v3-cinemeta.strem.io/meta/movie/tt10431500.json"
-    },
-    {
       "id": "tt0242519",
       "type": "movie",
       "rank": null,
@@ -11236,6 +11198,46 @@
       "fa": "",
       "summary": "درگیری سلطان و شاهد خان به اخراج خان از واسپور می‌انجامد و دشمنی خونینی را شعله‌ور می‌کند که سه نسل ادامه می‌یابد.",
       "summaryLanguage": "fa"
+    },
+    {
+      "id": "tt10189514",
+      "type": "movie",
+      "rank": null,
+      "title": "Soorarai Pottru",
+      "year": 2020,
+      "rating": 8.6,
+      "poster": "https://m.media-amazon.com/images/M/MV5BZTU5NTNmMjAtODM0Mi00YzU5LTk1OWQtZWU1NzZhMzBjYjY1XkEyXkFqcGc@._V1_.jpg",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": 153,
+      "fa": "شجاعت (فیلم ۲۰۲۰)",
+      "summary": "شجاعت (به تامیلی: Soorarai Pottru) یک فیلم درام هندی به زبان تامیلی محصول سال ۲۰۲۰ به کارگردانی سودها کونگارا است. در این فیلم بازیگرانی همچون سوریا، پارش راوال، آپارنا بالامورالی، اورواشی، موهان بابو و کاروناس ایفای نقش کرده‌اند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q63135778",
+        "summarySource": "wikipedia-fa",
+        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D8%B4%D8%AC%D8%A7%D8%B9%D8%AA+%28%D9%81%DB%8C%D9%84%D9%85+%DB%B2%DB%B0%DB%B2%DB%B0%29&oldid=44035443"
+      }
+    },
+    {
+      "id": "tt0088727",
+      "type": "tv",
+      "rank": null,
+      "title": "Anne of Green Gables",
+      "year": 1985,
+      "rating": 8.6,
+      "poster": "./posters/tt0088727.jpg",
+      "genres": [
+        "Drama",
+        "Family"
+      ],
+      "runtime": 100,
+      "fa": "",
+      "summary": "آن شرلی، دختری یتیم و خیال‌پرداز، وارد خانهٔ یک خواهر و برادر در جزیرهٔ پرنس ادوارد می‌شود. او در خانهٔ تازه دوست و خانواده پیدا می‌کند و زندگی اطرافیانش را تغییر می‌دهد.",
+      "summaryLanguage": "fa",
+      "summarySource": "https://v3-cinemeta.strem.io/meta/series/tt0088727.json"
     }
   ]
 }
