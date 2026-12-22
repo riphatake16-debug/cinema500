@@ -4087,6 +4087,17 @@
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt0237123/"
       }
+    },
+    "tt6385540": {
+      "fa": "هیلدا (مجموعه تلویزیونی)",
+      "summary": "هیلدا (به انگلیسی: Hilda) یک مجموعه تلویزیونی کمدی-درام فانتزی شهری متحرک انگلیسی-کانادایی-آمریکایی است که بر اساس مجموعه رمان های گرافیکی به همین نام ساخته لوک پیرسون ساخته شده است. این مجموعه که توسط Silvergate Media و Mercury Filmworks تولید شده است، ماجراهای هیلدا بی باک، دختری جوان مو آبی را دنبال می کند که همراه با گوزن خود ، به شهر ترولبرگ نقل مکان می کند ، جایی که حتی با خطرناک ترین هیولاها دوست می شود.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q48813549",
+        "summarySource": "wikipedia-fa",
+        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%87%DB%8C%D9%84%D8%AF%D8%A7+%28%D9%85%D8%AC%D9%85%D9%88%D8%B9%D9%87+%D8%AA%D9%84%D9%88%DB%8C%D8%B2%DB%8C%D9%88%D9%86%DB%8C%29&oldid=45155929"
+      }
     }
   },
   "retryAfter": {
