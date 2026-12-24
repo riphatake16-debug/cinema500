@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": "5ca63372748d55ccd20f74b8c68d7af2694c7e64e99eaca99e66f2da2b7c5552",
+  "version": "cb376feb76c7eefbfa0c63adf1af2761aae0024212cad6f00d66de39141e3f70",
   "status": "ok",
-  "retrievedAt": "2026-12-23T03:26:24+00:00",
-  "checkedAt": "2026-12-23T03:26:24+00:00",
+  "retrievedAt": "2026-12-24T06:21:14+00:00",
+  "checkedAt": "2026-12-24T06:21:14+00:00",
   "refreshMinutes": 60,
   "source": {
     "provider": "imdb-public-chart-cache",
@@ -647,30 +647,9 @@
       "summaryLanguage": "fa"
     },
     {
-      "id": "tt6751668",
-      "type": "movie",
-      "rank": 34,
-      "title": "Parasite",
-      "year": 2019,
-      "rating": 8.5,
-      "poster": "./posters/tt6751668.jpg",
-      "genres": [
-        "Drama",
-        "Thriller"
-      ],
-      "runtime": 132,
-      "fa": "انگل",
-      "summary": "زندگی یک خانوادهٔ فقیر با خانواده‌ای ثروتمند گره می‌خورد. هرچه رابطهٔ آن‌ها نزدیک‌تر می‌شود، طمع و اختلاف طبقاتی دردسرهای بیشتری درست می‌کند.",
-      "summaryLanguage": "fa",
-      "aliases": [
-        "انگل پارازیت",
-        "پارازیت"
-      ]
-    },
-    {
       "id": "tt6019206",
       "type": "movie",
-      "rank": 35,
+      "rank": 34,
       "title": "Kill Bill: The Whole Bloody Affair",
       "year": 2004,
       "rating": 8.6,
@@ -688,6 +667,27 @@
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt6019206/"
       }
+    },
+    {
+      "id": "tt6751668",
+      "type": "movie",
+      "rank": 35,
+      "title": "Parasite",
+      "year": 2019,
+      "rating": 8.5,
+      "poster": "./posters/tt6751668.jpg",
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "runtime": 132,
+      "fa": "انگل",
+      "summary": "زندگی یک خانوادهٔ فقیر با خانواده‌ای ثروتمند گره می‌خورد. هرچه رابطهٔ آن‌ها نزدیک‌تر می‌شود، طمع و اختلاف طبقاتی دردسرهای بیشتری درست می‌کند.",
+      "summaryLanguage": "fa",
+      "aliases": [
+        "انگل پارازیت",
+        "پارازیت"
+      ]
     },
     {
       "id": "tt0095327",
@@ -1893,9 +1893,26 @@
       }
     },
     {
-      "id": "tt33764258",
+      "id": "tt7286456",
       "type": "movie",
       "rank": 91,
+      "title": "Joker",
+      "year": 2019,
+      "rating": 8.3,
+      "poster": "./posters/tt7286456.jpg",
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "runtime": 122,
+      "fa": "جوکر",
+      "summary": "آرتور فلک تلاش می‌کند در گاتهام کمدین شود، اما زندگی‌اش با بی‌اعتنایی و بدرفتاری دیگران همراه است. اتفاق‌های پی‌درپی او را به خشونت و هویت تازهٔ جوکر نزدیک می‌کنند.",
+      "summaryLanguage": "fa"
+    },
+    {
+      "id": "tt33764258",
+      "type": "movie",
+      "rank": 92,
       "title": "The Odyssey",
       "year": 2026,
       "rating": 8.3,
@@ -1914,23 +1931,6 @@
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q131547207"
       }
-    },
-    {
-      "id": "tt7286456",
-      "type": "movie",
-      "rank": 92,
-      "title": "Joker",
-      "year": 2019,
-      "rating": 8.3,
-      "poster": "./posters/tt7286456.jpg",
-      "genres": [
-        "Drama",
-        "Thriller"
-      ],
-      "runtime": 122,
-      "fa": "جوکر",
-      "summary": "آرتور فلک تلاش می‌کند در گاتهام کمدین شود، اما زندگی‌اش با بی‌اعتنایی و بدرفتاری دیگران همراه است. اتفاق‌های پی‌درپی او را به خشونت و هویت تازهٔ جوکر نزدیک می‌کنند.",
-      "summaryLanguage": "fa"
     },
     {
       "id": "tt0435761",
@@ -2558,33 +2558,9 @@
       }
     },
     {
-      "id": "tt2056785",
-      "type": "movie",
-      "rank": 122,
-      "title": "Wildwood",
-      "year": 2026,
-      "rating": 8.4,
-      "poster": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_.jpg",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Fantasy"
-      ],
-      "runtime": 130,
-      "fa": "وایلدوود (فیلم)",
-      "summary": "وایلدوود (به انگلیسی: Wildwood) یک فیلم پویانمایی استاپ‌موشن آمریکایی محصول ۲۰۲۶ در ژانر فانتزی تاریک حماسی به کارگردانی تراویس نایت و نویسندگی کریس باتلر است که بر اساس رمانی به همین نام اثر کالین ملوی و کارسون الیس ساخته شده است. این انیمیشن توسط لایکا تولید شده که ششمین پویانمایی استاپ‌موشن خود را می‌سازد. در این فیلم کری مولیگان، پیتون الیزابت لی، جیکوب ترمبلی، ریچارد ئی. گرانت، آکوافینا، آماندلا استنبرگ، تام ویتس، چارلی دی، بلایث دانر، آرتور نایت، آنجلا باست و ماهرشالا علی. صداپیشگی می‌کنند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q123058740",
-        "summarySource": "wikipedia-fa",
-        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%88%D8%A7%DB%8C%D9%84%D8%AF%D9%88%D9%88%D8%AF+%28%D9%81%DB%8C%D9%84%D9%85%29&oldid=44851306"
-      }
-    },
-    {
       "id": "tt0120382",
       "type": "movie",
-      "rank": 123,
+      "rank": 122,
       "title": "The Truman Show",
       "year": 1998,
       "rating": 8.2,
@@ -2605,7 +2581,7 @@
     {
       "id": "tt0993846",
       "type": "movie",
-      "rank": 124,
+      "rank": 123,
       "title": "The Wolf of Wall Street",
       "year": 2013,
       "rating": 8.2,
@@ -2623,6 +2599,30 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q1392744"
+      }
+    },
+    {
+      "id": "tt2056785",
+      "type": "movie",
+      "rank": 124,
+      "title": "Wildwood",
+      "year": 2026,
+      "rating": 8.4,
+      "poster": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_.jpg",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "runtime": 130,
+      "fa": "وایلدوود (فیلم)",
+      "summary": "وایلدوود (به انگلیسی: Wildwood) یک فیلم پویانمایی استاپ‌موشن آمریکایی محصول ۲۰۲۶ در ژانر فانتزی تاریک حماسی به کارگردانی تراویس نایت و نویسندگی کریس باتلر است که بر اساس رمانی به همین نام اثر کالین ملوی و کارسون الیس ساخته شده است. این انیمیشن توسط لایکا تولید شده که ششمین پویانمایی استاپ‌موشن خود را می‌سازد. در این فیلم کری مولیگان، پیتون الیزابت لی، جیکوب ترمبلی، ریچارد ئی. گرانت، آکوافینا، آماندلا استنبرگ، تام ویتس، چارلی دی، بلایث دانر، آرتور نایت، آنجلا باست و ماهرشالا علی. صداپیشگی می‌کنند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q123058740",
+        "summarySource": "wikipedia-fa",
+        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%88%D8%A7%DB%8C%D9%84%D8%AF%D9%88%D9%88%D8%AF+%28%D9%81%DB%8C%D9%84%D9%85%29&oldid=44851306"
       }
     },
     {
@@ -2685,30 +2685,9 @@
       "summaryLanguage": "fa"
     },
     {
-      "id": "tt0017136",
-      "type": "movie",
-      "rank": 128,
-      "title": "Metropolis",
-      "year": 1927,
-      "rating": 8.2,
-      "poster": "./posters/tt0017136.jpg",
-      "genres": [
-        "Drama",
-        "Sci-Fi"
-      ],
-      "runtime": 150,
-      "fa": "مادرشهر",
-      "summary": "در شهری در آینده، کارگران و طبقهٔ ثروتمند زندگی‌های کاملاً متفاوتی دارند. پسر طراح شهر به زنی از میان کارگران علاقه‌مند می‌شود و با زندگی آن‌ها آشنا می‌شود.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q151599"
-      }
-    },
-    {
       "id": "tt0208092",
       "type": "movie",
-      "rank": 129,
+      "rank": 128,
       "title": "Snatch",
       "year": 2000,
       "rating": 8.2,
@@ -2724,6 +2703,27 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q335160"
+      }
+    },
+    {
+      "id": "tt0017136",
+      "type": "movie",
+      "rank": 129,
+      "title": "Metropolis",
+      "year": 1927,
+      "rating": 8.2,
+      "poster": "./posters/tt0017136.jpg",
+      "genres": [
+        "Drama",
+        "Sci-Fi"
+      ],
+      "runtime": 150,
+      "fa": "مادرشهر",
+      "summary": "در شهری در آینده، کارگران و طبقهٔ ثروتمند زندگی‌های کاملاً متفاوتی دارند. پسر طراح شهر به زنی از میان کارگران علاقه‌مند می‌شود و با زندگی آن‌ها آشنا می‌شود.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q151599"
       }
     },
     {
@@ -3240,7 +3240,7 @@
         "Crime",
         "Drama"
       ],
-      "runtime": 178,
+      "runtime": 179,
       "fa": "کازینو",
       "summary": "دو دوست در دنیای کازینوهای لاس‌وگاس، بر سر پول، قدرت و عشق با هم درگیر می‌شوند. طمع و خیانت، رابطهٔ آن‌ها و کسب‌وکارشان را به خطر می‌اندازد.",
       "summaryLanguage": "fa",
@@ -3293,9 +3293,30 @@
       }
     },
     {
-      "id": "tt0457430",
+      "id": "tt0105695",
       "type": "movie",
       "rank": 156,
+      "title": "Unforgiven",
+      "year": 1992,
+      "rating": 8.2,
+      "poster": "./posters/tt0105695.jpg",
+      "genres": [
+        "Drama",
+        "Western"
+      ],
+      "runtime": 130,
+      "fa": "نابخشوده",
+      "summary": "ویلیام مانی، هفت‌تیرکش بازنشسته، با بی‌میلی آخرین مأموریتش را همراه دوست قدیمی و جوانی تازه‌کار می‌پذیرد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q104137"
+      }
+    },
+    {
+      "id": "tt0457430",
+      "type": "movie",
+      "rank": 157,
       "title": "Pan's Labyrinth",
       "year": 2006,
       "rating": 8.2,
@@ -3312,27 +3333,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q216006"
-      }
-    },
-    {
-      "id": "tt0105695",
-      "type": "movie",
-      "rank": 157,
-      "title": "Unforgiven",
-      "year": 1992,
-      "rating": 8.2,
-      "poster": "./posters/tt0105695.jpg",
-      "genres": [
-        "Drama",
-        "Western"
-      ],
-      "runtime": 130,
-      "fa": "نابخشوده",
-      "summary": "ویلیام مانی، هفت‌تیرکش بازنشسته، با بی‌میلی آخرین مأموریتش را همراه دوست قدیمی و جوانی تازه‌کار می‌پذیرد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q104137"
       }
     },
     {
@@ -4747,9 +4747,30 @@
       }
     },
     {
-      "id": "tt26548265",
+      "id": "tt0031679",
       "type": "movie",
       "rank": 221,
+      "title": "Mr. Smith Goes to Washington",
+      "year": 1939,
+      "rating": 8.1,
+      "poster": "./posters/tt0031679.jpg",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "runtime": 129,
+      "fa": "آقای اسمیت به واشنگتن میرود",
+      "summary": "مردی ساده‌دل به سنای آمریکا راه پیدا می‌کند؛ برنامه‌هایش خیلی زود با فساد سیاسی برخورد می‌کند، اما حاضر به عقب‌نشینی نیست.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q866120"
+      }
+    },
+    {
+      "id": "tt26548265",
+      "type": "movie",
+      "rank": 222,
       "title": "Maharaja",
       "year": 2024,
       "rating": 8.3,
@@ -4768,27 +4789,6 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt26548265/"
-      }
-    },
-    {
-      "id": "tt0031679",
-      "type": "movie",
-      "rank": 222,
-      "title": "Mr. Smith Goes to Washington",
-      "year": 1939,
-      "rating": 8.1,
-      "poster": "./posters/tt0031679.jpg",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "runtime": 129,
-      "fa": "آقای اسمیت به واشنگتن میرود",
-      "summary": "مردی ساده‌دل به سنای آمریکا راه پیدا می‌کند؛ برنامه‌هایش خیلی زود با فساد سیاسی برخورد می‌کند، اما حاضر به عقب‌نشینی نیست.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q866120"
       }
     },
     {
@@ -4816,29 +4816,9 @@
       }
     },
     {
-      "id": "tt0046438",
-      "type": "movie",
-      "rank": 224,
-      "title": "Tokyo Story",
-      "year": 1953,
-      "rating": 8.1,
-      "poster": "./posters/tt0046438.jpg",
-      "genres": [
-        "Drama"
-      ],
-      "runtime": 137,
-      "fa": "داستان توکیو",
-      "summary": "زوجی سالخورده برای دیدن فرزندان و نوه‌هایشان به توکیو می‌روند، اما فرزندانشان وقت چندانی برای آن‌ها ندارند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q26060"
-      }
-    },
-    {
       "id": "tt15097216",
       "type": "movie",
-      "rank": 225,
+      "rank": 224,
       "title": "Jai Bhim",
       "year": 2021,
       "rating": 8.6,
@@ -4854,6 +4834,26 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt15097216/"
+      }
+    },
+    {
+      "id": "tt0046438",
+      "type": "movie",
+      "rank": 225,
+      "title": "Tokyo Story",
+      "year": 1953,
+      "rating": 8.1,
+      "poster": "./posters/tt0046438.jpg",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": 137,
+      "fa": "داستان توکیو",
+      "summary": "زوجی سالخورده برای دیدن فرزندان و نوه‌هایشان به توکیو می‌روند، اما فرزندانشان وقت چندانی برای آن‌ها ندارند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q26060"
       }
     },
     {
@@ -5142,9 +5142,30 @@
       }
     },
     {
-      "id": "tt0395169",
+      "id": "tt3170832",
       "type": "movie",
       "rank": 239,
+      "title": "Room",
+      "year": 2015,
+      "rating": 8.1,
+      "poster": "./posters/tt3170832.jpg",
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "runtime": 118,
+      "fa": "اتاق (فیلم ۲۰۱۵)",
+      "summary": "زنی که هفت سال در فضایی بسته اسیر بوده، همراه پسر خردسالش آزاد می‌شود و کودک برای نخستین بار دنیای بیرون را تجربه می‌کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q18703032"
+      }
+    },
+    {
+      "id": "tt0395169",
+      "type": "movie",
+      "rank": 240,
       "title": "Hotel Rwanda",
       "year": 2004,
       "rating": 8.1,
@@ -5162,27 +5183,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q223884"
-      }
-    },
-    {
-      "id": "tt3170832",
-      "type": "movie",
-      "rank": 240,
-      "title": "Room",
-      "year": 2015,
-      "rating": 8.1,
-      "poster": "./posters/tt3170832.jpg",
-      "genres": [
-        "Drama",
-        "Thriller"
-      ],
-      "runtime": 118,
-      "fa": "اتاق (فیلم ۲۰۱۵)",
-      "summary": "زنی که هفت سال در فضایی بسته اسیر بوده، همراه پسر خردسالش آزاد می‌شود و کودک برای نخستین بار دنیای بیرون را تجربه می‌کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q18703032"
       }
     },
     {
@@ -5315,9 +5315,29 @@
       }
     },
     {
-      "id": "tt4430212",
+      "id": "tt0476735",
       "type": "movie",
       "rank": 247,
+      "title": "My Father and My Son",
+      "year": 2005,
+      "rating": 8.2,
+      "poster": "./posters/tt0476735.jpg",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": 112,
+      "fa": "پدرم و پسرم",
+      "summary": "خانوادهٔ یک روزنامه‌نگار چپ‌گرا، پس از کودتای نظامی در ترکیهٔ دههٔ ۱۹۸۰، از هم می‌پاشد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q797577"
+      }
+    },
+    {
+      "id": "tt4430212",
+      "type": "movie",
+      "rank": 248,
       "title": "Drishyam",
       "year": 2015,
       "rating": 8.2,
@@ -5338,29 +5358,30 @@
       }
     },
     {
-      "id": "tt0476735",
+      "id": "tt10431500",
       "type": "movie",
-      "rank": 248,
-      "title": "My Father and My Son",
-      "year": 2005,
+      "rank": 249,
+      "title": "Miracle in Cell No. 7",
+      "year": 2019,
       "rating": 8.2,
-      "poster": "./posters/tt0476735.jpg",
+      "poster": "./posters/tt10431500.jpg",
       "genres": [
-        "Drama"
+        "Drama",
+        "Romance"
       ],
-      "runtime": 112,
-      "fa": "پدرم و پسرم",
-      "summary": "خانوادهٔ یک روزنامه‌نگار چپ‌گرا، پس از کودتای نظامی در ترکیهٔ دههٔ ۱۹۸۰، از هم می‌پاشد.",
+      "runtime": 132,
+      "fa": "معجزه در سلول شماره ۷",
+      "summary": "پدری با ناتوانی ذهنی به‌اشتباه به قتل متهم و زندانی می‌شود. پیوند عمیق او با دختر کوچکش، زندگی هم‌بندی‌ها را تحت تأثیر قرار می‌دهد و امید به اثبات بی‌گناهی‌اش را زنده نگه می‌دارد.",
       "summaryLanguage": "fa",
       "localization": {
         "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q797577"
+        "faUrl": "https://www.wikidata.org/entity/Q73804850"
       }
     },
     {
       "id": "tt0242519",
       "type": "movie",
-      "rank": 249,
+      "rank": 250,
       "title": "Hera Pheri",
       "year": 2000,
       "rating": 8.2,
@@ -5380,28 +5401,6 @@
         "faUrl": "https://www.wikidata.org/entity/Q5732486",
         "summarySource": "wikipedia-fa",
         "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%DA%A9%D9%84%DA%A9+%28%D9%81%DB%8C%D9%84%D9%85+%DB%B2%DB%B0%DB%B0%DB%B0%29&oldid=44720071"
-      }
-    },
-    {
-      "id": "tt0019254",
-      "type": "movie",
-      "rank": 250,
-      "title": "The Passion of Joan of Arc",
-      "year": 1928,
-      "rating": 8.1,
-      "poster": "./posters/tt0019254.jpg",
-      "genres": [
-        "Biography",
-        "Drama",
-        "History"
-      ],
-      "runtime": 114,
-      "fa": "مصائب ژاندارک",
-      "summary": "ژاندارک در سال ۱۴۳۱ در دادگاهی مذهبی محاکمه می‌شود. قاضی‌ها از او می‌خواهند حرفش را دربارهٔ دریافت پیام‌های الهی پس بگیرد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q51520"
       }
     },
     {
@@ -6613,9 +6612,30 @@
       }
     },
     {
-      "id": "tt7920978",
+      "id": "tt5622316",
       "type": "tv",
       "rank": 57,
+      "title": "The Chosen",
+      "year": 2017,
+      "rating": 9.1,
+      "poster": "https://m.media-amazon.com/images/M/MV5BN2I3NjBhYzAtY2RkMC00ZmYwLTkzNTctYzMwODI3YzY0NDJiXkEyXkFqcGc@._V1_.jpg",
+      "genres": [
+        "Biography",
+        "Drama",
+        "History"
+      ],
+      "runtime": 60,
+      "fa": "برگزیدگان",
+      "summary": "زندگی عیسی مسیح از نگاه کسانی دنبال می‌شود که با او آشنا می‌شوند و همراهش می‌مانند؛ در سرزمینی که زیر سلطهٔ امپراتوری روم است.",
+      "summaryLanguage": "fa",
+      "aliases": [
+        "برگزیده"
+      ]
+    },
+    {
+      "id": "tt7920978",
+      "type": "tv",
+      "rank": 58,
       "title": "Persona",
       "year": 2018,
       "rating": 8.9,
@@ -6634,27 +6654,6 @@
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q52152174"
       }
-    },
-    {
-      "id": "tt5622316",
-      "type": "tv",
-      "rank": 58,
-      "title": "The Chosen",
-      "year": 2017,
-      "rating": 9.1,
-      "poster": "https://m.media-amazon.com/images/M/MV5BN2I3NjBhYzAtY2RkMC00ZmYwLTkzNTctYzMwODI3YzY0NDJiXkEyXkFqcGc@._V1_.jpg",
-      "genres": [
-        "Biography",
-        "Drama",
-        "History"
-      ],
-      "runtime": 60,
-      "fa": "برگزیدگان",
-      "summary": "زندگی عیسی مسیح از نگاه کسانی دنبال می‌شود که با او آشنا می‌شوند و همراهش می‌مانند؛ در سرزمینی که زیر سلطهٔ امپراتوری روم است.",
-      "summaryLanguage": "fa",
-      "aliases": [
-        "برگزیده"
-      ]
     },
     {
       "id": "tt0108778",
@@ -7665,28 +7664,26 @@
       }
     },
     {
-      "id": "tt38268282",
+      "id": "tt0092455",
       "type": "tv",
       "rank": 104,
-      "title": "Steel Ball Run: JoJo's Bizarre Adventure",
-      "year": 2026,
-      "rating": 9.3,
-      "poster": "./posters/tt38268282.jpg",
+      "title": "Star Trek: The Next Generation",
+      "year": 1987,
+      "rating": 8.7,
+      "poster": "./posters/tt0092455.jpg",
       "genres": [
-        "Animation",
         "Action",
         "Adventure",
-        "Comedy",
         "Drama",
-        "Fantasy"
+        "Sci-Fi"
       ],
-      "runtime": null,
-      "fa": "دویدن با توپ فولادی: ماجراجویی عجیب جوجو",
-      "summary": "در آمریکای سال ۱۸۹۰، جانی جوستار، سوارکار سابقی که توان راه‌رفتن را از دست داده، با جیرو زپلی همراه می‌شود و در مسابقه‌ای خطرناک و رازآلود برای عبور از قاره شرکت می‌کند.",
+      "runtime": 45,
+      "fa": "پیشتازان فضا: نسل بعدی",
+      "summary": "نزدیک به صد سال پس از مأموریت کاپیتان کرک، نسل تازه‌ای از افسران ناوگان ستاره‌ای با سفینهٔ انترپرایز به جست‌وجوی ناشناخته‌ها می‌روند.",
       "summaryLanguage": "fa",
       "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt38268282/"
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q16290"
       }
     },
     {
@@ -7713,32 +7710,9 @@
       }
     },
     {
-      "id": "tt0092455",
-      "type": "tv",
-      "rank": 106,
-      "title": "Star Trek: The Next Generation",
-      "year": 1987,
-      "rating": 8.7,
-      "poster": "./posters/tt0092455.jpg",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Drama",
-        "Sci-Fi"
-      ],
-      "runtime": 45,
-      "fa": "پیشتازان فضا: نسل بعدی",
-      "summary": "نزدیک به صد سال پس از مأموریت کاپیتان کرک، نسل تازه‌ای از افسران ناوگان ستاره‌ای با سفینهٔ انترپرایز به جست‌وجوی ناشناخته‌ها می‌روند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q16290"
-      }
-    },
-    {
       "id": "tt5687612",
       "type": "tv",
-      "rank": 107,
+      "rank": 106,
       "title": "Fleabag",
       "year": 2016,
       "rating": 8.7,
@@ -7754,6 +7728,31 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q16868648"
+      }
+    },
+    {
+      "id": "tt38268282",
+      "type": "tv",
+      "rank": 107,
+      "title": "Steel Ball Run: JoJo's Bizarre Adventure",
+      "year": 2026,
+      "rating": 9.2,
+      "poster": "./posters/tt38268282.jpg",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Drama",
+        "Fantasy"
+      ],
+      "runtime": null,
+      "fa": "دویدن با توپ فولادی: ماجراجویی عجیب جوجو",
+      "summary": "در آمریکای سال ۱۸۹۰، جانی جوستار، سوارکار سابقی که توان راه‌رفتن را از دست داده، با جیرو زپلی همراه می‌شود و در مسابقه‌ای خطرناک و رازآلود برای عبور از قاره شرکت می‌کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt38268282/"
       }
     },
     {
@@ -8585,9 +8584,30 @@
       }
     },
     {
-      "id": "tt4288182",
+      "id": "tt0096657",
       "type": "tv",
       "rank": 146,
+      "title": "Mr. Bean",
+      "year": 1990,
+      "rating": 8.6,
+      "poster": "./posters/tt0096657.jpg",
+      "genres": [
+        "Comedy",
+        "Family"
+      ],
+      "runtime": 25,
+      "fa": "مستر بین",
+      "summary": "مستر بین برای انجام ساده‌ترین کارهای روزمره به دردسر می‌افتد و با راه‌حل‌های عجیبش، معمولاً دردسر بزرگ‌تری درست می‌کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q484020"
+      }
+    },
+    {
+      "id": "tt4288182",
+      "type": "tv",
+      "rank": 147,
       "title": "Atlanta",
       "year": 2016,
       "rating": 8.6,
@@ -8604,27 +8624,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q23016639"
-      }
-    },
-    {
-      "id": "tt0096657",
-      "type": "tv",
-      "rank": 147,
-      "title": "Mr. Bean",
-      "year": 1990,
-      "rating": 8.6,
-      "poster": "./posters/tt0096657.jpg",
-      "genres": [
-        "Comedy",
-        "Family"
-      ],
-      "runtime": 25,
-      "fa": "مستر بین",
-      "summary": "مستر بین برای انجام ساده‌ترین کارهای روزمره به دردسر می‌افتد و با راه‌حل‌های عجیبش، معمولاً دردسر بزرگ‌تری درست می‌کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q484020"
       }
     },
     {
@@ -9073,7 +9072,7 @@
       "rank": 168,
       "title": "The Return of Sherlock Holmes",
       "year": 1986,
-      "rating": 8.7,
+      "rating": 8.6,
       "poster": "./posters/tt0090509.jpg",
       "genres": [
         "Crime",
@@ -9392,30 +9391,9 @@
       }
     },
     {
-      "id": "tt0094517",
-      "type": "tv",
-      "rank": 183,
-      "title": "Mystery Science Theater 3000",
-      "year": 1988,
-      "rating": 8.6,
-      "poster": "./posters/tt0094517.jpg",
-      "genres": [
-        "Comedy",
-        "Sci-Fi"
-      ],
-      "runtime": 90,
-      "fa": "تئاتر علوم اسرارآمیز ۳۰۰۰",
-      "summary": "مردی در یک ایستگاه فضایی اسیر شده و مجبور است فیلم‌های ضعیف تماشا کند. او و دوستان رباتش با شوخی‌کردن دربارهٔ فیلم‌ها، این وضعیت را تحمل می‌کنند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt0094517/"
-      }
-    },
-    {
       "id": "tt10802170",
       "type": "tv",
-      "rank": 184,
+      "rank": 183,
       "title": "The Rehearsal",
       "year": 2022,
       "rating": 8.5,
@@ -9431,6 +9409,27 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q112915576"
+      }
+    },
+    {
+      "id": "tt0094517",
+      "type": "tv",
+      "rank": 184,
+      "title": "Mystery Science Theater 3000",
+      "year": 1988,
+      "rating": 8.6,
+      "poster": "./posters/tt0094517.jpg",
+      "genres": [
+        "Comedy",
+        "Sci-Fi"
+      ],
+      "runtime": 90,
+      "fa": "تئاتر علوم اسرارآمیز ۳۰۰۰",
+      "summary": "مردی در یک ایستگاه فضایی اسیر شده و مجبور است فیلم‌های ضعیف تماشا کند. او و دوستان رباتش با شوخی‌کردن دربارهٔ فیلم‌ها، این وضعیت را تحمل می‌کنند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt0094517/"
       }
     },
     {
@@ -9903,31 +9902,9 @@
       }
     },
     {
-      "id": "tt0863046",
-      "type": "tv",
-      "rank": 205,
-      "title": "Flight of the Conchords",
-      "year": 2007,
-      "rating": 8.5,
-      "poster": "./posters/tt0863046.jpg",
-      "genres": [
-        "Comedy",
-        "Music",
-        "Musical"
-      ],
-      "runtime": 30,
-      "fa": "پرواز کنکوردها",
-      "summary": "برت و جِمین، اعضای گروه فولک‌راک فلایت آو د کانکوردز از نیوزیلند، در نیویورک به دنبال شهرت هستند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt0863046/"
-      }
-    },
-    {
       "id": "tt6108262",
       "type": "tv",
-      "rank": 206,
+      "rank": 205,
       "title": "Black Sun",
       "year": 2017,
       "rating": 8.8,
@@ -9944,6 +9921,28 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt6108262/"
+      }
+    },
+    {
+      "id": "tt0863046",
+      "type": "tv",
+      "rank": 206,
+      "title": "Flight of the Conchords",
+      "year": 2007,
+      "rating": 8.5,
+      "poster": "./posters/tt0863046.jpg",
+      "genres": [
+        "Comedy",
+        "Music",
+        "Musical"
+      ],
+      "runtime": 30,
+      "fa": "پرواز کنکوردها",
+      "summary": "برت و جِمین، اعضای گروه فولک‌راک فلایت آو د کانکوردز از نیوزیلند، در نیویورک به دنبال شهرت هستند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt0863046/"
       }
     },
     {
@@ -10192,33 +10191,9 @@
       }
     },
     {
-      "id": "tt20859920",
-      "type": "tv",
-      "rank": 218,
-      "title": "Alchemy of Souls",
-      "year": 2022,
-      "rating": 8.7,
-      "poster": "./posters/tt20859920.jpg",
-      "genres": [
-        "Action",
-        "Drama",
-        "Fantasy",
-        "Romance",
-        "Thriller"
-      ],
-      "runtime": 80,
-      "fa": "کیمیای روح",
-      "summary": "در سرزمین خیالی دِهو، جادویی ممنوعه امکان جابه‌جایی روح‌ها میان بدن‌ها را فراهم می‌کند؛ سرنوشت چند جادوگر جوان در میان عشق، آموزش و خطرهای این قدرت به هم گره می‌خورد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q110890248"
-      }
-    },
-    {
       "id": "tt12343534",
       "type": "tv",
-      "rank": 219,
+      "rank": 218,
       "title": "Jujutsu Kaisen",
       "year": 2020,
       "rating": 8.5,
@@ -10237,6 +10212,30 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt12343534/"
+      }
+    },
+    {
+      "id": "tt20859920",
+      "type": "tv",
+      "rank": 219,
+      "title": "Alchemy of Souls",
+      "year": 2022,
+      "rating": 8.7,
+      "poster": "./posters/tt20859920.jpg",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Romance",
+        "Thriller"
+      ],
+      "runtime": 80,
+      "fa": "کیمیای روح",
+      "summary": "در سرزمین خیالی دِهو، جادویی ممنوعه امکان جابه‌جایی روح‌ها میان بدن‌ها را فراهم می‌کند؛ سرنوشت چند جادوگر جوان در میان عشق، آموزش و خطرهای این قدرت به هم گره می‌خورد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q110890248"
       }
     },
     {
@@ -10754,9 +10753,29 @@
       }
     },
     {
-      "id": "tt2359704",
+      "id": "tt0118273",
       "type": "tv",
       "rank": 244,
+      "title": "Brass Eye",
+      "year": 1997,
+      "rating": 8.6,
+      "poster": "./posters/tt0118273.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 25,
+      "fa": "برنج",
+      "summary": "برنامه‌ای طنز که با تقلید از گزارش‌های جدی تلویزیونی، شیوهٔ پوشش مسائل روز و رفتار چهره‌های مشهور را دست می‌اندازد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt0118273/"
+      }
+    },
+    {
+      "id": "tt2359704",
+      "type": "tv",
+      "rank": 245,
       "title": "JoJo's Bizarre Adventure",
       "year": 2012,
       "rating": 8.6,
@@ -10777,26 +10796,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q28930028"
-      }
-    },
-    {
-      "id": "tt0118273",
-      "type": "tv",
-      "rank": 245,
-      "title": "Brass Eye",
-      "year": 1997,
-      "rating": 8.6,
-      "poster": "./posters/tt0118273.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 25,
-      "fa": "برنج",
-      "summary": "برنامه‌ای طنز که با تقلید از گزارش‌های جدی تلویزیونی، شیوهٔ پوشش مسائل روز و رفتار چهره‌های مشهور را دست می‌اندازد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt0118273/"
       }
     },
     {
@@ -10823,9 +10822,31 @@
       }
     },
     {
-      "id": "tt0310455",
+      "id": "tt3230854",
       "type": "tv",
       "rank": 247,
+      "title": "The Expanse",
+      "year": 2015,
+      "rating": 8.5,
+      "poster": "./posters/tt3230854.jpg",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "runtime": 60,
+      "fa": "گستره",
+      "summary": "در آینده، انسان‌ها در زمین، مریخ و کمربند سیارکی زندگی می‌کنند. ناپدیدشدن یک زن، یک کارآگاه، خدمهٔ سفینه‌ای و یک سیاست‌مدار را وارد توطئه‌ای مشترک می‌کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q18389644"
+      }
+    },
+    {
+      "id": "tt0310455",
+      "type": "tv",
+      "rank": 248,
       "title": "Foyle's War",
       "year": 2002,
       "rating": 8.6,
@@ -10850,7 +10871,7 @@
     {
       "id": "tt3212600",
       "type": "tv",
-      "rank": 248,
+      "rank": 249,
       "title": "Mahabharat",
       "year": 2013,
       "rating": 8.7,
@@ -10872,54 +10893,24 @@
       }
     },
     {
-      "id": "tt3230854",
-      "type": "tv",
-      "rank": 249,
-      "title": "The Expanse",
-      "year": 2015,
-      "rating": 8.5,
-      "poster": "./posters/tt3230854.jpg",
-      "genres": [
-        "Drama",
-        "Mystery",
-        "Sci-Fi"
-      ],
-      "runtime": 60,
-      "fa": "گستره",
-      "summary": "در آینده، انسان‌ها در زمین، مریخ و کمربند سیارکی زندگی می‌کنند. ناپدیدشدن یک زن، یک کارآگاه، خدمهٔ سفینه‌ای و یک سیاست‌مدار را وارد توطئه‌ای مشترک می‌کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q18389644"
-      }
-    },
-    {
-      "id": "tt6385540",
+      "id": "tt2575988",
       "type": "tv",
       "rank": 250,
-      "title": "Hilda",
-      "year": 2018,
-      "rating": 8.6,
-      "poster": "https://m.media-amazon.com/images/M/MV5BYmI2ZGE3ODQtYzk1ZC00ZDY3LWI3YzItNjhiOGE2OTM3NjVhXkEyXkFqcGc@._V1_.jpg",
+      "title": "Silicon Valley",
+      "year": 2014,
+      "rating": 8.5,
+      "poster": "https://m.media-amazon.com/images/M/MV5BMjhhYmZjZjgtOTc3Mi00ZmY3LWI3MTUtYzcyOGMxYWFmN2YyXkEyXkFqcGc@._V1_.jpg",
       "genres": [
-        "Animation",
-        "Adventure",
-        "Drama",
-        "Family",
-        "Fantasy",
-        "Horror",
-        "Mystery"
+        "Comedy"
       ],
-      "runtime": 24,
-      "fa": "هیلدا (مجموعه تلویزیونی)",
-      "summary": "هیلدا (به انگلیسی: Hilda) یک مجموعه تلویزیونی کمدی-درام فانتزی شهری متحرک انگلیسی-کانادایی-آمریکایی است که بر اساس مجموعه رمان های گرافیکی به همین نام ساخته لوک پیرسون ساخته شده است. این مجموعه که توسط Silvergate Media و Mercury Filmworks تولید شده است، ماجراهای هیلدا بی باک، دختری جوان مو آبی را دنبال می کند که همراه با گوزن خود ، به شهر ترولبرگ نقل مکان می کند ، جایی که حتی با خطرناک ترین هیولاها دوست می شود.",
+      "runtime": 30,
+      "fa": "سیلیکون ولی",
+      "summary": "ریچارد، برنامه‌نویسی در سیلیکون ولی، می‌خواهد شرکت خودش را راه بیندازد. او و دوستانش خیلی زود می‌فهمند ادارهٔ یک شرکت فقط به خوب کدزدن بستگی ندارد.",
       "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q48813549",
-        "summarySource": "wikipedia-fa",
-        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%87%DB%8C%D9%84%D8%AF%D8%A7+%28%D9%85%D8%AC%D9%85%D9%88%D8%B9%D9%87+%D8%AA%D9%84%D9%88%DB%8C%D8%B2%DB%8C%D9%88%D9%86%DB%8C%29&oldid=45155929"
-      }
+      "aliases": [
+        "دره سیلیکون",
+        "درهٔ سیلیکون"
+      ]
     }
   ],
   "archive": [
@@ -11227,41 +11218,50 @@
       "summarySource": "https://v3-cinemeta.strem.io/meta/series/tt0088727.json"
     },
     {
-      "id": "tt10431500",
+      "id": "tt0019254",
       "type": "movie",
       "rank": null,
-      "title": "Miracle in Cell No. 7",
-      "year": 2019,
-      "rating": 8.2,
-      "poster": "./posters/tt10431500.jpg",
+      "title": "The Passion of Joan of Arc",
+      "year": 1928,
+      "rating": 8.1,
+      "poster": "./posters/tt0019254.jpg",
       "genres": [
-        "Drama"
+        "Biography",
+        "Drama",
+        "History"
       ],
-      "runtime": 132,
+      "runtime": 114,
       "fa": "",
-      "summary": "پدری با ناتوانی ذهنی به‌اشتباه به قتل متهم و زندانی می‌شود. پیوند عمیق او با دختر کوچکش، زندگی هم‌بندی‌ها را تحت تأثیر قرار می‌دهد و امید به اثبات بی‌گناهی‌اش را زنده نگه می‌دارد.",
-      "summaryLanguage": "fa",
-      "summarySource": "https://v3-cinemeta.strem.io/meta/movie/tt10431500.json"
+      "summary": "ژاندارک در سال ۱۴۳۱ در دادگاهی مذهبی محاکمه می‌شود. قاضی‌ها از او می‌خواهند حرفش را دربارهٔ دریافت پیام‌های الهی پس بگیرد.",
+      "summaryLanguage": "fa"
     },
     {
-      "id": "tt2575988",
+      "id": "tt6385540",
       "type": "tv",
       "rank": null,
-      "title": "Silicon Valley",
-      "year": 2014,
-      "rating": 8.5,
-      "poster": "https://m.media-amazon.com/images/M/MV5BMjhhYmZjZjgtOTc3Mi00ZmY3LWI3MTUtYzcyOGMxYWFmN2YyXkEyXkFqcGc@._V1_.jpg",
+      "title": "Hilda",
+      "year": 2018,
+      "rating": 8.6,
+      "poster": "https://m.media-amazon.com/images/M/MV5BYmI2ZGE3ODQtYzk1ZC00ZDY3LWI3YzItNjhiOGE2OTM3NjVhXkEyXkFqcGc@._V1_.jpg",
       "genres": [
-        "Comedy"
+        "Animation",
+        "Adventure",
+        "Drama",
+        "Family",
+        "Fantasy",
+        "Horror",
+        "Mystery"
       ],
-      "runtime": 30,
-      "fa": "سیلیکون ولی",
-      "summary": "ریچارد، برنامه‌نویسی در سیلیکون ولی، می‌خواهد شرکت خودش را راه بیندازد. او و دوستانش خیلی زود می‌فهمند ادارهٔ یک شرکت فقط به خوب کدزدن بستگی ندارد.",
+      "runtime": 24,
+      "fa": "هیلدا (مجموعه تلویزیونی)",
+      "summary": "هیلدا (به انگلیسی: Hilda) یک مجموعه تلویزیونی کمدی-درام فانتزی شهری متحرک انگلیسی-کانادایی-آمریکایی است که بر اساس مجموعه رمان های گرافیکی به همین نام ساخته لوک پیرسون ساخته شده است. این مجموعه که توسط Silvergate Media و Mercury Filmworks تولید شده است، ماجراهای هیلدا بی باک، دختری جوان مو آبی را دنبال می کند که همراه با گوزن خود ، به شهر ترولبرگ نقل مکان می کند ، جایی که حتی با خطرناک ترین هیولاها دوست می شود.",
       "summaryLanguage": "fa",
-      "aliases": [
-        "دره سیلیکون",
-        "درهٔ سیلیکون"
-      ]
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q48813549",
+        "summarySource": "wikipedia-fa",
+        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%87%DB%8C%D9%84%D8%AF%D8%A7+%28%D9%85%D8%AC%D9%85%D9%88%D8%B9%D9%87+%D8%AA%D9%84%D9%88%DB%8C%D8%B2%DB%8C%D9%88%D9%86%DB%8C%29&oldid=45155929"
+      }
     }
   ]
 }
