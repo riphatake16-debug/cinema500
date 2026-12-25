@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": "cb376feb76c7eefbfa0c63adf1af2761aae0024212cad6f00d66de39141e3f70",
+  "version": "dcf528d036f553694fa93d8cd8980be0fbb7ccde0982f6788a6c552523578238",
   "status": "ok",
-  "retrievedAt": "2026-12-24T06:21:14+00:00",
-  "checkedAt": "2026-12-24T06:21:14+00:00",
+  "retrievedAt": "2026-12-25T01:26:10+00:00",
+  "checkedAt": "2026-12-25T01:26:10+00:00",
   "refreshMinutes": 60,
   "source": {
     "provider": "imdb-public-chart-cache",
@@ -2602,33 +2602,9 @@
       }
     },
     {
-      "id": "tt2056785",
-      "type": "movie",
-      "rank": 124,
-      "title": "Wildwood",
-      "year": 2026,
-      "rating": 8.4,
-      "poster": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_.jpg",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Fantasy"
-      ],
-      "runtime": 130,
-      "fa": "وایلدوود (فیلم)",
-      "summary": "وایلدوود (به انگلیسی: Wildwood) یک فیلم پویانمایی استاپ‌موشن آمریکایی محصول ۲۰۲۶ در ژانر فانتزی تاریک حماسی به کارگردانی تراویس نایت و نویسندگی کریس باتلر است که بر اساس رمانی به همین نام اثر کالین ملوی و کارسون الیس ساخته شده است. این انیمیشن توسط لایکا تولید شده که ششمین پویانمایی استاپ‌موشن خود را می‌سازد. در این فیلم کری مولیگان، پیتون الیزابت لی، جیکوب ترمبلی، ریچارد ئی. گرانت، آکوافینا، آماندلا استنبرگ، تام ویتس، چارلی دی، بلایث دانر، آرتور نایت، آنجلا باست و ماهرشالا علی. صداپیشگی می‌کنند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q123058740",
-        "summarySource": "wikipedia-fa",
-        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%88%D8%A7%DB%8C%D9%84%D8%AF%D9%88%D9%88%D8%AF+%28%D9%81%DB%8C%D9%84%D9%85%29&oldid=44851306"
-      }
-    },
-    {
       "id": "tt1130884",
       "type": "movie",
-      "rank": 125,
+      "rank": 124,
       "title": "Shutter Island",
       "year": 2010,
       "rating": 8.2,
@@ -2649,7 +2625,7 @@
     {
       "id": "tt0066921",
       "type": "movie",
-      "rank": 126,
+      "rank": 125,
       "title": "A Clockwork Orange",
       "year": 1971,
       "rating": 8.2,
@@ -2670,7 +2646,7 @@
     {
       "id": "tt8579674",
       "type": "movie",
-      "rank": 127,
+      "rank": 126,
       "title": "1917",
       "year": 2019,
       "rating": 8.2,
@@ -2683,6 +2659,30 @@
       "fa": "",
       "summary": "در جنگ جهانی اول، دو سرباز باید در زمانی کوتاه پیامی را به خط مقدم برسانند تا ۱۶۰۰ سرباز را از افتادن در تلهٔ دشمن نجات دهند.",
       "summaryLanguage": "fa"
+    },
+    {
+      "id": "tt2056785",
+      "type": "movie",
+      "rank": 127,
+      "title": "Wildwood",
+      "year": 2026,
+      "rating": 8.4,
+      "poster": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_.jpg",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "runtime": 130,
+      "fa": "وایلدوود (فیلم)",
+      "summary": "وایلدوود (به انگلیسی: Wildwood) یک فیلم پویانمایی استاپ‌موشن آمریکایی محصول ۲۰۲۶ در ژانر فانتزی تاریک حماسی به کارگردانی تراویس نایت و نویسندگی کریس باتلر است که بر اساس رمانی به همین نام اثر کالین ملوی و کارسون الیس ساخته شده است. این انیمیشن توسط لایکا تولید شده که ششمین پویانمایی استاپ‌موشن خود را می‌سازد. در این فیلم کری مولیگان، پیتون الیزابت لی، جیکوب ترمبلی، ریچارد ئی. گرانت، آکوافینا، آماندلا استنبرگ، تام ویتس، چارلی دی، بلایث دانر، آرتور نایت، آنجلا باست و ماهرشالا علی. صداپیشگی می‌کنند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q123058740",
+        "summarySource": "wikipedia-fa",
+        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%88%D8%A7%DB%8C%D9%84%D8%AF%D9%88%D9%88%D8%AF+%28%D9%81%DB%8C%D9%84%D9%85%29&oldid=44851306"
+      }
     },
     {
       "id": "tt0208092",
@@ -4546,31 +4546,9 @@
       }
     },
     {
-      "id": "tt0978762",
-      "type": "movie",
-      "rank": 212,
-      "title": "Mary and Max",
-      "year": 2009,
-      "rating": 8.1,
-      "poster": "./posters/tt0978762.jpg",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Drama"
-      ],
-      "runtime": 92,
-      "fa": "مری و مکس",
-      "summary": "داستان دوستی مکاتبه‌ای میان مری، دختری تنها و هشت‌ساله در حومهٔ ملبورن، و مکس، مردی ۴۴ساله در نیویورک.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q1128756"
-      }
-    },
-    {
       "id": "tt0015864",
       "type": "movie",
-      "rank": 213,
+      "rank": 212,
       "title": "The Gold Rush",
       "year": 1925,
       "rating": 8.1,
@@ -4589,6 +4567,28 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q214723"
+      }
+    },
+    {
+      "id": "tt0978762",
+      "type": "movie",
+      "rank": 213,
+      "title": "Mary and Max",
+      "year": 2009,
+      "rating": 8.1,
+      "poster": "./posters/tt0978762.jpg",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Drama"
+      ],
+      "runtime": 92,
+      "fa": "مری و مکس",
+      "summary": "داستان دوستی مکاتبه‌ای میان مری، دختری تنها و هشت‌ساله در حومهٔ ملبورن، و مکس، مردی ۴۴ساله در نیویورک.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q1128756"
       }
     },
     {
@@ -4747,30 +4747,9 @@
       }
     },
     {
-      "id": "tt0031679",
-      "type": "movie",
-      "rank": 221,
-      "title": "Mr. Smith Goes to Washington",
-      "year": 1939,
-      "rating": 8.1,
-      "poster": "./posters/tt0031679.jpg",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "runtime": 129,
-      "fa": "آقای اسمیت به واشنگتن میرود",
-      "summary": "مردی ساده‌دل به سنای آمریکا راه پیدا می‌کند؛ برنامه‌هایش خیلی زود با فساد سیاسی برخورد می‌کند، اما حاضر به عقب‌نشینی نیست.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q866120"
-      }
-    },
-    {
       "id": "tt26548265",
       "type": "movie",
-      "rank": 222,
+      "rank": 221,
       "title": "Maharaja",
       "year": 2024,
       "rating": 8.3,
@@ -4789,6 +4768,27 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt26548265/"
+      }
+    },
+    {
+      "id": "tt0031679",
+      "type": "movie",
+      "rank": 222,
+      "title": "Mr. Smith Goes to Washington",
+      "year": 1939,
+      "rating": 8.1,
+      "poster": "./posters/tt0031679.jpg",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "runtime": 129,
+      "fa": "آقای اسمیت به واشنگتن میرود",
+      "summary": "مردی ساده‌دل به سنای آمریکا راه پیدا می‌کند؛ برنامه‌هایش خیلی زود با فساد سیاسی برخورد می‌کند، اما حاضر به عقب‌نشینی نیست.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q866120"
       }
     },
     {
@@ -4816,9 +4816,29 @@
       }
     },
     {
-      "id": "tt15097216",
+      "id": "tt0046438",
       "type": "movie",
       "rank": 224,
+      "title": "Tokyo Story",
+      "year": 1953,
+      "rating": 8.1,
+      "poster": "./posters/tt0046438.jpg",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": 137,
+      "fa": "داستان توکیو",
+      "summary": "زوجی سالخورده برای دیدن فرزندان و نوه‌هایشان به توکیو می‌روند، اما فرزندانشان وقت چندانی برای آن‌ها ندارند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q26060"
+      }
+    },
+    {
+      "id": "tt15097216",
+      "type": "movie",
+      "rank": 225,
       "title": "Jai Bhim",
       "year": 2021,
       "rating": 8.6,
@@ -4834,26 +4854,6 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt15097216/"
-      }
-    },
-    {
-      "id": "tt0046438",
-      "type": "movie",
-      "rank": 225,
-      "title": "Tokyo Story",
-      "year": 1953,
-      "rating": 8.1,
-      "poster": "./posters/tt0046438.jpg",
-      "genres": [
-        "Drama"
-      ],
-      "runtime": 137,
-      "fa": "داستان توکیو",
-      "summary": "زوجی سالخورده برای دیدن فرزندان و نوه‌هایشان به توکیو می‌روند، اما فرزندانشان وقت چندانی برای آن‌ها ندارند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q26060"
       }
     },
     {
@@ -5142,30 +5142,9 @@
       }
     },
     {
-      "id": "tt3170832",
-      "type": "movie",
-      "rank": 239,
-      "title": "Room",
-      "year": 2015,
-      "rating": 8.1,
-      "poster": "./posters/tt3170832.jpg",
-      "genres": [
-        "Drama",
-        "Thriller"
-      ],
-      "runtime": 118,
-      "fa": "اتاق (فیلم ۲۰۱۵)",
-      "summary": "زنی که هفت سال در فضایی بسته اسیر بوده، همراه پسر خردسالش آزاد می‌شود و کودک برای نخستین بار دنیای بیرون را تجربه می‌کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q18703032"
-      }
-    },
-    {
       "id": "tt0395169",
       "type": "movie",
-      "rank": 240,
+      "rank": 239,
       "title": "Hotel Rwanda",
       "year": 2004,
       "rating": 8.1,
@@ -5183,6 +5162,27 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q223884"
+      }
+    },
+    {
+      "id": "tt3170832",
+      "type": "movie",
+      "rank": 240,
+      "title": "Room",
+      "year": 2015,
+      "rating": 8.1,
+      "poster": "./posters/tt3170832.jpg",
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "runtime": 118,
+      "fa": "اتاق (فیلم ۲۰۱۵)",
+      "summary": "زنی که هفت سال در فضایی بسته اسیر بوده، همراه پسر خردسالش آزاد می‌شود و کودک برای نخستین بار دنیای بیرون را تجربه می‌کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q18703032"
       }
     },
     {
@@ -5358,30 +5358,9 @@
       }
     },
     {
-      "id": "tt10431500",
-      "type": "movie",
-      "rank": 249,
-      "title": "Miracle in Cell No. 7",
-      "year": 2019,
-      "rating": 8.2,
-      "poster": "./posters/tt10431500.jpg",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "runtime": 132,
-      "fa": "معجزه در سلول شماره ۷",
-      "summary": "پدری با ناتوانی ذهنی به‌اشتباه به قتل متهم و زندانی می‌شود. پیوند عمیق او با دختر کوچکش، زندگی هم‌بندی‌ها را تحت تأثیر قرار می‌دهد و امید به اثبات بی‌گناهی‌اش را زنده نگه می‌دارد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q73804850"
-      }
-    },
-    {
       "id": "tt0242519",
       "type": "movie",
-      "rank": 250,
+      "rank": 249,
       "title": "Hera Pheri",
       "year": 2000,
       "rating": 8.2,
@@ -5401,6 +5380,30 @@
         "faUrl": "https://www.wikidata.org/entity/Q5732486",
         "summarySource": "wikipedia-fa",
         "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%DA%A9%D9%84%DA%A9+%28%D9%81%DB%8C%D9%84%D9%85+%DB%B2%DB%B0%DB%B0%DB%B0%29&oldid=44720071"
+      }
+    },
+    {
+      "id": "tt1954470",
+      "type": "movie",
+      "rank": 250,
+      "title": "Gangs of Wasseypur",
+      "year": 2012,
+      "rating": 8.2,
+      "poster": "./posters/tt1954470.jpg",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "runtime": 321,
+      "fa": "گنگ‌های پلیس، که توسط خبرچینان بی‌شمار هدایت می‌شدند،.",
+      "summary": "درگیری سلطان و شاهد خان به اخراج خان از واسپور می‌انجامد و دشمنی خونینی را شعله‌ور می‌کند که سه نسل ادامه می‌یابد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt1954470/"
       }
     },
     {
@@ -7070,9 +7073,30 @@
       }
     },
     {
-      "id": "tt5182866",
+      "id": "tt0193676",
       "type": "tv",
       "rank": 78,
+      "title": "Freaks and Geeks",
+      "year": 1999,
+      "rating": 8.7,
+      "poster": "./posters/tt0193676.jpg",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "runtime": 45,
+      "fa": "فریکها و گیکها",
+      "summary": "دختری دبیرستانی و درس‌خوان با گروهی از نوجوانان سرکش معاشرت می‌کند؛ هم‌زمان برادر کوچک‌ترش سال نخست دبیرستان را پشت سر می‌گذارد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q500769"
+      }
+    },
+    {
+      "id": "tt5182866",
+      "type": "tv",
+      "rank": 79,
       "title": "Reply 1988",
       "year": 2015,
       "rating": 9,
@@ -7090,27 +7114,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q19657395"
-      }
-    },
-    {
-      "id": "tt0193676",
-      "type": "tv",
-      "rank": 79,
-      "title": "Freaks and Geeks",
-      "year": 1999,
-      "rating": 8.7,
-      "poster": "./posters/tt0193676.jpg",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "runtime": 45,
-      "fa": "فریکها و گیکها",
-      "summary": "دختری دبیرستانی و درس‌خوان با گروهی از نوجوانان سرکش معاشرت می‌کند؛ هم‌زمان برادر کوچک‌ترش سال نخست دبیرستان را پشت سر می‌گذارد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q500769"
       }
     },
     {
@@ -7932,34 +7935,9 @@
       }
     },
     {
-      "id": "tt0268093",
-      "type": "tv",
-      "rank": 116,
-      "title": "Ramayan",
-      "year": 1987,
-      "rating": 9,
-      "poster": "./posters/tt0268093.jpg",
-      "genres": [
-        "Adventure",
-        "Drama",
-        "Family",
-        "Fantasy",
-        "Musical",
-        "War"
-      ],
-      "runtime": 30,
-      "fa": "رامایان",
-      "summary": "شاهزاده رام به خواست نامادری‌اش از آیودهیا تبعید می‌شود و برادر وفادارش لاکشمانا و همسرش سیتا، او را در سفر به جنگل همراهی می‌کنند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt0268093/"
-      }
-    },
-    {
       "id": "tt0412142",
       "type": "tv",
-      "rank": 117,
+      "rank": 116,
       "title": "House",
       "year": 2004,
       "rating": 8.7,
@@ -7979,7 +7957,7 @@
     {
       "id": "tt0994314",
       "type": "tv",
-      "rank": 118,
+      "rank": 117,
       "title": "Code Geass: Lelouch of the Rebellion",
       "year": 2006,
       "rating": 8.7,
@@ -8004,7 +7982,7 @@
     {
       "id": "tt0481256",
       "type": "tv",
-      "rank": 119,
+      "rank": 118,
       "title": "Fighting Spirit",
       "year": 2000,
       "rating": 8.8,
@@ -8022,6 +8000,31 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt0481256/"
+      }
+    },
+    {
+      "id": "tt0268093",
+      "type": "tv",
+      "rank": 119,
+      "title": "Ramayan",
+      "year": 1987,
+      "rating": 9,
+      "poster": "./posters/tt0268093.jpg",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Family",
+        "Fantasy",
+        "Musical",
+        "War"
+      ],
+      "runtime": 30,
+      "fa": "رامایان",
+      "summary": "شاهزاده رام به خواست نامادری‌اش از آیودهیا تبعید می‌شود و برادر وفادارش لاکشمانا و همسرش سیتا، او را در سفر به جنگل همراهی می‌کنند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt0268093/"
       }
     },
     {
@@ -9089,29 +9092,9 @@
       }
     },
     {
-      "id": "tt4508902",
-      "type": "tv",
-      "rank": 169,
-      "title": "One Punch Man",
-      "year": 2015,
-      "rating": 8.6,
-      "poster": "./posters/tt4508902.jpg",
-      "genres": [
-        "Animation",
-        "Action",
-        "Comedy",
-        "Fantasy",
-        "Sci-Fi"
-      ],
-      "runtime": 24,
-      "fa": "",
-      "summary": "سایتاما قهرمانی است که برای سرگرمی مبارزه می‌کند و می‌تواند دشمنانش را تنها با یک مشت شکست دهد.",
-      "summaryLanguage": "fa"
-    },
-    {
       "id": "tt0092324",
       "type": "tv",
-      "rank": 170,
+      "rank": 169,
       "title": "Blackadder the Third",
       "year": 1987,
       "rating": 8.6,
@@ -9127,6 +9110,26 @@
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q1887578"
       }
+    },
+    {
+      "id": "tt4508902",
+      "type": "tv",
+      "rank": 170,
+      "title": "One Punch Man",
+      "year": 2015,
+      "rating": 8.6,
+      "poster": "./posters/tt4508902.jpg",
+      "genres": [
+        "Animation",
+        "Action",
+        "Comedy",
+        "Fantasy",
+        "Sci-Fi"
+      ],
+      "runtime": 24,
+      "fa": "",
+      "summary": "سایتاما قهرمانی است که برای سرگرمی مبارزه می‌کند و می‌تواند دشمنانش را تنها با یک مشت شکست دهد.",
+      "summaryLanguage": "fa"
     },
     {
       "id": "tt1870479",
@@ -9303,9 +9306,32 @@
       }
     },
     {
-      "id": "tt9174558",
+      "id": "tt2063241",
       "type": "tv",
       "rank": 179,
+      "title": "Farouk Omar",
+      "year": 2012,
+      "rating": 8.9,
+      "poster": "./posters/tt2063241.jpg",
+      "genres": [
+        "Biography",
+        "Drama",
+        "History",
+        "War"
+      ],
+      "runtime": 45,
+      "fa": "عمر فاروق",
+      "summary": "زندگی عمر بن خطاب از سال‌های پیش از پذیرش اسلام تا دوران خلافتش دنبال می‌شود؛ در کنار رویدادهای سیاسی، مذهبی و اجتماعی آغاز تاریخ اسلام.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q3184088"
+      }
+    },
+    {
+      "id": "tt9174558",
+      "type": "tv",
+      "rank": 180,
       "title": "Dopesick",
       "year": 2021,
       "rating": 8.6,
@@ -9325,7 +9351,7 @@
     {
       "id": "tt1486217",
       "type": "tv",
-      "rank": 180,
+      "rank": 181,
       "title": "Archer",
       "year": 2009,
       "rating": 8.6,
@@ -9342,29 +9368,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q632670"
-      }
-    },
-    {
-      "id": "tt2063241",
-      "type": "tv",
-      "rank": 181,
-      "title": "Farouk Omar",
-      "year": 2012,
-      "rating": 8.9,
-      "poster": "./posters/tt2063241.jpg",
-      "genres": [
-        "Biography",
-        "Drama",
-        "History",
-        "War"
-      ],
-      "runtime": 45,
-      "fa": "عمر فاروق",
-      "summary": "زندگی عمر بن خطاب از سال‌های پیش از پذیرش اسلام تا دوران خلافتش دنبال می‌شود؛ در کنار رویدادهای سیاسی، مذهبی و اجتماعی آغاز تاریخ اسلام.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q3184088"
       }
     },
     {
@@ -9525,9 +9528,31 @@
       }
     },
     {
-      "id": "tt0314979",
+      "id": "tt2701582",
       "type": "tv",
       "rank": 189,
+      "title": "Endeavour",
+      "year": 2012,
+      "rating": 8.6,
+      "poster": "./posters/tt2701582.jpg",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "runtime": 90,
+      "fa": "اندور (سریال تلویزیونی)",
+      "summary": "در دههٔ ۱۹۶۰، اندور مورسِ جوان همراه با همکار باتجربه‌اش فرد ترزدی، در آغاز دوران خدمتش پرونده‌هایی را در آکسفورد بررسی می‌کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q2151914"
+      }
+    },
+    {
+      "id": "tt0314979",
+      "type": "tv",
+      "rank": 190,
       "title": "Battlestar Galactica",
       "year": 2003,
       "rating": 8.5,
@@ -9545,28 +9570,6 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt0314979/"
-      }
-    },
-    {
-      "id": "tt2701582",
-      "type": "tv",
-      "rank": 190,
-      "title": "Endeavour",
-      "year": 2012,
-      "rating": 8.6,
-      "poster": "./posters/tt2701582.jpg",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "runtime": 90,
-      "fa": "اندور (سریال تلویزیونی)",
-      "summary": "در دههٔ ۱۹۶۰، اندور مورسِ جوان همراه با همکار باتجربه‌اش فرد ترزدی، در آغاز دوران خدمتش پرونده‌هایی را در آکسفورد بررسی می‌کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q2151914"
       }
     },
     {
@@ -10154,7 +10157,7 @@
       "rank": 216,
       "title": "I'm Alan Partridge",
       "year": 1997,
-      "rating": 8.5,
+      "rating": 8.6,
       "poster": "./posters/tt0129690.jpg",
       "genres": [
         "Comedy"
@@ -10347,31 +10350,9 @@
       }
     },
     {
-      "id": "tt36988358",
-      "type": "tv",
-      "rank": 225,
-      "title": "Takopi's Original Sin",
-      "year": 2025,
-      "rating": 8.7,
-      "poster": "./posters/tt36988358.jpg",
-      "genres": [
-        "Animation",
-        "Drama",
-        "Sci-Fi"
-      ],
-      "runtime": 30,
-      "fa": "گناه نخستین تاکوپی",
-      "summary": "تاکوپی، موجودی فضایی که می‌خواهد دیگران را خوشحال کند، با شیزوکا، دختربچه‌ای غمگین، آشنا می‌شود. اما ابزارهای جادویی‌اش به‌سادگی نمی‌توانند مشکل‌های زندگی او را حل کنند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt36988358/"
-      }
-    },
-    {
       "id": "tt0988818",
       "type": "tv",
-      "rank": 226,
+      "rank": 225,
       "title": "Gintama",
       "year": 2005,
       "rating": 8.7,
@@ -10389,6 +10370,28 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt0988818/"
+      }
+    },
+    {
+      "id": "tt36988358",
+      "type": "tv",
+      "rank": 226,
+      "title": "Takopi's Original Sin",
+      "year": 2025,
+      "rating": 8.7,
+      "poster": "./posters/tt36988358.jpg",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "runtime": 30,
+      "fa": "گناه نخستین تاکوپی",
+      "summary": "تاکوپی، موجودی فضایی که می‌خواهد دیگران را خوشحال کند، با شیزوکا، دختربچه‌ای غمگین، آشنا می‌شود. اما ابزارهای جادویی‌اش به‌سادگی نمی‌توانند مشکل‌های زندگی او را حل کنند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt36988358/"
       }
     },
     {
@@ -11160,24 +11163,6 @@
       }
     },
     {
-      "id": "tt1954470",
-      "type": "movie",
-      "rank": null,
-      "title": "Gangs of Wasseypur",
-      "year": 2012,
-      "rating": 8.2,
-      "poster": "./posters/tt1954470.jpg",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Crime"
-      ],
-      "runtime": 321,
-      "fa": "",
-      "summary": "درگیری سلطان و شاهد خان به اخراج خان از واسپور می‌انجامد و دشمنی خونینی را شعله‌ور می‌کند که سه نسل ادامه می‌یابد.",
-      "summaryLanguage": "fa"
-    },
-    {
       "id": "tt10189514",
       "type": "movie",
       "rank": null,
@@ -11262,6 +11247,23 @@
         "summarySource": "wikipedia-fa",
         "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%87%DB%8C%D9%84%D8%AF%D8%A7+%28%D9%85%D8%AC%D9%85%D9%88%D8%B9%D9%87+%D8%AA%D9%84%D9%88%DB%8C%D8%B2%DB%8C%D9%88%D9%86%DB%8C%29&oldid=45155929"
       }
+    },
+    {
+      "id": "tt10431500",
+      "type": "movie",
+      "rank": null,
+      "title": "Miracle in Cell No. 7",
+      "year": 2019,
+      "rating": 8.2,
+      "poster": "./posters/tt10431500.jpg",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": 132,
+      "fa": "",
+      "summary": "پدری با ناتوانی ذهنی به‌اشتباه به قتل متهم و زندانی می‌شود. پیوند عمیق او با دختر کوچکش، زندگی هم‌بندی‌ها را تحت تأثیر قرار می‌دهد و امید به اثبات بی‌گناهی‌اش را زنده نگه می‌دارد.",
+      "summaryLanguage": "fa",
+      "summarySource": "https://v3-cinemeta.strem.io/meta/movie/tt10431500.json"
     }
   ]
 }
