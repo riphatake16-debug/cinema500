@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": "dcf528d036f553694fa93d8cd8980be0fbb7ccde0982f6788a6c552523578238",
+  "version": "ec4d8a76fb9bddfe38345d488163af43974acc4b234f6f5d7dffc7f3fc8d026c",
   "status": "ok",
-  "retrievedAt": "2026-12-25T01:26:10+00:00",
-  "checkedAt": "2026-12-25T01:26:10+00:00",
+  "retrievedAt": "2026-12-26T02:25:26+00:00",
+  "checkedAt": "2026-12-26T02:25:26+00:00",
   "refreshMinutes": 60,
   "source": {
     "provider": "imdb-public-chart-cache",
@@ -1723,9 +1723,30 @@
       }
     },
     {
-      "id": "tt0119698",
+      "id": "tt0082096",
       "type": "movie",
       "rank": 83,
+      "title": "Das Boot",
+      "year": 1981,
+      "rating": 8.3,
+      "poster": "./posters/tt0082096.jpg",
+      "genres": [
+        "Drama",
+        "War"
+      ],
+      "runtime": 149,
+      "fa": "داس بوت",
+      "summary": "خدمهٔ یک زیردریایی آلمانی در جنگ جهانی دوم، روزهایشان را در فضایی تنگ و پراسترس می‌گذرانند؛ جایی که انتظار طولانی می‌تواند هر لحظه جای خود را به ترس از حمله بدهد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q62730"
+      }
+    },
+    {
+      "id": "tt0119698",
+      "type": "movie",
+      "rank": 84,
       "title": "Princess Mononoke",
       "year": 1997,
       "rating": 8.3,
@@ -1742,27 +1763,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q186572"
-      }
-    },
-    {
-      "id": "tt0082096",
-      "type": "movie",
-      "rank": 84,
-      "title": "Das Boot",
-      "year": 1981,
-      "rating": 8.3,
-      "poster": "./posters/tt0082096.jpg",
-      "genres": [
-        "Drama",
-        "War"
-      ],
-      "runtime": 149,
-      "fa": "داس بوت",
-      "summary": "خدمهٔ یک زیردریایی آلمانی در جنگ جهانی دوم، روزهایشان را در فضایی تنگ و پراسترس می‌گذرانند؛ جایی که انتظار طولانی می‌تواند هر لحظه جای خود را به ترس از حمله بدهد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q62730"
       }
     },
     {
@@ -2661,33 +2661,9 @@
       "summaryLanguage": "fa"
     },
     {
-      "id": "tt2056785",
-      "type": "movie",
-      "rank": 127,
-      "title": "Wildwood",
-      "year": 2026,
-      "rating": 8.4,
-      "poster": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_.jpg",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Fantasy"
-      ],
-      "runtime": 130,
-      "fa": "وایلدوود (فیلم)",
-      "summary": "وایلدوود (به انگلیسی: Wildwood) یک فیلم پویانمایی استاپ‌موشن آمریکایی محصول ۲۰۲۶ در ژانر فانتزی تاریک حماسی به کارگردانی تراویس نایت و نویسندگی کریس باتلر است که بر اساس رمانی به همین نام اثر کالین ملوی و کارسون الیس ساخته شده است. این انیمیشن توسط لایکا تولید شده که ششمین پویانمایی استاپ‌موشن خود را می‌سازد. در این فیلم کری مولیگان، پیتون الیزابت لی، جیکوب ترمبلی، ریچارد ئی. گرانت، آکوافینا، آماندلا استنبرگ، تام ویتس، چارلی دی، بلایث دانر، آرتور نایت، آنجلا باست و ماهرشالا علی. صداپیشگی می‌کنند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q123058740",
-        "summarySource": "wikipedia-fa",
-        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%88%D8%A7%DB%8C%D9%84%D8%AF%D9%88%D9%88%D8%AF+%28%D9%81%DB%8C%D9%84%D9%85%29&oldid=44851306"
-      }
-    },
-    {
       "id": "tt0208092",
       "type": "movie",
-      "rank": 128,
+      "rank": 127,
       "title": "Snatch",
       "year": 2000,
       "rating": 8.2,
@@ -2708,7 +2684,7 @@
     {
       "id": "tt0017136",
       "type": "movie",
-      "rank": 129,
+      "rank": 128,
       "title": "Metropolis",
       "year": 1927,
       "rating": 8.2,
@@ -2724,6 +2700,30 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q151599"
+      }
+    },
+    {
+      "id": "tt2056785",
+      "type": "movie",
+      "rank": 129,
+      "title": "Wildwood",
+      "year": 2026,
+      "rating": 8.4,
+      "poster": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_.jpg",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "runtime": 130,
+      "fa": "وایلدوود (فیلم)",
+      "summary": "وایلدوود (به انگلیسی: Wildwood) یک فیلم پویانمایی استاپ‌موشن آمریکایی محصول ۲۰۲۶ در ژانر فانتزی تاریک حماسی به کارگردانی تراویس نایت و نویسندگی کریس باتلر است که بر اساس رمانی به همین نام اثر کالین ملوی و کارسون الیس ساخته شده است. این انیمیشن توسط لایکا تولید شده که ششمین پویانمایی استاپ‌موشن خود را می‌سازد. در این فیلم کری مولیگان، پیتون الیزابت لی، جیکوب ترمبلی، ریچارد ئی. گرانت، آکوافینا، آماندلا استنبرگ، تام ویتس، چارلی دی، بلایث دانر، آرتور نایت، آنجلا باست و ماهرشالا علی. صداپیشگی می‌کنند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q123058740",
+        "summarySource": "wikipedia-fa",
+        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%88%D8%A7%DB%8C%D9%84%D8%AF%D9%88%D9%88%D8%AF+%28%D9%81%DB%8C%D9%84%D9%85%29&oldid=44851306"
       }
     },
     {
@@ -3405,31 +3405,9 @@
       }
     },
     {
-      "id": "tt0040897",
-      "type": "movie",
-      "rank": 161,
-      "title": "The Treasure of the Sierra Madre",
-      "year": 1948,
-      "rating": 8.2,
-      "poster": "./posters/tt0040897.jpg",
-      "genres": [
-        "Adventure",
-        "Drama",
-        "Western"
-      ],
-      "runtime": 126,
-      "fa": "گنجهای سیرا مادره",
-      "summary": "دو آمریکایی جویای کار در مکزیک، معدن‌کاری سالخورده را راضی می‌کنند تا در کوه‌های سیرا مادره به آن‌ها برای یافتن طلا کمک کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q251559"
-      }
-    },
-    {
       "id": "tt0266543",
       "type": "movie",
-      "rank": 162,
+      "rank": 161,
       "title": "Finding Nemo",
       "year": 2003,
       "rating": 8.2,
@@ -3447,6 +3425,28 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q132863"
+      }
+    },
+    {
+      "id": "tt0040897",
+      "type": "movie",
+      "rank": 162,
+      "title": "The Treasure of the Sierra Madre",
+      "year": 1948,
+      "rating": 8.2,
+      "poster": "./posters/tt0040897.jpg",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Western"
+      ],
+      "runtime": 126,
+      "fa": "گنجهای سیرا مادره",
+      "summary": "دو آمریکایی جویای کار در مکزیک، معدن‌کاری سالخورده را راضی می‌کنند تا در کوه‌های سیرا مادره به آن‌ها برای یافتن طلا کمک کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q251559"
       }
     },
     {
@@ -3718,9 +3718,30 @@
       }
     },
     {
-      "id": "tt0434409",
+      "id": "tt0097165",
       "type": "movie",
       "rank": 175,
+      "title": "Dead Poets Society",
+      "year": 1989,
+      "rating": 8.1,
+      "poster": "./posters/tt0097165.jpg",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "runtime": 128,
+      "fa": "انجمن شاعران مرده",
+      "summary": "جان کیتینگ، معلم ادبیات، دانش‌آموزانش را تشویق می‌کند مستقل فکر کنند و نگاه خودشان را به شعر و زندگی داشته باشند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q106316"
+      }
+    },
+    {
+      "id": "tt0434409",
+      "type": "movie",
+      "rank": 176,
       "title": "V for Vendetta",
       "year": 2005,
       "rating": 8.1,
@@ -3738,27 +3759,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q5890"
-      }
-    },
-    {
-      "id": "tt0097165",
-      "type": "movie",
-      "rank": 176,
-      "title": "Dead Poets Society",
-      "year": 1989,
-      "rating": 8.1,
-      "poster": "./posters/tt0097165.jpg",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "runtime": 128,
-      "fa": "انجمن شاعران مرده",
-      "summary": "جان کیتینگ، معلم ادبیات، دانش‌آموزانش را تشویق می‌کند مستقل فکر کنند و نگاه خودشان را به شعر و زندگی داشته باشند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q106316"
       }
     },
     {
@@ -4747,9 +4747,30 @@
       }
     },
     {
-      "id": "tt26548265",
+      "id": "tt0031679",
       "type": "movie",
       "rank": 221,
+      "title": "Mr. Smith Goes to Washington",
+      "year": 1939,
+      "rating": 8.1,
+      "poster": "./posters/tt0031679.jpg",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "runtime": 129,
+      "fa": "آقای اسمیت به واشنگتن میرود",
+      "summary": "مردی ساده‌دل به سنای آمریکا راه پیدا می‌کند؛ برنامه‌هایش خیلی زود با فساد سیاسی برخورد می‌کند، اما حاضر به عقب‌نشینی نیست.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q866120"
+      }
+    },
+    {
+      "id": "tt26548265",
+      "type": "movie",
+      "rank": 222,
       "title": "Maharaja",
       "year": 2024,
       "rating": 8.3,
@@ -4768,27 +4789,6 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt26548265/"
-      }
-    },
-    {
-      "id": "tt0031679",
-      "type": "movie",
-      "rank": 222,
-      "title": "Mr. Smith Goes to Washington",
-      "year": 1939,
-      "rating": 8.1,
-      "poster": "./posters/tt0031679.jpg",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "runtime": 129,
-      "fa": "آقای اسمیت به واشنگتن میرود",
-      "summary": "مردی ساده‌دل به سنای آمریکا راه پیدا می‌کند؛ برنامه‌هایش خیلی زود با فساد سیاسی برخورد می‌کند، اما حاضر به عقب‌نشینی نیست.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q866120"
       }
     },
     {
@@ -5358,34 +5358,9 @@
       }
     },
     {
-      "id": "tt0242519",
-      "type": "movie",
-      "rank": 249,
-      "title": "Hera Pheri",
-      "year": 2000,
-      "rating": 8.2,
-      "poster": "https://m.media-amazon.com/images/M/MV5BNDZmMGEwMjQtNjFlNi00ZGIxLTlkZjItNmU3Mzg4Y2E0ZjUzXkEyXkFqcGc@._V1_.jpg",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Crime",
-        "Drama"
-      ],
-      "runtime": 156,
-      "fa": "کلک",
-      "summary": "کلک (به هندی: Hera Pheri)فیلمی محصول سال ۲۰۰۰ و به کارگردانی پریادارشان است. در این فیلم بازیگرانی همچون آکشی کومار، سونیل شتی، پارش راوال، تابو، گلشن گروور، کولبوشان کارباندا، اوم پوری، آسرانی، کاشمیرا شاه، نامراتا شیرودکار، موکش خانا، مشتاق خان ایفای نقش کرده‌اند. این فیلم یکی از ۲۵۰ فیلم برتر دنیاست و جزو معروفترین آثار کمدی هندی محسوب می‌شود.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q5732486",
-        "summarySource": "wikipedia-fa",
-        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%DA%A9%D9%84%DA%A9+%28%D9%81%DB%8C%D9%84%D9%85+%DB%B2%DB%B0%DB%B0%DB%B0%29&oldid=44720071"
-      }
-    },
-    {
       "id": "tt1954470",
       "type": "movie",
-      "rank": 250,
+      "rank": 249,
       "title": "Gangs of Wasseypur",
       "year": 2012,
       "rating": 8.2,
@@ -5404,6 +5379,29 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt1954470/"
+      }
+    },
+    {
+      "id": "tt21626284",
+      "type": "movie",
+      "rank": 250,
+      "title": "Lost Ladies",
+      "year": 2023,
+      "rating": 8.3,
+      "poster": "https://m.media-amazon.com/images/M/MV5BZGI5NzVmNDktZWY2Ni00ZGMwLTlhMzctNzJhYTgzZmQ2ZjNjXkEyXkFqcGc@._V1_.jpg",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "runtime": 122,
+      "fa": "لااپاتا خانمها",
+      "summary": "لااپاتا خانم‌ها (به انگلیسی: Laapataa Ladies) که خانم‌های گمشده نیز شناخته می‌شود. یک فیلم کمدی-درام به کارگردانی کیران رائو محصول ۲۰۲۴ است. و تولید شده توسط رائو، عامر خان و جیوتی دشپنده. با بازی نیتانشی گوئل، پراتیبا رانتا، اسپارش شریواستاو، چهایا کادام و راوی کیشان می‌گوید. داستان دو عروس جوان که در حین قطار سواری به خانه شوهرشان رد و بدل می‌شوند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q124714626",
+        "summarySource": "wikipedia-fa",
+        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%84%D8%A7%D8%A7%D9%BE%D8%A7%D8%AA%D8%A7+%D8%AE%D8%A7%D9%86%D9%85%E2%80%8C%D9%87%D8%A7&oldid=44210686"
       }
     },
     {
@@ -6403,9 +6401,25 @@
       }
     },
     {
-      "id": "tt0213338",
+      "id": "tt0098904",
       "type": "tv",
       "rank": 47,
+      "title": "Seinfeld",
+      "year": 1989,
+      "rating": 8.8,
+      "poster": "./posters/tt0098904.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 22,
+      "fa": "ساینفلد",
+      "summary": "جری ساینفلد و سه دوستش در نیویورک، بر سر مسائل کوچک زندگی روزمره وارد بحث‌ها، سوءتفاهم‌ها و دردسرهای خنده‌دار می‌شوند.",
+      "summaryLanguage": "fa"
+    },
+    {
+      "id": "tt0213338",
+      "type": "tv",
+      "rank": 48,
       "title": "Cowboy Bebop",
       "year": 1998,
       "rating": 8.9,
@@ -6426,22 +6440,6 @@
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q101244908"
       }
-    },
-    {
-      "id": "tt0098904",
-      "type": "tv",
-      "rank": 48,
-      "title": "Seinfeld",
-      "year": 1989,
-      "rating": 8.8,
-      "poster": "./posters/tt0098904.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 22,
-      "fa": "ساینفلد",
-      "summary": "جری ساینفلد و سه دوستش در نیویورک، بر سر مسائل کوچک زندگی روزمره وارد بحث‌ها، سوءتفاهم‌ها و دردسرهای خنده‌دار می‌شوند.",
-      "summaryLanguage": "fa"
     },
     {
       "id": "tt2356777",
@@ -7073,30 +7071,9 @@
       }
     },
     {
-      "id": "tt0193676",
-      "type": "tv",
-      "rank": 78,
-      "title": "Freaks and Geeks",
-      "year": 1999,
-      "rating": 8.7,
-      "poster": "./posters/tt0193676.jpg",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "runtime": 45,
-      "fa": "فریکها و گیکها",
-      "summary": "دختری دبیرستانی و درس‌خوان با گروهی از نوجوانان سرکش معاشرت می‌کند؛ هم‌زمان برادر کوچک‌ترش سال نخست دبیرستان را پشت سر می‌گذارد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q500769"
-      }
-    },
-    {
       "id": "tt5182866",
       "type": "tv",
-      "rank": 79,
+      "rank": 78,
       "title": "Reply 1988",
       "year": 2015,
       "rating": 9,
@@ -7114,6 +7091,27 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q19657395"
+      }
+    },
+    {
+      "id": "tt0193676",
+      "type": "tv",
+      "rank": 79,
+      "title": "Freaks and Geeks",
+      "year": 1999,
+      "rating": 8.7,
+      "poster": "./posters/tt0193676.jpg",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "runtime": 45,
+      "fa": "فریکها و گیکها",
+      "summary": "دختری دبیرستانی و درس‌خوان با گروهی از نوجوانان سرکش معاشرت می‌کند؛ هم‌زمان برادر کوچک‌ترش سال نخست دبیرستان را پشت سر می‌گذارد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q500769"
       }
     },
     {
@@ -9528,31 +9526,9 @@
       }
     },
     {
-      "id": "tt2701582",
-      "type": "tv",
-      "rank": 189,
-      "title": "Endeavour",
-      "year": 2012,
-      "rating": 8.6,
-      "poster": "./posters/tt2701582.jpg",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "runtime": 90,
-      "fa": "اندور (سریال تلویزیونی)",
-      "summary": "در دههٔ ۱۹۶۰، اندور مورسِ جوان همراه با همکار باتجربه‌اش فرد ترزدی، در آغاز دوران خدمتش پرونده‌هایی را در آکسفورد بررسی می‌کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q2151914"
-      }
-    },
-    {
       "id": "tt0314979",
       "type": "tv",
-      "rank": 190,
+      "rank": 189,
       "title": "Battlestar Galactica",
       "year": 2003,
       "rating": 8.5,
@@ -9570,6 +9546,28 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt0314979/"
+      }
+    },
+    {
+      "id": "tt2701582",
+      "type": "tv",
+      "rank": 190,
+      "title": "Endeavour",
+      "year": 2012,
+      "rating": 8.6,
+      "poster": "./posters/tt2701582.jpg",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "runtime": 90,
+      "fa": "اندور (سریال تلویزیونی)",
+      "summary": "در دههٔ ۱۹۶۰، اندور مورسِ جوان همراه با همکار باتجربه‌اش فرد ترزدی، در آغاز دوران خدمتش پرونده‌هایی را در آکسفورد بررسی می‌کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q2151914"
       }
     },
     {
@@ -9796,9 +9794,29 @@
       }
     },
     {
-      "id": "tt6763664",
+      "id": "tt4082744",
       "type": "tv",
       "rank": 200,
+      "title": "Detectorists",
+      "year": 2014,
+      "rating": 8.6,
+      "poster": "./posters/tt4082744.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 30,
+      "fa": "آشکارسازها",
+      "summary": "دو دوست با دستگاه فلزیاب در مزرعه‌ها و دشت‌ها دنبال گنج می‌گردند؛ به امید کشفی بزرگ و فرصتی برای فاصله‌گرفتن از یکنواختی زندگی.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt4082744/"
+      }
+    },
+    {
+      "id": "tt6763664",
+      "type": "tv",
+      "rank": 201,
       "title": "The Haunting of Hill House",
       "year": 2018,
       "rating": 8.5,
@@ -9816,26 +9834,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q43379503"
-      }
-    },
-    {
-      "id": "tt4082744",
-      "type": "tv",
-      "rank": 201,
-      "title": "Detectorists",
-      "year": 2014,
-      "rating": 8.6,
-      "poster": "./posters/tt4082744.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 30,
-      "fa": "آشکارسازها",
-      "summary": "دو دوست با دستگاه فلزیاب در مزرعه‌ها و دشت‌ها دنبال گنج می‌گردند؛ به امید کشفی بزرگ و فرصتی برای فاصله‌گرفتن از یکنواختی زندگی.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt4082744/"
       }
     },
     {
@@ -10157,7 +10155,7 @@
       "rank": 216,
       "title": "I'm Alan Partridge",
       "year": 1997,
-      "rating": 8.6,
+      "rating": 8.5,
       "poster": "./posters/tt0129690.jpg",
       "genres": [
         "Comedy"
@@ -10756,29 +10754,9 @@
       }
     },
     {
-      "id": "tt0118273",
-      "type": "tv",
-      "rank": 244,
-      "title": "Brass Eye",
-      "year": 1997,
-      "rating": 8.6,
-      "poster": "./posters/tt0118273.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 25,
-      "fa": "برنج",
-      "summary": "برنامه‌ای طنز که با تقلید از گزارش‌های جدی تلویزیونی، شیوهٔ پوشش مسائل روز و رفتار چهره‌های مشهور را دست می‌اندازد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt0118273/"
-      }
-    },
-    {
       "id": "tt2359704",
       "type": "tv",
-      "rank": 245,
+      "rank": 244,
       "title": "JoJo's Bizarre Adventure",
       "year": 2012,
       "rating": 8.6,
@@ -10799,6 +10777,26 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q28930028"
+      }
+    },
+    {
+      "id": "tt0118273",
+      "type": "tv",
+      "rank": 245,
+      "title": "Brass Eye",
+      "year": 1997,
+      "rating": 8.6,
+      "poster": "./posters/tt0118273.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 25,
+      "fa": "برنج",
+      "summary": "برنامه‌ای طنز که با تقلید از گزارش‌های جدی تلویزیونی، شیوهٔ پوشش مسائل روز و رفتار چهره‌های مشهور را دست می‌اندازد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt0118273/"
       }
     },
     {
@@ -10896,24 +10894,31 @@
       }
     },
     {
-      "id": "tt2575988",
+      "id": "tt0203082",
       "type": "tv",
       "rank": 250,
-      "title": "Silicon Valley",
-      "year": 2014,
-      "rating": 8.5,
-      "poster": "https://m.media-amazon.com/images/M/MV5BMjhhYmZjZjgtOTc3Mi00ZmY3LWI3MTUtYzcyOGMxYWFmN2YyXkEyXkFqcGc@._V1_.jpg",
+      "title": "Rurouni Kenshin: Trust & Betrayal",
+      "year": 1999,
+      "rating": 8.6,
+      "poster": "https://m.media-amazon.com/images/M/MV5BOGNmMzUzOTItMjJjOC00MzMwLWJhMmQtNDE0NjFhNjM5YzhhXkEyXkFqcGc@._V1_.jpg",
       "genres": [
-        "Comedy"
+        "Animation",
+        "Action",
+        "Adventure",
+        "Drama",
+        "History",
+        "Romance"
       ],
       "runtime": 30,
-      "fa": "سیلیکون ولی",
-      "summary": "ریچارد، برنامه‌نویسی در سیلیکون ولی، می‌خواهد شرکت خودش را راه بیندازد. او و دوستانش خیلی زود می‌فهمند ادارهٔ یک شرکت فقط به خوب کدزدن بستگی ندارد.",
+      "fa": "روروئونی کنشین: اعتماد و خیانت",
+      "summary": "روروئونی کنشین: اعتماد و خیانت (ژاپنی: るろうに剣心 -明治剣客浪漫譚- 追憶編, هپبورن: Rurōni Kenshin -Meiji Kenkaku Rōman Tan- Tsuioku-hen) ؛(به انگلیسی: Rurouni Kenshin: Trust & Betrayal) یک اووی‌ای (انیمه) ژاپنی به کارگردانی کازوهیرو فوروهاشی است که بر اساس مجموعه مانگای روروئونی کنشین اثر نوبوهیرو واستوکی ساخته شده است.",
       "summaryLanguage": "fa",
-      "aliases": [
-        "دره سیلیکون",
-        "درهٔ سیلیکون"
-      ]
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q960246",
+        "summarySource": "wikipedia-fa",
+        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D8%B1%D9%88%D8%B1%D9%88%D8%A6%D9%88%D9%86%DB%8C+%DA%A9%D9%86%D8%B4%DB%8C%D9%86%3A+%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF+%D9%88+%D8%AE%DB%8C%D8%A7%D9%86%D8%AA&oldid=44434874"
+      }
     }
   ],
   "archive": [
@@ -11113,56 +11118,6 @@
       }
     },
     {
-      "id": "tt0203082",
-      "type": "tv",
-      "rank": null,
-      "title": "Rurouni Kenshin: Trust & Betrayal",
-      "year": 1999,
-      "rating": 8.6,
-      "poster": "https://m.media-amazon.com/images/M/MV5BOGNmMzUzOTItMjJjOC00MzMwLWJhMmQtNDE0NjFhNjM5YzhhXkEyXkFqcGc@._V1_.jpg",
-      "genres": [
-        "Animation",
-        "Action",
-        "Adventure",
-        "Drama",
-        "History",
-        "Romance"
-      ],
-      "runtime": 30,
-      "fa": "روروئونی کنشین: اعتماد و خیانت",
-      "summary": "روروئونی کنشین: اعتماد و خیانت (ژاپنی: るろうに剣心 -明治剣客浪漫譚- 追憶編, هپبورن: Rurōni Kenshin -Meiji Kenkaku Rōman Tan- Tsuioku-hen) ؛(به انگلیسی: Rurouni Kenshin: Trust & Betrayal) یک اووی‌ای (انیمه) ژاپنی به کارگردانی کازوهیرو فوروهاشی است که بر اساس مجموعه مانگای روروئونی کنشین اثر نوبوهیرو واستوکی ساخته شده است.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q960246",
-        "summarySource": "wikipedia-fa",
-        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D8%B1%D9%88%D8%B1%D9%88%D8%A6%D9%88%D9%86%DB%8C+%DA%A9%D9%86%D8%B4%DB%8C%D9%86%3A+%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF+%D9%88+%D8%AE%DB%8C%D8%A7%D9%86%D8%AA&oldid=44434874"
-      }
-    },
-    {
-      "id": "tt21626284",
-      "type": "movie",
-      "rank": null,
-      "title": "Lost Ladies",
-      "year": 2023,
-      "rating": 8.3,
-      "poster": "https://m.media-amazon.com/images/M/MV5BZGI5NzVmNDktZWY2Ni00ZGMwLTlhMzctNzJhYTgzZmQ2ZjNjXkEyXkFqcGc@._V1_.jpg",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "runtime": 122,
-      "fa": "لااپاتا خانمها",
-      "summary": "لااپاتا خانم‌ها (به انگلیسی: Laapataa Ladies) که خانم‌های گمشده نیز شناخته می‌شود. یک فیلم کمدی-درام به کارگردانی کیران رائو محصول ۲۰۲۴ است. و تولید شده توسط رائو، عامر خان و جیوتی دشپنده. با بازی نیتانشی گوئل، پراتیبا رانتا، اسپارش شریواستاو، چهایا کادام و راوی کیشان می‌گوید. داستان دو عروس جوان که در حین قطار سواری به خانه شوهرشان رد و بدل می‌شوند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q124714626",
-        "summarySource": "wikipedia-fa",
-        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%84%D8%A7%D8%A7%D9%BE%D8%A7%D8%AA%D8%A7+%D8%AE%D8%A7%D9%86%D9%85%E2%80%8C%D9%87%D8%A7&oldid=44210686"
-      }
-    },
-    {
       "id": "tt10189514",
       "type": "movie",
       "rank": null,
@@ -11264,6 +11219,51 @@
       "summary": "پدری با ناتوانی ذهنی به‌اشتباه به قتل متهم و زندانی می‌شود. پیوند عمیق او با دختر کوچکش، زندگی هم‌بندی‌ها را تحت تأثیر قرار می‌دهد و امید به اثبات بی‌گناهی‌اش را زنده نگه می‌دارد.",
       "summaryLanguage": "fa",
       "summarySource": "https://v3-cinemeta.strem.io/meta/movie/tt10431500.json"
+    },
+    {
+      "id": "tt0242519",
+      "type": "movie",
+      "rank": null,
+      "title": "Hera Pheri",
+      "year": 2000,
+      "rating": 8.2,
+      "poster": "https://m.media-amazon.com/images/M/MV5BNDZmMGEwMjQtNjFlNi00ZGIxLTlkZjItNmU3Mzg4Y2E0ZjUzXkEyXkFqcGc@._V1_.jpg",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime",
+        "Drama"
+      ],
+      "runtime": 156,
+      "fa": "کلک",
+      "summary": "کلک (به هندی: Hera Pheri)فیلمی محصول سال ۲۰۰۰ و به کارگردانی پریادارشان است. در این فیلم بازیگرانی همچون آکشی کومار، سونیل شتی، پارش راوال، تابو، گلشن گروور، کولبوشان کارباندا، اوم پوری، آسرانی، کاشمیرا شاه، نامراتا شیرودکار، موکش خانا، مشتاق خان ایفای نقش کرده‌اند. این فیلم یکی از ۲۵۰ فیلم برتر دنیاست و جزو معروفترین آثار کمدی هندی محسوب می‌شود.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q5732486",
+        "summarySource": "wikipedia-fa",
+        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%DA%A9%D9%84%DA%A9+%28%D9%81%DB%8C%D9%84%D9%85+%DB%B2%DB%B0%DB%B0%DB%B0%29&oldid=44720071"
+      }
+    },
+    {
+      "id": "tt2575988",
+      "type": "tv",
+      "rank": null,
+      "title": "Silicon Valley",
+      "year": 2014,
+      "rating": 8.5,
+      "poster": "https://m.media-amazon.com/images/M/MV5BMjhhYmZjZjgtOTc3Mi00ZmY3LWI3MTUtYzcyOGMxYWFmN2YyXkEyXkFqcGc@._V1_.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 30,
+      "fa": "سیلیکون ولی",
+      "summary": "ریچارد، برنامه‌نویسی در سیلیکون ولی، می‌خواهد شرکت خودش را راه بیندازد. او و دوستانش خیلی زود می‌فهمند ادارهٔ یک شرکت فقط به خوب کدزدن بستگی ندارد.",
+      "summaryLanguage": "fa",
+      "aliases": [
+        "دره سیلیکون",
+        "درهٔ سیلیکون"
+      ]
     }
   ]
 }
