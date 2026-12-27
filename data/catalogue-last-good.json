@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": "ec4d8a76fb9bddfe38345d488163af43974acc4b234f6f5d7dffc7f3fc8d026c",
+  "version": "c1aed6fc6026315c20098572f7e6cb993aa1ea33ad3ee712df3ac3e2cf385ed9",
   "status": "ok",
-  "retrievedAt": "2026-12-26T02:25:26+00:00",
-  "checkedAt": "2026-12-26T02:25:26+00:00",
+  "retrievedAt": "2026-12-27T00:55:50+00:00",
+  "checkedAt": "2026-12-27T00:55:50+00:00",
   "refreshMinutes": 60,
   "source": {
     "provider": "imdb-public-chart-cache",
@@ -2106,31 +2106,9 @@
       }
     },
     {
-      "id": "tt0053604",
-      "type": "movie",
-      "rank": 101,
-      "title": "The Apartment",
-      "year": 1960,
-      "rating": 8.3,
-      "poster": "./posters/tt0053604.jpg",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Romance"
-      ],
-      "runtime": 125,
-      "fa": "آپارتمان",
-      "summary": "مردی برای پیشرفت شغلی، آپارتمانش را در اختیار مدیران شرکت می‌گذارد؛ اما این کار زندگی عاطفی خودش را هم پیچیده می‌کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q270510"
-      }
-    },
-    {
       "id": "tt0056172",
       "type": "movie",
-      "rank": 102,
+      "rank": 101,
       "title": "Lawrence of Arabia",
       "year": 1962,
       "rating": 8.3,
@@ -2148,6 +2126,28 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q228186"
+      }
+    },
+    {
+      "id": "tt0053604",
+      "type": "movie",
+      "rank": 102,
+      "title": "The Apartment",
+      "year": 1960,
+      "rating": 8.3,
+      "poster": "./posters/tt0053604.jpg",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "runtime": 125,
+      "fa": "آپارتمان",
+      "summary": "مردی برای پیشرفت شغلی، آپارتمانش را در اختیار مدیران شرکت می‌گذارد؛ اما این کار زندگی عاطفی خودش را هم پیچیده می‌کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q270510"
       }
     },
     {
@@ -2623,9 +2623,26 @@
       }
     },
     {
-      "id": "tt0066921",
+      "id": "tt8579674",
       "type": "movie",
       "rank": 125,
+      "title": "1917",
+      "year": 2019,
+      "rating": 8.2,
+      "poster": "./posters/tt8579674.jpg",
+      "genres": [
+        "Drama",
+        "War"
+      ],
+      "runtime": 119,
+      "fa": "",
+      "summary": "در جنگ جهانی اول، دو سرباز باید در زمانی کوتاه پیامی را به خط مقدم برسانند تا ۱۶۰۰ سرباز را از افتادن در تلهٔ دشمن نجات دهند.",
+      "summaryLanguage": "fa"
+    },
+    {
+      "id": "tt0066921",
+      "type": "movie",
+      "rank": 126,
       "title": "A Clockwork Orange",
       "year": 1971,
       "rating": 8.2,
@@ -2642,23 +2659,6 @@
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q181086"
       }
-    },
-    {
-      "id": "tt8579674",
-      "type": "movie",
-      "rank": 126,
-      "title": "1917",
-      "year": 2019,
-      "rating": 8.2,
-      "poster": "./posters/tt8579674.jpg",
-      "genres": [
-        "Drama",
-        "War"
-      ],
-      "runtime": 119,
-      "fa": "",
-      "summary": "در جنگ جهانی اول، دو سرباز باید در زمانی کوتاه پیامی را به خط مقدم برسانند تا ۱۶۰۰ سرباز را از افتادن در تلهٔ دشمن نجات دهند.",
-      "summaryLanguage": "fa"
     },
     {
       "id": "tt0208092",
@@ -2703,33 +2703,9 @@
       }
     },
     {
-      "id": "tt2056785",
-      "type": "movie",
-      "rank": 129,
-      "title": "Wildwood",
-      "year": 2026,
-      "rating": 8.4,
-      "poster": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_.jpg",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Fantasy"
-      ],
-      "runtime": 130,
-      "fa": "وایلدوود (فیلم)",
-      "summary": "وایلدوود (به انگلیسی: Wildwood) یک فیلم پویانمایی استاپ‌موشن آمریکایی محصول ۲۰۲۶ در ژانر فانتزی تاریک حماسی به کارگردانی تراویس نایت و نویسندگی کریس باتلر است که بر اساس رمانی به همین نام اثر کالین ملوی و کارسون الیس ساخته شده است. این انیمیشن توسط لایکا تولید شده که ششمین پویانمایی استاپ‌موشن خود را می‌سازد. در این فیلم کری مولیگان، پیتون الیزابت لی، جیکوب ترمبلی، ریچارد ئی. گرانت، آکوافینا، آماندلا استنبرگ، تام ویتس، چارلی دی، بلایث دانر، آرتور نایت، آنجلا باست و ماهرشالا علی. صداپیشگی می‌کنند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q123058740",
-        "summarySource": "wikipedia-fa",
-        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%88%D8%A7%DB%8C%D9%84%D8%AF%D9%88%D9%88%D8%AF+%28%D9%81%DB%8C%D9%84%D9%85%29&oldid=44851306"
-      }
-    },
-    {
       "id": "tt0363163",
       "type": "movie",
-      "rank": 130,
+      "rank": 129,
       "title": "Downfall",
       "year": 2004,
       "rating": 8.2,
@@ -2752,7 +2728,7 @@
     {
       "id": "tt6966692",
       "type": "movie",
-      "rank": 131,
+      "rank": 130,
       "title": "Green Book",
       "year": 2018,
       "rating": 8.2,
@@ -2775,7 +2751,7 @@
     {
       "id": "tt0119488",
       "type": "movie",
-      "rank": 132,
+      "rank": 131,
       "title": "L.A. Confidential",
       "year": 1997,
       "rating": 8.2,
@@ -2793,6 +2769,30 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q339876"
+      }
+    },
+    {
+      "id": "tt2056785",
+      "type": "movie",
+      "rank": 132,
+      "title": "Wildwood",
+      "year": 2026,
+      "rating": 8.4,
+      "poster": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_.jpg",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "runtime": 130,
+      "fa": "وایلدوود (فیلم)",
+      "summary": "وایلدوود (به انگلیسی: Wildwood) یک فیلم پویانمایی استاپ‌موشن آمریکایی محصول ۲۰۲۶ در ژانر فانتزی تاریک حماسی به کارگردانی تراویس نایت و نویسندگی کریس باتلر است که بر اساس رمانی به همین نام اثر کالین ملوی و کارسون الیس ساخته شده است. این انیمیشن توسط لایکا تولید شده که ششمین پویانمایی استاپ‌موشن خود را می‌سازد. در این فیلم کری مولیگان، پیتون الیزابت لی، جیکوب ترمبلی، ریچارد ئی. گرانت، آکوافینا، آماندلا استنبرگ، تام ویتس، چارلی دی، بلایث دانر، آرتور نایت، آنجلا باست و ماهرشالا علی. صداپیشگی می‌کنند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q123058740",
+        "summarySource": "wikipedia-fa",
+        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%88%D8%A7%DB%8C%D9%84%D8%AF%D9%88%D9%88%D8%AF+%28%D9%81%DB%8C%D9%84%D9%85%29&oldid=44851306"
       }
     },
     {
@@ -3961,32 +3961,9 @@
       }
     },
     {
-      "id": "tt29623480",
-      "type": "movie",
-      "rank": 186,
-      "title": "The Wild Robot",
-      "year": 2024,
-      "rating": 8.1,
-      "poster": "./posters/tt29623480.jpg",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Family",
-        "Sci-Fi"
-      ],
-      "runtime": 102,
-      "fa": "ربات وحشی",
-      "summary": "رباتی به نام رز در جزیره‌ای دورافتاده گیر می‌افتد و باید زندگی در طبیعت را یاد بگیرد. مراقبت از یک جوجه‌غاز یتیم، او را به جانوران جزیره نزدیک می‌کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q124378349"
-      }
-    },
-    {
       "id": "tt2119532",
       "type": "movie",
-      "rank": 187,
+      "rank": 186,
       "title": "Hacksaw Ridge",
       "year": 2016,
       "rating": 8.1,
@@ -4004,6 +3981,29 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q21010856"
+      }
+    },
+    {
+      "id": "tt29623480",
+      "type": "movie",
+      "rank": 187,
+      "title": "The Wild Robot",
+      "year": 2024,
+      "rating": 8.1,
+      "poster": "./posters/tt29623480.jpg",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Family",
+        "Sci-Fi"
+      ],
+      "runtime": 102,
+      "fa": "ربات وحشی",
+      "summary": "رباتی به نام رز در جزیره‌ای دورافتاده گیر می‌افتد و باید زندگی در طبیعت را یاد بگیرد. مراقبت از یک جوجه‌غاز یتیم، او را به جانوران جزیره نزدیک می‌کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q124378349"
       }
     },
     {
@@ -4747,30 +4747,9 @@
       }
     },
     {
-      "id": "tt0031679",
-      "type": "movie",
-      "rank": 221,
-      "title": "Mr. Smith Goes to Washington",
-      "year": 1939,
-      "rating": 8.1,
-      "poster": "./posters/tt0031679.jpg",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "runtime": 129,
-      "fa": "آقای اسمیت به واشنگتن میرود",
-      "summary": "مردی ساده‌دل به سنای آمریکا راه پیدا می‌کند؛ برنامه‌هایش خیلی زود با فساد سیاسی برخورد می‌کند، اما حاضر به عقب‌نشینی نیست.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q866120"
-      }
-    },
-    {
       "id": "tt26548265",
       "type": "movie",
-      "rank": 222,
+      "rank": 221,
       "title": "Maharaja",
       "year": 2024,
       "rating": 8.3,
@@ -4789,6 +4768,27 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt26548265/"
+      }
+    },
+    {
+      "id": "tt0031679",
+      "type": "movie",
+      "rank": 222,
+      "title": "Mr. Smith Goes to Washington",
+      "year": 1939,
+      "rating": 8.1,
+      "poster": "./posters/tt0031679.jpg",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "runtime": 129,
+      "fa": "آقای اسمیت به واشنگتن میرود",
+      "summary": "مردی ساده‌دل به سنای آمریکا راه پیدا می‌کند؛ برنامه‌هایش خیلی زود با فساد سیاسی برخورد می‌کند، اما حاضر به عقب‌نشینی نیست.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q866120"
       }
     },
     {
@@ -5358,9 +5358,35 @@
       }
     },
     {
-      "id": "tt1954470",
+      "id": "tt20850406",
       "type": "movie",
       "rank": 249,
+      "title": "Sita Ramam",
+      "year": 2022,
+      "rating": 8.5,
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTZhYzViMWMtMjNhMi00ZGMwLWJhMGItNzUwYWJlMjJjNGI1XkEyXkFqcGc@._V1_.jpg",
+      "genres": [
+        "Action",
+        "Drama",
+        "Musical",
+        "Mystery",
+        "Romance"
+      ],
+      "runtime": 163,
+      "fa": "سیتا رامام",
+      "summary": "سیتا رامام (به انگلیسی: Sita Ramam) فیلمی هندی محصول سال ۲۰۲۲ و به کارگردانی هانا راغواپودی است. در این فیلم بازیگرانی همچون دولکوئر سلمان، مرونال تاکور، راشمیکا ماندانا، سومانت، ساچین خدکار، پراکاش راج، بومیکا چاولا، تینو آناند و جیشو سنگوپتا ایفای نقش کرده‌اند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q113455828",
+        "summarySource": "wikipedia-fa",
+        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D8%B3%DB%8C%D8%AA%D8%A7+%D8%B1%D8%A7%D9%85%D8%A7%D9%85&oldid=43483691"
+      }
+    },
+    {
+      "id": "tt1954470",
+      "type": "movie",
+      "rank": 250,
       "title": "Gangs of Wasseypur",
       "year": 2012,
       "rating": 8.2,
@@ -5379,29 +5405,6 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt1954470/"
-      }
-    },
-    {
-      "id": "tt21626284",
-      "type": "movie",
-      "rank": 250,
-      "title": "Lost Ladies",
-      "year": 2023,
-      "rating": 8.3,
-      "poster": "https://m.media-amazon.com/images/M/MV5BZGI5NzVmNDktZWY2Ni00ZGMwLTlhMzctNzJhYTgzZmQ2ZjNjXkEyXkFqcGc@._V1_.jpg",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "runtime": 122,
-      "fa": "لااپاتا خانمها",
-      "summary": "لااپاتا خانم‌ها (به انگلیسی: Laapataa Ladies) که خانم‌های گمشده نیز شناخته می‌شود. یک فیلم کمدی-درام به کارگردانی کیران رائو محصول ۲۰۲۴ است. و تولید شده توسط رائو، عامر خان و جیوتی دشپنده. با بازی نیتانشی گوئل، پراتیبا رانتا، اسپارش شریواستاو، چهایا کادام و راوی کیشان می‌گوید. داستان دو عروس جوان که در حین قطار سواری به خانه شوهرشان رد و بدل می‌شوند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q124714626",
-        "summarySource": "wikipedia-fa",
-        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%84%D8%A7%D8%A7%D9%BE%D8%A7%D8%AA%D8%A7+%D8%AE%D8%A7%D9%86%D9%85%E2%80%8C%D9%87%D8%A7&oldid=44210686"
       }
     },
     {
@@ -5859,9 +5862,26 @@
       }
     },
     {
-      "id": "tt2861424",
+      "id": "tt3032476",
       "type": "tv",
       "rank": 22,
+      "title": "Better Call Saul",
+      "year": 2015,
+      "rating": 9,
+      "poster": "./posters/tt3032476.jpg",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "runtime": 45,
+      "fa": "بهتره با ساول تماس بگیری",
+      "summary": "داستان جیمی مک‌گیل، وکیلی که برای پیدا کردن جایگاهش تلاش می‌کند و رفته‌رفته به ساول گودمن تبدیل می‌شود.",
+      "summaryLanguage": "fa"
+    },
+    {
+      "id": "tt2861424",
+      "type": "tv",
+      "rank": 23,
       "title": "Rick and Morty",
       "year": 2013,
       "rating": 9,
@@ -5875,23 +5895,6 @@
       "runtime": 23,
       "fa": "ریک و مورتی",
       "summary": "ریک، دانشمندی نابغه و بی‌پروا، نوه‌اش مورتی را در سفرهای عجیب و خطرناک میان دنیاهای مختلف همراه خود می‌برد.",
-      "summaryLanguage": "fa"
-    },
-    {
-      "id": "tt3032476",
-      "type": "tv",
-      "rank": 23,
-      "title": "Better Call Saul",
-      "year": 2015,
-      "rating": 9,
-      "poster": "./posters/tt3032476.jpg",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "runtime": 45,
-      "fa": "بهتره با ساول تماس بگیری",
-      "summary": "داستان جیمی مک‌گیل، وکیلی که برای پیدا کردن جایگاهش تلاش می‌کند و رفته‌رفته به ساول گودمن تبدیل می‌شود.",
       "summaryLanguage": "fa"
     },
     {
@@ -6401,25 +6404,9 @@
       }
     },
     {
-      "id": "tt0098904",
-      "type": "tv",
-      "rank": 47,
-      "title": "Seinfeld",
-      "year": 1989,
-      "rating": 8.8,
-      "poster": "./posters/tt0098904.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 22,
-      "fa": "ساینفلد",
-      "summary": "جری ساینفلد و سه دوستش در نیویورک، بر سر مسائل کوچک زندگی روزمره وارد بحث‌ها، سوءتفاهم‌ها و دردسرهای خنده‌دار می‌شوند.",
-      "summaryLanguage": "fa"
-    },
-    {
       "id": "tt0213338",
       "type": "tv",
-      "rank": 48,
+      "rank": 47,
       "title": "Cowboy Bebop",
       "year": 1998,
       "rating": 8.9,
@@ -6440,6 +6427,22 @@
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q101244908"
       }
+    },
+    {
+      "id": "tt0098904",
+      "type": "tv",
+      "rank": 48,
+      "title": "Seinfeld",
+      "year": 1989,
+      "rating": 8.8,
+      "poster": "./posters/tt0098904.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 22,
+      "fa": "ساینفلد",
+      "summary": "جری ساینفلد و سه دوستش در نیویورک، بر سر مسائل کوچک زندگی روزمره وارد بحث‌ها، سوءتفاهم‌ها و دردسرهای خنده‌دار می‌شوند.",
+      "summaryLanguage": "fa"
     },
     {
       "id": "tt2356777",
@@ -7482,30 +7485,9 @@
       ]
     },
     {
-      "id": "tt10986410",
-      "type": "tv",
-      "rank": 96,
-      "title": "Ted Lasso",
-      "year": 2020,
-      "rating": 8.7,
-      "poster": "./posters/tt10986410.jpg",
-      "genres": [
-        "Comedy",
-        "Sport"
-      ],
-      "runtime": 30,
-      "fa": "تد لسو",
-      "summary": "تد لاسو، مربی فوتبال آمریکایی، برای مربیگری یک تیم فوتبال در انگلستان استخدام می‌شود. او این ورزش را خوب نمی‌شناسد، اما تلاش می‌کند اعتماد بازیکنان و هواداران را به دست بیاورد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q96407897"
-      }
-    },
-    {
       "id": "tt0988824",
       "type": "tv",
-      "rank": 97,
+      "rank": 96,
       "title": "Naruto: Shippuden",
       "year": 2007,
       "rating": 8.7,
@@ -7525,6 +7507,27 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt0988824/"
+      }
+    },
+    {
+      "id": "tt10986410",
+      "type": "tv",
+      "rank": 97,
+      "title": "Ted Lasso",
+      "year": 2020,
+      "rating": 8.7,
+      "poster": "./posters/tt10986410.jpg",
+      "genres": [
+        "Comedy",
+        "Sport"
+      ],
+      "runtime": 30,
+      "fa": "تد لسو",
+      "summary": "تد لاسو، مربی فوتبال آمریکایی، برای مربیگری یک تیم فوتبال در انگلستان استخدام می‌شود. او این ورزش را خوب نمی‌شناسد، اما تلاش می‌کند اعتماد بازیکنان و هواداران را به دست بیاورد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q96407897"
       }
     },
     {
@@ -7732,34 +7735,9 @@
       }
     },
     {
-      "id": "tt38268282",
-      "type": "tv",
-      "rank": 107,
-      "title": "Steel Ball Run: JoJo's Bizarre Adventure",
-      "year": 2026,
-      "rating": 9.2,
-      "poster": "./posters/tt38268282.jpg",
-      "genres": [
-        "Animation",
-        "Action",
-        "Adventure",
-        "Comedy",
-        "Drama",
-        "Fantasy"
-      ],
-      "runtime": null,
-      "fa": "دویدن با توپ فولادی: ماجراجویی عجیب جوجو",
-      "summary": "در آمریکای سال ۱۸۹۰، جانی جوستار، سوارکار سابقی که توان راه‌رفتن را از دست داده، با جیرو زپلی همراه می‌شود و در مسابقه‌ای خطرناک و رازآلود برای عبور از قاره شرکت می‌کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt38268282/"
-      }
-    },
-    {
       "id": "tt0804503",
       "type": "tv",
-      "rank": 108,
+      "rank": 107,
       "title": "Mad Men",
       "year": 2007,
       "rating": 8.7,
@@ -7779,7 +7757,7 @@
     {
       "id": "tt0387764",
       "type": "tv",
-      "rank": 109,
+      "rank": 108,
       "title": "Peep Show",
       "year": 2003,
       "rating": 8.7,
@@ -7794,6 +7772,31 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt0387764/"
+      }
+    },
+    {
+      "id": "tt38268282",
+      "type": "tv",
+      "rank": 109,
+      "title": "Steel Ball Run: JoJo's Bizarre Adventure",
+      "year": 2026,
+      "rating": 9.2,
+      "poster": "./posters/tt38268282.jpg",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Drama",
+        "Fantasy"
+      ],
+      "runtime": null,
+      "fa": "دویدن با توپ فولادی: ماجراجویی عجیب جوجو",
+      "summary": "در آمریکای سال ۱۸۹۰، جانی جوستار، سوارکار سابقی که توان راه‌رفتن را از دست داده، با جیرو زپلی همراه می‌شود و در مسابقه‌ای خطرناک و رازآلود برای عبور از قاره شرکت می‌کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt38268282/"
       }
     },
     {
@@ -7953,9 +7956,32 @@
       }
     },
     {
-      "id": "tt0994314",
+      "id": "tt0481256",
       "type": "tv",
       "rank": 117,
+      "title": "Fighting Spirit",
+      "year": 2000,
+      "rating": 8.8,
+      "poster": "./posters/tt0481256.jpg",
+      "genres": [
+        "Animation",
+        "Action",
+        "Comedy",
+        "Sport"
+      ],
+      "runtime": 30,
+      "fa": "روحیه مبارزه",
+      "summary": "ایپو، نوجوانی خجالتی که دیگران آزارش می‌دهند، با کمک یک بوکسور به این ورزش علاقه‌مند می‌شود. تمرین و مسابقه به او کمک می‌کنند اعتمادبه‌نفس پیدا کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt0481256/"
+      }
+    },
+    {
+      "id": "tt0994314",
+      "type": "tv",
+      "rank": 118,
       "title": "Code Geass: Lelouch of the Rebellion",
       "year": 2006,
       "rating": 8.7,
@@ -7975,29 +8001,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q4384067"
-      }
-    },
-    {
-      "id": "tt0481256",
-      "type": "tv",
-      "rank": 118,
-      "title": "Fighting Spirit",
-      "year": 2000,
-      "rating": 8.8,
-      "poster": "./posters/tt0481256.jpg",
-      "genres": [
-        "Animation",
-        "Action",
-        "Comedy",
-        "Sport"
-      ],
-      "runtime": 30,
-      "fa": "روحیه مبارزه",
-      "summary": "ایپو، نوجوانی خجالتی که دیگران آزارش می‌دهند، با کمک یک بوکسور به این ورزش علاقه‌مند می‌شود. تمرین و مسابقه به او کمک می‌کنند اعتمادبه‌نفس پیدا کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt0481256/"
       }
     },
     {
@@ -8183,31 +8186,9 @@
       }
     },
     {
-      "id": "tt7472896",
-      "type": "tv",
-      "rank": 127,
-      "title": "Mr Inbetween",
-      "year": 2018,
-      "rating": 8.7,
-      "poster": "./posters/tt7472896.jpg",
-      "genres": [
-        "Comedy",
-        "Crime",
-        "Drama"
-      ],
-      "runtime": 30,
-      "fa": "آقای میانهرو",
-      "summary": "ری شوسمیت تلاش می‌کند میان پدربودن، دوستی و روابط خانوادگی تعادل برقرار کند؛ کاری دشوارتر از معمول، چون شغل پنهانی او انجام مأموریت‌های خشونت‌آمیز برای تبهکاران است.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q48780195"
-      }
-    },
-    {
       "id": "tt5555260",
       "type": "tv",
-      "rank": 128,
+      "rank": 127,
       "title": "This Is Us",
       "year": 2016,
       "rating": 8.7,
@@ -8224,6 +8205,28 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q24068191"
+      }
+    },
+    {
+      "id": "tt7472896",
+      "type": "tv",
+      "rank": 128,
+      "title": "Mr Inbetween",
+      "year": 2018,
+      "rating": 8.7,
+      "poster": "./posters/tt7472896.jpg",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Drama"
+      ],
+      "runtime": 30,
+      "fa": "آقای میانهرو",
+      "summary": "ری شوسمیت تلاش می‌کند میان پدربودن، دوستی و روابط خانوادگی تعادل برقرار کند؛ کاری دشوارتر از معمول، چون شغل پنهانی او انجام مأموریت‌های خشونت‌آمیز برای تبهکاران است.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q48780195"
       }
     },
     {
@@ -8459,9 +8462,26 @@
       }
     },
     {
-      "id": "tt30263074",
+      "id": "tt13991232",
       "type": "tv",
       "rank": 140,
+      "title": "1883",
+      "year": 2021,
+      "rating": 8.6,
+      "poster": "./posters/tt13991232.jpg",
+      "genres": [
+        "Drama",
+        "Western"
+      ],
+      "runtime": 60,
+      "fa": "",
+      "summary": "خانوادهٔ داتن در آمریکای پس از جنگ داخلی، همراه کاروانی از مهاجران راهی غرب می‌شوند؛ سفری سخت و خطرناک به امید پیدا کردن جایی برای زندگی بهتر.",
+      "summaryLanguage": "fa"
+    },
+    {
+      "id": "tt30263074",
+      "type": "tv",
+      "rank": 141,
       "title": "Sapne Vs Everyone",
       "year": 2023,
       "rating": 9.2,
@@ -8477,23 +8497,6 @@
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt30263074/"
       }
-    },
-    {
-      "id": "tt13991232",
-      "type": "tv",
-      "rank": 141,
-      "title": "1883",
-      "year": 2021,
-      "rating": 8.6,
-      "poster": "./posters/tt13991232.jpg",
-      "genres": [
-        "Drama",
-        "Western"
-      ],
-      "runtime": 60,
-      "fa": "",
-      "summary": "خانوادهٔ داتن در آمریکای پس از جنگ داخلی، همراه کاروانی از مهاجران راهی غرب می‌شوند؛ سفری سخت و خطرناک به امید پیدا کردن جایی برای زندگی بهتر.",
-      "summaryLanguage": "fa"
     },
     {
       "id": "tt1518542",
@@ -9332,7 +9335,7 @@
       "rank": 180,
       "title": "Dopesick",
       "year": 2021,
-      "rating": 8.6,
+      "rating": 8.5,
       "poster": "./posters/tt9174558.jpg",
       "genres": [
         "Drama"
@@ -10216,9 +10219,30 @@
       }
     },
     {
-      "id": "tt20859920",
+      "id": "tt10590066",
       "type": "tv",
       "rank": 219,
+      "title": "All Creatures Great & Small",
+      "year": 2020,
+      "rating": 8.6,
+      "poster": "./posters/tt10590066.jpg",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "runtime": null,
+      "fa": "همه موجودات بزرگ و کوچک",
+      "summary": "دامپزشکی جوان کارش را در روستاهای یورکشایر آغاز می‌کند و در کنار همکارانش، با حیوانات، صاحبانشان و دشواری‌های زندگی روستایی روبه‌رو می‌شود؛ اقتباسی از نوشته‌های جیمز هریوت.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt10590066/"
+      }
+    },
+    {
+      "id": "tt20859920",
+      "type": "tv",
+      "rank": 220,
       "title": "Alchemy of Souls",
       "year": 2022,
       "rating": 8.7,
@@ -10237,27 +10261,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q110890248"
-      }
-    },
-    {
-      "id": "tt10590066",
-      "type": "tv",
-      "rank": 220,
-      "title": "All Creatures Great & Small",
-      "year": 2020,
-      "rating": 8.6,
-      "poster": "./posters/tt10590066.jpg",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "runtime": null,
-      "fa": "همه موجودات بزرگ و کوچک",
-      "summary": "دامپزشکی جوان کارش را در روستاهای یورکشایر آغاز می‌کند و در کنار همکارانش، با حیوانات، صاحبانشان و دشواری‌های زندگی روستایی روبه‌رو می‌شود؛ اقتباسی از نوشته‌های جیمز هریوت.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt10590066/"
       }
     },
     {
@@ -10348,9 +10351,31 @@
       }
     },
     {
-      "id": "tt0988818",
+      "id": "tt36988358",
       "type": "tv",
       "rank": 225,
+      "title": "Takopi's Original Sin",
+      "year": 2025,
+      "rating": 8.7,
+      "poster": "./posters/tt36988358.jpg",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "runtime": 30,
+      "fa": "گناه نخستین تاکوپی",
+      "summary": "تاکوپی، موجودی فضایی که می‌خواهد دیگران را خوشحال کند، با شیزوکا، دختربچه‌ای غمگین، آشنا می‌شود. اما ابزارهای جادویی‌اش به‌سادگی نمی‌توانند مشکل‌های زندگی او را حل کنند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt36988358/"
+      }
+    },
+    {
+      "id": "tt0988818",
+      "type": "tv",
+      "rank": 226,
       "title": "Gintama",
       "year": 2005,
       "rating": 8.7,
@@ -10368,28 +10393,6 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt0988818/"
-      }
-    },
-    {
-      "id": "tt36988358",
-      "type": "tv",
-      "rank": 226,
-      "title": "Takopi's Original Sin",
-      "year": 2025,
-      "rating": 8.7,
-      "poster": "./posters/tt36988358.jpg",
-      "genres": [
-        "Animation",
-        "Drama",
-        "Sci-Fi"
-      ],
-      "runtime": 30,
-      "fa": "گناه نخستین تاکوپی",
-      "summary": "تاکوپی، موجودی فضایی که می‌خواهد دیگران را خوشحال کند، با شیزوکا، دختربچه‌ای غمگین، آشنا می‌شود. اما ابزارهای جادویی‌اش به‌سادگی نمی‌توانند مشکل‌های زندگی او را حل کنند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt36988358/"
       }
     },
     {
@@ -10522,29 +10525,9 @@
       "summaryLanguage": "fa"
     },
     {
-      "id": "tt1513168",
-      "type": "tv",
-      "rank": 233,
-      "title": "Through the Wormhole",
-      "year": 2010,
-      "rating": 8.6,
-      "poster": "./posters/tt1513168.jpg",
-      "genres": [
-        "Documentary"
-      ],
-      "runtime": 60,
-      "fa": "گذر از کرمچاله",
-      "summary": "مورگان فریمن همراه دانشمندان، پرسش‌های بزرگ دربارهٔ جهان را بررسی می‌کند؛ از آغاز هستی تا ماهیت زمان و احتمال وجود زندگی در جایی دیگر.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q2499084"
-      }
-    },
-    {
       "id": "tt7278862",
       "type": "tv",
-      "rank": 234,
+      "rank": 233,
       "title": "My Brilliant Friend",
       "year": 2018,
       "rating": 8.6,
@@ -10559,6 +10542,26 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q56411652"
+      }
+    },
+    {
+      "id": "tt1513168",
+      "type": "tv",
+      "rank": 234,
+      "title": "Through the Wormhole",
+      "year": 2010,
+      "rating": 8.6,
+      "poster": "./posters/tt1513168.jpg",
+      "genres": [
+        "Documentary"
+      ],
+      "runtime": 60,
+      "fa": "گذر از کرمچاله",
+      "summary": "مورگان فریمن همراه دانشمندان، پرسش‌های بزرگ دربارهٔ جهان را بررسی می‌کند؛ از آغاز هستی تا ماهیت زمان و احتمال وجود زندگی در جایی دیگر.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q2499084"
       }
     },
     {
@@ -10582,9 +10585,29 @@
       }
     },
     {
-      "id": "tt0290988",
+      "id": "tt3526078",
       "type": "tv",
       "rank": 236,
+      "title": "Schitt's Creek",
+      "year": 2015,
+      "rating": 8.5,
+      "poster": "./posters/tt3526078.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 22,
+      "fa": "شتز کریک",
+      "summary": "خانوادهٔ رز ثروتشان را از دست می‌دهند و به شهر کوچکی می‌روند که تنها دارایی باقی‌مانده‌شان است. عادت‌کردن به این زندگی تازه برای هیچ‌کدام آسان نیست.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q17111973"
+      }
+    },
+    {
+      "id": "tt0290988",
+      "type": "tv",
+      "rank": 237,
       "title": "Trailer Park Boys",
       "year": 2001,
       "rating": 8.5,
@@ -10600,26 +10623,6 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt0290988/"
-      }
-    },
-    {
-      "id": "tt3526078",
-      "type": "tv",
-      "rank": 237,
-      "title": "Schitt's Creek",
-      "year": 2015,
-      "rating": 8.5,
-      "poster": "./posters/tt3526078.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 22,
-      "fa": "شتز کریک",
-      "summary": "خانوادهٔ رز ثروتشان را از دست می‌دهند و به شهر کوچکی می‌روند که تنها دارایی باقی‌مانده‌شان است. عادت‌کردن به این زندگی تازه برای هیچ‌کدام آسان نیست.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q17111973"
       }
     },
     {
@@ -10894,31 +10897,24 @@
       }
     },
     {
-      "id": "tt0203082",
+      "id": "tt2575988",
       "type": "tv",
       "rank": 250,
-      "title": "Rurouni Kenshin: Trust & Betrayal",
-      "year": 1999,
-      "rating": 8.6,
-      "poster": "https://m.media-amazon.com/images/M/MV5BOGNmMzUzOTItMjJjOC00MzMwLWJhMmQtNDE0NjFhNjM5YzhhXkEyXkFqcGc@._V1_.jpg",
+      "title": "Silicon Valley",
+      "year": 2014,
+      "rating": 8.5,
+      "poster": "https://m.media-amazon.com/images/M/MV5BMjhhYmZjZjgtOTc3Mi00ZmY3LWI3MTUtYzcyOGMxYWFmN2YyXkEyXkFqcGc@._V1_.jpg",
       "genres": [
-        "Animation",
-        "Action",
-        "Adventure",
-        "Drama",
-        "History",
-        "Romance"
+        "Comedy"
       ],
       "runtime": 30,
-      "fa": "روروئونی کنشین: اعتماد و خیانت",
-      "summary": "روروئونی کنشین: اعتماد و خیانت (ژاپنی: るろうに剣心 -明治剣客浪漫譚- 追憶編, هپبورن: Rurōni Kenshin -Meiji Kenkaku Rōman Tan- Tsuioku-hen) ؛(به انگلیسی: Rurouni Kenshin: Trust & Betrayal) یک اووی‌ای (انیمه) ژاپنی به کارگردانی کازوهیرو فوروهاشی است که بر اساس مجموعه مانگای روروئونی کنشین اثر نوبوهیرو واستوکی ساخته شده است.",
+      "fa": "سیلیکون ولی",
+      "summary": "ریچارد، برنامه‌نویسی در سیلیکون ولی، می‌خواهد شرکت خودش را راه بیندازد. او و دوستانش خیلی زود می‌فهمند ادارهٔ یک شرکت فقط به خوب کدزدن بستگی ندارد.",
       "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q960246",
-        "summarySource": "wikipedia-fa",
-        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D8%B1%D9%88%D8%B1%D9%88%D8%A6%D9%88%D9%86%DB%8C+%DA%A9%D9%86%D8%B4%DB%8C%D9%86%3A+%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF+%D9%88+%D8%AE%DB%8C%D8%A7%D9%86%D8%AA&oldid=44434874"
-      }
+      "aliases": [
+        "دره سیلیکون",
+        "درهٔ سیلیکون"
+      ]
     }
   ],
   "archive": [
@@ -11092,32 +11088,6 @@
       "summarySource": "https://v3-cinemeta.strem.io/meta/series/tt12074628.json"
     },
     {
-      "id": "tt20850406",
-      "type": "movie",
-      "rank": null,
-      "title": "Sita Ramam",
-      "year": 2022,
-      "rating": 8.5,
-      "poster": "https://m.media-amazon.com/images/M/MV5BMTZhYzViMWMtMjNhMi00ZGMwLWJhMGItNzUwYWJlMjJjNGI1XkEyXkFqcGc@._V1_.jpg",
-      "genres": [
-        "Action",
-        "Drama",
-        "Musical",
-        "Mystery",
-        "Romance"
-      ],
-      "runtime": 163,
-      "fa": "سیتا رامام",
-      "summary": "سیتا رامام (به انگلیسی: Sita Ramam) فیلمی هندی محصول سال ۲۰۲۲ و به کارگردانی هانا راغواپودی است. در این فیلم بازیگرانی همچون دولکوئر سلمان، مرونال تاکور، راشمیکا ماندانا، سومانت، ساچین خدکار، پراکاش راج، بومیکا چاولا، تینو آناند و جیشو سنگوپتا ایفای نقش کرده‌اند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q113455828",
-        "summarySource": "wikipedia-fa",
-        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D8%B3%DB%8C%D8%AA%D8%A7+%D8%B1%D8%A7%D9%85%D8%A7%D9%85&oldid=43483691"
-      }
-    },
-    {
       "id": "tt10189514",
       "type": "movie",
       "rank": null,
@@ -11246,24 +11216,54 @@
       }
     },
     {
-      "id": "tt2575988",
+      "id": "tt21626284",
+      "type": "movie",
+      "rank": null,
+      "title": "Lost Ladies",
+      "year": 2023,
+      "rating": 8.3,
+      "poster": "https://m.media-amazon.com/images/M/MV5BZGI5NzVmNDktZWY2Ni00ZGMwLTlhMzctNzJhYTgzZmQ2ZjNjXkEyXkFqcGc@._V1_.jpg",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "runtime": 122,
+      "fa": "لااپاتا خانمها",
+      "summary": "لااپاتا خانم‌ها (به انگلیسی: Laapataa Ladies) که خانم‌های گمشده نیز شناخته می‌شود. یک فیلم کمدی-درام به کارگردانی کیران رائو محصول ۲۰۲۴ است. و تولید شده توسط رائو، عامر خان و جیوتی دشپنده. با بازی نیتانشی گوئل، پراتیبا رانتا، اسپارش شریواستاو، چهایا کادام و راوی کیشان می‌گوید. داستان دو عروس جوان که در حین قطار سواری به خانه شوهرشان رد و بدل می‌شوند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q124714626",
+        "summarySource": "wikipedia-fa",
+        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%84%D8%A7%D8%A7%D9%BE%D8%A7%D8%AA%D8%A7+%D8%AE%D8%A7%D9%86%D9%85%E2%80%8C%D9%87%D8%A7&oldid=44210686"
+      }
+    },
+    {
+      "id": "tt0203082",
       "type": "tv",
       "rank": null,
-      "title": "Silicon Valley",
-      "year": 2014,
-      "rating": 8.5,
-      "poster": "https://m.media-amazon.com/images/M/MV5BMjhhYmZjZjgtOTc3Mi00ZmY3LWI3MTUtYzcyOGMxYWFmN2YyXkEyXkFqcGc@._V1_.jpg",
+      "title": "Rurouni Kenshin: Trust & Betrayal",
+      "year": 1999,
+      "rating": 8.6,
+      "poster": "https://m.media-amazon.com/images/M/MV5BOGNmMzUzOTItMjJjOC00MzMwLWJhMmQtNDE0NjFhNjM5YzhhXkEyXkFqcGc@._V1_.jpg",
       "genres": [
-        "Comedy"
+        "Animation",
+        "Action",
+        "Adventure",
+        "Drama",
+        "History",
+        "Romance"
       ],
       "runtime": 30,
-      "fa": "سیلیکون ولی",
-      "summary": "ریچارد، برنامه‌نویسی در سیلیکون ولی، می‌خواهد شرکت خودش را راه بیندازد. او و دوستانش خیلی زود می‌فهمند ادارهٔ یک شرکت فقط به خوب کدزدن بستگی ندارد.",
+      "fa": "روروئونی کنشین: اعتماد و خیانت",
+      "summary": "روروئونی کنشین: اعتماد و خیانت (ژاپنی: るろうに剣心 -明治剣客浪漫譚- 追憶編, هپبورن: Rurōni Kenshin -Meiji Kenkaku Rōman Tan- Tsuioku-hen) ؛(به انگلیسی: Rurouni Kenshin: Trust & Betrayal) یک اووی‌ای (انیمه) ژاپنی به کارگردانی کازوهیرو فوروهاشی است که بر اساس مجموعه مانگای روروئونی کنشین اثر نوبوهیرو واستوکی ساخته شده است.",
       "summaryLanguage": "fa",
-      "aliases": [
-        "دره سیلیکون",
-        "درهٔ سیلیکون"
-      ]
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q960246",
+        "summarySource": "wikipedia-fa",
+        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D8%B1%D9%88%D8%B1%D9%88%D8%A6%D9%88%D9%86%DB%8C+%DA%A9%D9%86%D8%B4%DB%8C%D9%86%3A+%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF+%D9%88+%D8%AE%DB%8C%D8%A7%D9%86%D8%AA&oldid=44434874"
+      }
     }
   ]
 }
