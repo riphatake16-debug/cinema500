@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": "f4489a1aaad7402718e1698f8b90ef04d0df6c5ff72d69c31e29f166973a1e79",
+  "version": "92d78175a794949be0bbbeefdcf10b542f2b9aa0305a60dc2a1a38e624b925d3",
   "status": "ok",
-  "retrievedAt": "2026-12-29T03:46:06+00:00",
-  "checkedAt": "2026-12-29T03:46:06+00:00",
+  "retrievedAt": "2026-12-30T01:55:38+00:00",
+  "checkedAt": "2026-12-30T01:55:38+00:00",
   "refreshMinutes": 60,
   "source": {
     "provider": "imdb-public-chart-cache",
@@ -1634,32 +1634,9 @@
       }
     },
     {
-      "id": "tt5311514",
-      "type": "movie",
-      "rank": 79,
-      "title": "Your Name.",
-      "year": 2016,
-      "rating": 8.4,
-      "poster": "./posters/tt5311514.jpg",
-      "genres": [
-        "Animation",
-        "Drama",
-        "Fantasy",
-        "Romance"
-      ],
-      "runtime": 106,
-      "fa": "اسم شما.",
-      "summary": "دختر و پسری که یکدیگر را نمی‌شناسند، به شکلی عجیب با هم ارتباط پیدا می‌کنند. تلاش برای پیدا کردن هم، آن‌ها را با چیزی فراتر از فاصلهٔ میان دو شهر روبه‌رو می‌کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q21697406"
-      }
-    },
-    {
       "id": "tt33175825",
       "type": "movie",
-      "rank": 80,
+      "rank": 79,
       "title": "Attack on Titan: The Last Attack",
       "year": 2024,
       "rating": 8.9,
@@ -1678,6 +1655,29 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt33175825/"
+      }
+    },
+    {
+      "id": "tt5311514",
+      "type": "movie",
+      "rank": 80,
+      "title": "Your Name.",
+      "year": 2016,
+      "rating": 8.4,
+      "poster": "./posters/tt5311514.jpg",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Fantasy",
+        "Romance"
+      ],
+      "runtime": 106,
+      "fa": "اسم شما.",
+      "summary": "دختر و پسری که یکدیگر را نمی‌شناسند، به شکلی عجیب با هم ارتباط پیدا می‌کنند. تلاش برای پیدا کردن هم، آن‌ها را با چیزی فراتر از فاصلهٔ میان دو شهر روبه‌رو می‌کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q21697406"
       }
     },
     {
@@ -2881,9 +2881,31 @@
       }
     },
     {
-      "id": "tt2056785",
+      "id": "tt15398776",
       "type": "movie",
       "rank": 137,
+      "title": "Oppenheimer",
+      "year": 2023,
+      "rating": 8.2,
+      "poster": "./posters/tt15398776.jpg",
+      "genres": [
+        "Biography",
+        "Drama",
+        "History"
+      ],
+      "runtime": 180,
+      "fa": "اوپنهایمر",
+      "summary": "جی. رابرت اوپنهایمر از چهره‌های اصلی پروژهٔ ساخت بمب اتم است. فیلم، زندگی او، فشارهای سیاسی و درگیری‌اش با پیامدهای این سلاح را دنبال می‌کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q108839994"
+      }
+    },
+    {
+      "id": "tt2056785",
+      "type": "movie",
+      "rank": 138,
       "title": "Wildwood",
       "year": 2026,
       "rating": 8.3,
@@ -2902,28 +2924,6 @@
         "faUrl": "https://www.wikidata.org/entity/Q123058740",
         "summarySource": "wikipedia-fa",
         "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%88%D8%A7%DB%8C%D9%84%D8%AF%D9%88%D9%88%D8%AF+%28%D9%81%DB%8C%D9%84%D9%85%29&oldid=44851306"
-      }
-    },
-    {
-      "id": "tt15398776",
-      "type": "movie",
-      "rank": 138,
-      "title": "Oppenheimer",
-      "year": 2023,
-      "rating": 8.2,
-      "poster": "./posters/tt15398776.jpg",
-      "genres": [
-        "Biography",
-        "Drama",
-        "History"
-      ],
-      "runtime": 180,
-      "fa": "اوپنهایمر",
-      "summary": "جی. رابرت اوپنهایمر از چهره‌های اصلی پروژهٔ ساخت بمب اتم است. فیلم، زندگی او، فشارهای سیاسی و درگیری‌اش با پیامدهای این سلاح را دنبال می‌کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q108839994"
       }
     },
     {
@@ -4409,32 +4409,9 @@
       }
     },
     {
-      "id": "tt0073195",
-      "type": "movie",
-      "rank": 206,
-      "title": "Jaws",
-      "year": 1975,
-      "rating": 8.1,
-      "poster": "./posters/tt0073195.jpg",
-      "genres": [
-        "Adventure",
-        "Drama",
-        "Horror",
-        "Thriller"
-      ],
-      "runtime": 124,
-      "fa": "آروارهها",
-      "summary": "حمله‌های یک کوسهٔ عظیم، آرامش شهری ساحلی را به هم می‌زند. رئیس پلیس، یک زیست‌شناس دریایی و دریانوردی باتجربه برای متوقف‌کردن خطر راهی دریا می‌شوند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q189505"
-      }
-    },
-    {
       "id": "tt30472557",
       "type": "movie",
-      "rank": 207,
+      "rank": 206,
       "title": "Chainsaw Man - The Movie: Reze Arc",
       "year": 2025,
       "rating": 8.3,
@@ -4455,6 +4432,29 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q123906765"
+      }
+    },
+    {
+      "id": "tt0073195",
+      "type": "movie",
+      "rank": 207,
+      "title": "Jaws",
+      "year": 1975,
+      "rating": 8.1,
+      "poster": "./posters/tt0073195.jpg",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Horror",
+        "Thriller"
+      ],
+      "runtime": 124,
+      "fa": "آروارهها",
+      "summary": "حمله‌های یک کوسهٔ عظیم، آرامش شهری ساحلی را به هم می‌زند. رئیس پلیس، یک زیست‌شناس دریایی و دریانوردی باتجربه برای متوقف‌کردن خطر راهی دریا می‌شوند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q189505"
       }
     },
     {
@@ -4857,30 +4857,9 @@
       }
     },
     {
-      "id": "tt0113247",
-      "type": "movie",
-      "rank": 226,
-      "title": "La haine",
-      "year": 1995,
-      "rating": 8.1,
-      "poster": "./posters/tt0113247.jpg",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "runtime": 98,
-      "fa": "نفرت (فیلم 1995)",
-      "summary": "یک روز پس از شورشی خشونت‌آمیز، سه جوان در حومهٔ پاریس روزشان را با خشم، بی‌هدفی و تنش با پلیس می‌گذرانند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q466101"
-      }
-    },
-    {
       "id": "tt1895587",
       "type": "movie",
-      "rank": 227,
+      "rank": 226,
       "title": "Spotlight",
       "year": 2015,
       "rating": 8.1,
@@ -4897,6 +4876,27 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q18154496"
+      }
+    },
+    {
+      "id": "tt0113247",
+      "type": "movie",
+      "rank": 227,
+      "title": "La haine",
+      "year": 1995,
+      "rating": 8.1,
+      "poster": "./posters/tt0113247.jpg",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "runtime": 98,
+      "fa": "نفرت (فیلم 1995)",
+      "summary": "یک روز پس از شورشی خشونت‌آمیز، سه جوان در حومهٔ پاریس روزشان را با خشم، بی‌هدفی و تنش با پلیس می‌گذرانند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q466101"
       }
     },
     {
@@ -5165,30 +5165,9 @@
       }
     },
     {
-      "id": "tt0091763",
-      "type": "movie",
-      "rank": 240,
-      "title": "Platoon",
-      "year": 1986,
-      "rating": 8,
-      "poster": "./posters/tt0091763.jpg",
-      "genres": [
-        "Drama",
-        "War"
-      ],
-      "runtime": 120,
-      "fa": "جوخه",
-      "summary": "سربازی جوان در جنگ ویتنام، هم با خشونت دشمن روبه‌رو می‌شود و هم با اختلاف و رفتارهای هم‌رزمانش؛ تجربه‌ای که باورهایش را زیر سؤال می‌برد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q190643"
-      }
-    },
-    {
       "id": "tt3170832",
       "type": "movie",
-      "rank": 241,
+      "rank": 240,
       "title": "Room",
       "year": 2015,
       "rating": 8.1,
@@ -5204,6 +5183,27 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q18703032"
+      }
+    },
+    {
+      "id": "tt0091763",
+      "type": "movie",
+      "rank": 241,
+      "title": "Platoon",
+      "year": 1986,
+      "rating": 8,
+      "poster": "./posters/tt0091763.jpg",
+      "genres": [
+        "Drama",
+        "War"
+      ],
+      "runtime": 120,
+      "fa": "جوخه",
+      "summary": "سربازی جوان در جنگ ویتنام، هم با خشونت دشمن روبه‌رو می‌شود و هم با اختلاف و رفتارهای هم‌رزمانش؛ تجربه‌ای که باورهایش را زیر سؤال می‌برد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q190643"
       }
     },
     {
@@ -5381,26 +5381,27 @@
       }
     },
     {
-      "id": "tt21626284",
+      "id": "tt1954470",
       "type": "movie",
       "rank": 250,
-      "title": "Lost Ladies",
-      "year": 2023,
-      "rating": 8.3,
-      "poster": "https://m.media-amazon.com/images/M/MV5BZGI5NzVmNDktZWY2Ni00ZGMwLTlhMzctNzJhYTgzZmQ2ZjNjXkEyXkFqcGc@._V1_.jpg",
+      "title": "Gangs of Wasseypur",
+      "year": 2012,
+      "rating": 8.2,
+      "poster": "./posters/tt1954470.jpg",
       "genres": [
+        "Action",
         "Comedy",
-        "Drama"
+        "Crime",
+        "Drama",
+        "Thriller"
       ],
-      "runtime": 122,
-      "fa": "لااپاتا خانمها",
-      "summary": "لااپاتا خانم‌ها (به انگلیسی: Laapataa Ladies) که خانم‌های گمشده نیز شناخته می‌شود. یک فیلم کمدی-درام به کارگردانی کیران رائو محصول ۲۰۲۴ است. و تولید شده توسط رائو، عامر خان و جیوتی دشپنده. با بازی نیتانشی گوئل، پراتیبا رانتا، اسپارش شریواستاو، چهایا کادام و راوی کیشان می‌گوید. داستان دو عروس جوان که در حین قطار سواری به خانه شوهرشان رد و بدل می‌شوند.",
+      "runtime": 321,
+      "fa": "گنگ‌های پلیس، که توسط خبرچینان بی‌شمار هدایت می‌شدند،.",
+      "summary": "درگیری سلطان و شاهد خان به اخراج خان از واسپور می‌انجامد و دشمنی خونینی را شعله‌ور می‌کند که سه نسل ادامه می‌یابد.",
       "summaryLanguage": "fa",
       "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q124714626",
-        "summarySource": "wikipedia-fa",
-        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%84%D8%A7%D8%A7%D9%BE%D8%A7%D8%AA%D8%A7+%D8%AE%D8%A7%D9%86%D9%85%E2%80%8C%D9%87%D8%A7&oldid=44210686"
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt1954470/"
       }
     },
     {
@@ -9072,7 +9073,7 @@
       "rank": 168,
       "title": "The Return of Sherlock Holmes",
       "year": 1986,
-      "rating": 8.7,
+      "rating": 8.6,
       "poster": "./posters/tt0090509.jpg",
       "genres": [
         "Crime",
@@ -9880,31 +9881,9 @@
       }
     },
     {
-      "id": "tt6108262",
-      "type": "tv",
-      "rank": 204,
-      "title": "Black Sun",
-      "year": 2017,
-      "rating": 8.8,
-      "poster": "./posters/tt6108262.jpg",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "runtime": 60,
-      "fa": "خورشید سیاه",
-      "summary": "در بالکانِ اواخر دههٔ ۱۹۲۰، چند پروندهٔ جنایی پای سیاست‌مداران، صاحبان پول و گروه‌های تبهکار را به ماجرایی مشترک باز می‌کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt6108262/"
-      }
-    },
-    {
       "id": "tt13868972",
       "type": "tv",
-      "rank": 205,
+      "rank": 204,
       "title": "Rocket Boys",
       "year": 2022,
       "rating": 8.8,
@@ -9921,6 +9900,28 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt13868972/"
+      }
+    },
+    {
+      "id": "tt6108262",
+      "type": "tv",
+      "rank": 205,
+      "title": "Black Sun",
+      "year": 2017,
+      "rating": 8.8,
+      "poster": "./posters/tt6108262.jpg",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "runtime": 60,
+      "fa": "خورشید سیاه",
+      "summary": "در بالکانِ اواخر دههٔ ۱۹۲۰، چند پروندهٔ جنایی پای سیاست‌مداران، صاحبان پول و گروه‌های تبهکار را به ماجرایی مشترک باز می‌کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt6108262/"
       }
     },
     {
@@ -9968,9 +9969,31 @@
       }
     },
     {
-      "id": "tt0278238",
+      "id": "tt35495073",
       "type": "tv",
       "rank": 208,
+      "title": "Heated Rivalry",
+      "year": 2025,
+      "rating": 8.7,
+      "poster": "./posters/tt35495073.jpg",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Sport"
+      ],
+      "runtime": 50,
+      "fa": "رقابت داغ",
+      "summary": "دو مرد که ستاره‌های رقیب هاکی هستند، به یکدیگر دل می‌بندند. آن‌ها باید رابطه‌شان را پنهان نگه دارند و هم‌زمان از پس فشار رقابت حرفه‌ای بربیایند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q136813219"
+      }
+    },
+    {
+      "id": "tt0278238",
+      "type": "tv",
+      "rank": 209,
       "title": "Samurai Jack",
       "year": 2001,
       "rating": 8.5,
@@ -9991,28 +10014,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q694101"
-      }
-    },
-    {
-      "id": "tt35495073",
-      "type": "tv",
-      "rank": 209,
-      "title": "Heated Rivalry",
-      "year": 2025,
-      "rating": 8.7,
-      "poster": "./posters/tt35495073.jpg",
-      "genres": [
-        "Drama",
-        "Romance",
-        "Sport"
-      ],
-      "runtime": 50,
-      "fa": "رقابت داغ",
-      "summary": "دو مرد که ستاره‌های رقیب هاکی هستند، به یکدیگر دل می‌بندند. آن‌ها باید رابطه‌شان را پنهان نگه دارند و هم‌زمان از پس فشار رقابت حرفه‌ای بربیایند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q136813219"
       }
     },
     {
@@ -10347,31 +10348,9 @@
       }
     },
     {
-      "id": "tt36988358",
-      "type": "tv",
-      "rank": 225,
-      "title": "Takopi's Original Sin",
-      "year": 2025,
-      "rating": 8.7,
-      "poster": "./posters/tt36988358.jpg",
-      "genres": [
-        "Animation",
-        "Drama",
-        "Sci-Fi"
-      ],
-      "runtime": 30,
-      "fa": "گناه نخستین تاکوپی",
-      "summary": "تاکوپی، موجودی فضایی که می‌خواهد دیگران را خوشحال کند، با شیزوکا، دختربچه‌ای غمگین، آشنا می‌شود. اما ابزارهای جادویی‌اش به‌سادگی نمی‌توانند مشکل‌های زندگی او را حل کنند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt36988358/"
-      }
-    },
-    {
       "id": "tt0988818",
       "type": "tv",
-      "rank": 226,
+      "rank": 225,
       "title": "Gintama",
       "year": 2005,
       "rating": 8.7,
@@ -10389,6 +10368,28 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt0988818/"
+      }
+    },
+    {
+      "id": "tt36988358",
+      "type": "tv",
+      "rank": 226,
+      "title": "Takopi's Original Sin",
+      "year": 2025,
+      "rating": 8.7,
+      "poster": "./posters/tt36988358.jpg",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "runtime": 30,
+      "fa": "گناه نخستین تاکوپی",
+      "summary": "تاکوپی، موجودی فضایی که می‌خواهد دیگران را خوشحال کند، با شیزوکا، دختربچه‌ای غمگین، آشنا می‌شود. اما ابزارهای جادویی‌اش به‌سادگی نمی‌توانند مشکل‌های زندگی او را حل کنند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt36988358/"
       }
     },
     {
@@ -10480,9 +10481,29 @@
       }
     },
     {
-      "id": "tt2100976",
+      "id": "tt3895150",
       "type": "tv",
       "rank": 231,
+      "title": "Your Lie in April",
+      "year": 2014,
+      "rating": 8.6,
+      "poster": "./posters/tt3895150.jpg",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Drama",
+        "Music",
+        "Romance"
+      ],
+      "runtime": 23,
+      "fa": "",
+      "summary": "نوازنده‌ای جوان پس از تجربه‌ای تلخ از پیانو فاصله گرفته است. آشنایی با دختری پرانرژی و اهل موسیقی، او را دوباره به نواختن و اجرا علاقه‌مند می‌کند.",
+      "summaryLanguage": "fa"
+    },
+    {
+      "id": "tt2100976",
+      "type": "tv",
+      "rank": 232,
       "title": "Impractical Jokers",
       "year": 2011,
       "rating": 8.5,
@@ -10501,49 +10522,9 @@
       }
     },
     {
-      "id": "tt3895150",
-      "type": "tv",
-      "rank": 232,
-      "title": "Your Lie in April",
-      "year": 2014,
-      "rating": 8.6,
-      "poster": "./posters/tt3895150.jpg",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Drama",
-        "Music",
-        "Romance"
-      ],
-      "runtime": 23,
-      "fa": "",
-      "summary": "نوازنده‌ای جوان پس از تجربه‌ای تلخ از پیانو فاصله گرفته است. آشنایی با دختری پرانرژی و اهل موسیقی، او را دوباره به نواختن و اجرا علاقه‌مند می‌کند.",
-      "summaryLanguage": "fa"
-    },
-    {
-      "id": "tt1513168",
-      "type": "tv",
-      "rank": 233,
-      "title": "Through the Wormhole",
-      "year": 2010,
-      "rating": 8.6,
-      "poster": "./posters/tt1513168.jpg",
-      "genres": [
-        "Documentary"
-      ],
-      "runtime": 60,
-      "fa": "گذر از کرمچاله",
-      "summary": "مورگان فریمن همراه دانشمندان، پرسش‌های بزرگ دربارهٔ جهان را بررسی می‌کند؛ از آغاز هستی تا ماهیت زمان و احتمال وجود زندگی در جایی دیگر.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q2499084"
-      }
-    },
-    {
       "id": "tt7278862",
       "type": "tv",
-      "rank": 234,
+      "rank": 233,
       "title": "My Brilliant Friend",
       "year": 2018,
       "rating": 8.6,
@@ -10558,6 +10539,26 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q56411652"
+      }
+    },
+    {
+      "id": "tt1513168",
+      "type": "tv",
+      "rank": 234,
+      "title": "Through the Wormhole",
+      "year": 2010,
+      "rating": 8.6,
+      "poster": "./posters/tt1513168.jpg",
+      "genres": [
+        "Documentary"
+      ],
+      "runtime": 60,
+      "fa": "گذر از کرمچاله",
+      "summary": "مورگان فریمن همراه دانشمندان، پرسش‌های بزرگ دربارهٔ جهان را بررسی می‌کند؛ از آغاز هستی تا ماهیت زمان و احتمال وجود زندگی در جایی دیگر.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q2499084"
       }
     },
     {
@@ -11216,24 +11217,6 @@
       }
     },
     {
-      "id": "tt1954470",
-      "type": "movie",
-      "rank": null,
-      "title": "Gangs of Wasseypur",
-      "year": 2012,
-      "rating": 8.2,
-      "poster": "./posters/tt1954470.jpg",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Crime"
-      ],
-      "runtime": 321,
-      "fa": "",
-      "summary": "درگیری سلطان و شاهد خان به اخراج خان از واسپور می‌انجامد و دشمنی خونینی را شعله‌ور می‌کند که سه نسل ادامه می‌یابد.",
-      "summaryLanguage": "fa"
-    },
-    {
       "id": "tt20850406",
       "type": "movie",
       "rank": null,
@@ -11257,6 +11240,29 @@
         "faUrl": "https://www.wikidata.org/entity/Q113455828",
         "summarySource": "wikipedia-fa",
         "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D8%B3%DB%8C%D8%AA%D8%A7+%D8%B1%D8%A7%D9%85%D8%A7%D9%85&oldid=43483691"
+      }
+    },
+    {
+      "id": "tt21626284",
+      "type": "movie",
+      "rank": null,
+      "title": "Lost Ladies",
+      "year": 2023,
+      "rating": 8.3,
+      "poster": "https://m.media-amazon.com/images/M/MV5BZGI5NzVmNDktZWY2Ni00ZGMwLTlhMzctNzJhYTgzZmQ2ZjNjXkEyXkFqcGc@._V1_.jpg",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "runtime": 122,
+      "fa": "لااپاتا خانمها",
+      "summary": "لااپاتا خانم‌ها (به انگلیسی: Laapataa Ladies) که خانم‌های گمشده نیز شناخته می‌شود. یک فیلم کمدی-درام به کارگردانی کیران رائو محصول ۲۰۲۴ است. و تولید شده توسط رائو، عامر خان و جیوتی دشپنده. با بازی نیتانشی گوئل، پراتیبا رانتا، اسپارش شریواستاو، چهایا کادام و راوی کیشان می‌گوید. داستان دو عروس جوان که در حین قطار سواری به خانه شوهرشان رد و بدل می‌شوند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q124714626",
+        "summarySource": "wikipedia-fa",
+        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%84%D8%A7%D8%A7%D9%BE%D8%A7%D8%AA%D8%A7+%D8%AE%D8%A7%D9%86%D9%85%E2%80%8C%D9%87%D8%A7&oldid=44210686"
       }
     }
   ]
