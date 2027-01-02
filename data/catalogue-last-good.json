@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": "1715536097d1958ba314ba196984e64aa9fd691e89203573a60db1058cd1a03f",
+  "version": "c0986fe50b6f48532838495673293c371c5d0c3b13997bdecc5e946513caa8e1",
   "status": "ok",
-  "retrievedAt": "2027-01-01T02:50:49+00:00",
-  "checkedAt": "2027-01-01T02:50:49+00:00",
+  "retrievedAt": "2027-01-02T01:16:32+00:00",
+  "checkedAt": "2027-01-02T01:16:32+00:00",
   "refreshMinutes": 60,
   "source": {
     "provider": "imdb-public-chart-cache",
@@ -647,9 +647,30 @@
       "summaryLanguage": "fa"
     },
     {
-      "id": "tt6019206",
+      "id": "tt6751668",
       "type": "movie",
       "rank": 34,
+      "title": "Parasite",
+      "year": 2019,
+      "rating": 8.5,
+      "poster": "./posters/tt6751668.jpg",
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "runtime": 132,
+      "fa": "انگل",
+      "summary": "زندگی یک خانوادهٔ فقیر با خانواده‌ای ثروتمند گره می‌خورد. هرچه رابطهٔ آن‌ها نزدیک‌تر می‌شود، طمع و اختلاف طبقاتی دردسرهای بیشتری درست می‌کند.",
+      "summaryLanguage": "fa",
+      "aliases": [
+        "انگل پارازیت",
+        "پارازیت"
+      ]
+    },
+    {
+      "id": "tt6019206",
+      "type": "movie",
+      "rank": 35,
       "title": "Kill Bill: The Whole Bloody Affair",
       "year": 2004,
       "rating": 8.6,
@@ -667,27 +688,6 @@
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt6019206/"
       }
-    },
-    {
-      "id": "tt6751668",
-      "type": "movie",
-      "rank": 35,
-      "title": "Parasite",
-      "year": 2019,
-      "rating": 8.5,
-      "poster": "./posters/tt6751668.jpg",
-      "genres": [
-        "Drama",
-        "Thriller"
-      ],
-      "runtime": 132,
-      "fa": "انگل",
-      "summary": "زندگی یک خانوادهٔ فقیر با خانواده‌ای ثروتمند گره می‌خورد. هرچه رابطهٔ آن‌ها نزدیک‌تر می‌شود، طمع و اختلاف طبقاتی دردسرهای بیشتری درست می‌کند.",
-      "summaryLanguage": "fa",
-      "aliases": [
-        "انگل پارازیت",
-        "پارازیت"
-      ]
     },
     {
       "id": "tt0095327",
@@ -1617,7 +1617,7 @@
       "rank": 78,
       "title": "Amadeus",
       "year": 1984,
-      "rating": 8.3,
+      "rating": 8.4,
       "poster": "./posters/tt0086879.jpg",
       "genres": [
         "Biography",
@@ -2989,33 +2989,9 @@
       }
     },
     {
-      "id": "tt2056785",
-      "type": "movie",
-      "rank": 142,
-      "title": "Wildwood",
-      "year": 2026,
-      "rating": 8.3,
-      "poster": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_.jpg",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Fantasy"
-      ],
-      "runtime": 130,
-      "fa": "وایلدوود (فیلم)",
-      "summary": "وایلدوود (به انگلیسی: Wildwood) یک فیلم پویانمایی استاپ‌موشن آمریکایی محصول ۲۰۲۶ در ژانر فانتزی تاریک حماسی به کارگردانی تراویس نایت و نویسندگی کریس باتلر است که بر اساس رمانی به همین نام اثر کالین ملوی و کارسون الیس ساخته شده است. این انیمیشن توسط لایکا تولید شده که ششمین پویانمایی استاپ‌موشن خود را می‌سازد. در این فیلم کری مولیگان، پیتون الیزابت لی، جیکوب ترمبلی، ریچارد ئی. گرانت، آکوافینا، آماندلا استنبرگ، تام ویتس، چارلی دی، بلایث دانر، آرتور نایت، آنجلا باست و ماهرشالا علی. صداپیشگی می‌کنند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q123058740",
-        "summarySource": "wikipedia-fa",
-        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%88%D8%A7%DB%8C%D9%84%D8%AF%D9%88%D9%88%D8%AF+%28%D9%81%DB%8C%D9%84%D9%85%29&oldid=44851306"
-      }
-    },
-    {
       "id": "tt0058625",
       "type": "movie",
-      "rank": 143,
+      "rank": 142,
       "title": "Woman in the Dunes",
       "year": 1964,
       "rating": 8.4,
@@ -3036,7 +3012,7 @@
     {
       "id": "tt0075314",
       "type": "movie",
-      "rank": 144,
+      "rank": 143,
       "title": "Taxi Driver",
       "year": 1976,
       "rating": 8.2,
@@ -3052,6 +3028,30 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q47221"
+      }
+    },
+    {
+      "id": "tt2056785",
+      "type": "movie",
+      "rank": 144,
+      "title": "Wildwood",
+      "year": 2026,
+      "rating": 8.3,
+      "poster": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_.jpg",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "runtime": 130,
+      "fa": "وایلدوود (فیلم)",
+      "summary": "وایلدوود (به انگلیسی: Wildwood) یک فیلم پویانمایی استاپ‌موشن آمریکایی محصول ۲۰۲۶ در ژانر فانتزی تاریک حماسی به کارگردانی تراویس نایت و نویسندگی کریس باتلر است که بر اساس رمانی به همین نام اثر کالین ملوی و کارسون الیس ساخته شده است. این انیمیشن توسط لایکا تولید شده که ششمین پویانمایی استاپ‌موشن خود را می‌سازد. در این فیلم کری مولیگان، پیتون الیزابت لی، جیکوب ترمبلی، ریچارد ئی. گرانت، آکوافینا، آماندلا استنبرگ، تام ویتس، چارلی دی، بلایث دانر، آرتور نایت، آنجلا باست و ماهرشالا علی. صداپیشگی می‌کنند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q123058740",
+        "summarySource": "wikipedia-fa",
+        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%D9%88%D8%A7%DB%8C%D9%84%D8%AF%D9%88%D9%88%D8%AF+%28%D9%81%DB%8C%D9%84%D9%85%29&oldid=44851306"
       }
     },
     {
@@ -4771,30 +4771,9 @@
       }
     },
     {
-      "id": "tt0031679",
-      "type": "movie",
-      "rank": 222,
-      "title": "Mr. Smith Goes to Washington",
-      "year": 1939,
-      "rating": 8.1,
-      "poster": "./posters/tt0031679.jpg",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "runtime": 129,
-      "fa": "آقای اسمیت به واشنگتن میرود",
-      "summary": "مردی ساده‌دل به سنای آمریکا راه پیدا می‌کند؛ برنامه‌هایش خیلی زود با فساد سیاسی برخورد می‌کند، اما حاضر به عقب‌نشینی نیست.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q866120"
-      }
-    },
-    {
       "id": "tt0059742",
       "type": "movie",
-      "rank": 223,
+      "rank": 222,
       "title": "The Sound of Music",
       "year": 1965,
       "rating": 8.1,
@@ -4813,6 +4792,27 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q60072"
+      }
+    },
+    {
+      "id": "tt0031679",
+      "type": "movie",
+      "rank": 223,
+      "title": "Mr. Smith Goes to Washington",
+      "year": 1939,
+      "rating": 8.1,
+      "poster": "./posters/tt0031679.jpg",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "runtime": 129,
+      "fa": "آقای اسمیت به واشنگتن میرود",
+      "summary": "مردی ساده‌دل به سنای آمریکا راه پیدا می‌کند؛ برنامه‌هایش خیلی زود با فساد سیاسی برخورد می‌کند، اما حاضر به عقب‌نشینی نیست.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q866120"
       }
     },
     {
@@ -5358,27 +5358,26 @@
       }
     },
     {
-      "id": "tt1954470",
+      "id": "tt7019842",
       "type": "movie",
       "rank": 249,
-      "title": "Gangs of Wasseypur",
-      "year": 2012,
-      "rating": 8.2,
-      "poster": "./posters/tt1954470.jpg",
+      "title": "96",
+      "year": 2018,
+      "rating": 8.4,
+      "poster": "https://m.media-amazon.com/images/M/MV5BZjVkNWRjOGQtNzMyNy00N2VlLTg5OTctMzNiMjU4NjA1NzBhXkEyXkFqcGc@._V1_.jpg",
       "genres": [
-        "Action",
-        "Comedy",
-        "Crime",
         "Drama",
-        "Thriller"
+        "Romance"
       ],
-      "runtime": 321,
-      "fa": "گنگ‌های پلیس، که توسط خبرچینان بی‌شمار هدایت می‌شدند،.",
-      "summary": "درگیری سلطان و شاهد خان به اخراج خان از واسپور می‌انجامد و دشمنی خونینی را شعله‌ور می‌کند که سه نسل ادامه می‌یابد.",
+      "runtime": 158,
+      "fa": "۹۶ (فیلم)",
+      "summary": "۹۶ (به تامیلی: 96) فیلمی محصول سال ۲۰۱۸ و به کارگردانی سی. پریمکومار است. در این فیلم بازیگرانی همچون ویجی ستوپاتی، تریشا، دوادارشینی و وارشا بولامما ایفای نقش کرده‌اند.",
       "summaryLanguage": "fa",
       "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt1954470/"
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q30597974",
+        "summarySource": "wikipedia-fa",
+        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%DB%B9%DB%B6+%28%D9%81%DB%8C%D9%84%D9%85%29&oldid=43504139"
       }
     },
     {
@@ -5895,28 +5894,9 @@
       "summaryLanguage": "fa"
     },
     {
-      "id": "tt1475582",
-      "type": "tv",
-      "rank": 24,
-      "title": "Sherlock",
-      "year": 2010,
-      "rating": 9,
-      "poster": "./posters/tt1475582.jpg",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery",
-        "Thriller"
-      ],
-      "runtime": 90,
-      "fa": "شرلوک",
-      "summary": "شرلوک هولمز و دکتر واتسن در لندن امروزی، با روش‌های غیرمعمول شرلوک پرونده‌های جنایی را حل می‌کنند.",
-      "summaryLanguage": "fa"
-    },
-    {
       "id": "tt0103359",
       "type": "tv",
-      "rank": 25,
+      "rank": 24,
       "title": "Batman: The Animated Series",
       "year": 1992,
       "rating": 9,
@@ -5938,6 +5918,25 @@
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q673517"
       }
+    },
+    {
+      "id": "tt1475582",
+      "type": "tv",
+      "rank": 25,
+      "title": "Sherlock",
+      "year": 2010,
+      "rating": 9,
+      "poster": "./posters/tt1475582.jpg",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "runtime": 90,
+      "fa": "شرلوک",
+      "summary": "شرلوک هولمز و دکتر واتسن در لندن امروزی، با روش‌های غیرمعمول شرلوک پرونده‌های جنایی را حل می‌کنند.",
+      "summaryLanguage": "fa"
     },
     {
       "id": "tt0386676",
@@ -6550,30 +6549,9 @@
       }
     },
     {
-      "id": "tt5622316",
-      "type": "tv",
-      "rank": 54,
-      "title": "The Chosen",
-      "year": 2017,
-      "rating": 9.1,
-      "poster": "https://m.media-amazon.com/images/M/MV5BN2I3NjBhYzAtY2RkMC00ZmYwLTkzNTctYzMwODI3YzY0NDJiXkEyXkFqcGc@._V1_.jpg",
-      "genres": [
-        "Biography",
-        "Drama",
-        "History"
-      ],
-      "runtime": 60,
-      "fa": "برگزیدگان",
-      "summary": "زندگی عیسی مسیح از نگاه کسانی دنبال می‌شود که با او آشنا می‌شوند و همراهش می‌مانند؛ در سرزمینی که زیر سلطهٔ امپراتوری روم است.",
-      "summaryLanguage": "fa",
-      "aliases": [
-        "برگزیده"
-      ]
-    },
-    {
       "id": "tt2571774",
       "type": "tv",
-      "rank": 55,
+      "rank": 54,
       "title": "Africa",
       "year": 2013,
       "rating": 8.9,
@@ -6590,6 +6568,27 @@
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q4689532"
       }
+    },
+    {
+      "id": "tt5622316",
+      "type": "tv",
+      "rank": 55,
+      "title": "The Chosen",
+      "year": 2017,
+      "rating": 9.1,
+      "poster": "https://m.media-amazon.com/images/M/MV5BN2I3NjBhYzAtY2RkMC00ZmYwLTkzNTctYzMwODI3YzY0NDJiXkEyXkFqcGc@._V1_.jpg",
+      "genres": [
+        "Biography",
+        "Drama",
+        "History"
+      ],
+      "runtime": 60,
+      "fa": "برگزیدگان",
+      "summary": "زندگی عیسی مسیح از نگاه کسانی دنبال می‌شود که با او آشنا می‌شوند و همراهش می‌مانند؛ در سرزمینی که زیر سلطهٔ امپراتوری روم است.",
+      "summaryLanguage": "fa",
+      "aliases": [
+        "برگزیده"
+      ]
     },
     {
       "id": "tt0200276",
@@ -7328,7 +7327,7 @@
       "rank": 89,
       "title": "My Mister",
       "year": 2018,
-      "rating": 9,
+      "rating": 8.9,
       "poster": "./posters/tt7923710.jpg",
       "genres": [
         "Drama"
@@ -7958,29 +7957,9 @@
       }
     },
     {
-      "id": "tt0412142",
-      "type": "tv",
-      "rank": 117,
-      "title": "House",
-      "year": 2004,
-      "rating": 8.7,
-      "poster": "./posters/tt0412142.jpg",
-      "genres": [
-        "Drama"
-      ],
-      "runtime": 45,
-      "fa": "دکتر هاوس",
-      "summary": "دکتر هاوس، پزشکی نابغه و بدخلق، همراه تیمش علت بیماری‌های پیچیده را پیدا می‌کند. روش‌های غیرمعمول او همیشه برای همکاران و بیمارانش آسان نیست.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q23558"
-      }
-    },
-    {
       "id": "tt0994314",
       "type": "tv",
-      "rank": 118,
+      "rank": 117,
       "title": "Code Geass: Lelouch of the Rebellion",
       "year": 2006,
       "rating": 8.7,
@@ -8005,7 +7984,7 @@
     {
       "id": "tt0481256",
       "type": "tv",
-      "rank": 119,
+      "rank": 118,
       "title": "Fighting Spirit",
       "year": 2000,
       "rating": 8.8,
@@ -8023,6 +8002,26 @@
       "localization": {
         "faSource": "mymemory",
         "faUrl": "https://www.imdb.com/title/tt0481256/"
+      }
+    },
+    {
+      "id": "tt0412142",
+      "type": "tv",
+      "rank": 119,
+      "title": "House",
+      "year": 2004,
+      "rating": 8.7,
+      "poster": "./posters/tt0412142.jpg",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": 45,
+      "fa": "دکتر هاوس",
+      "summary": "دکتر هاوس، پزشکی نابغه و بدخلق، همراه تیمش علت بیماری‌های پیچیده را پیدا می‌کند. روش‌های غیرمعمول او همیشه برای همکاران و بیمارانش آسان نیست.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q23558"
       }
     },
     {
@@ -8248,9 +8247,29 @@
       }
     },
     {
-      "id": "tt11280740",
+      "id": "tt14392248",
       "type": "tv",
       "rank": 130,
+      "title": "Aspirants",
+      "year": 2021,
+      "rating": 9.1,
+      "poster": "./posters/tt14392248.jpg",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": 45,
+      "fa": "داوطلبان",
+      "summary": "سه دوست برای آزمون سخت استخدام در مشاغل دولتی هند آماده می‌شوند. رقابت و فشار این مسیر، بر دوستی و انتخاب‌های آینده‌شان هم اثر می‌گذارد.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt14392248/"
+      }
+    },
+    {
+      "id": "tt11280740",
+      "type": "tv",
+      "rank": 131,
       "title": "Severance",
       "year": 2022,
       "rating": 8.6,
@@ -8268,26 +8287,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q101096725"
-      }
-    },
-    {
-      "id": "tt14392248",
-      "type": "tv",
-      "rank": 131,
-      "title": "Aspirants",
-      "year": 2021,
-      "rating": 9.1,
-      "poster": "./posters/tt14392248.jpg",
-      "genres": [
-        "Drama"
-      ],
-      "runtime": 45,
-      "fa": "داوطلبان",
-      "summary": "سه دوست برای آزمون سخت استخدام در مشاغل دولتی هند آماده می‌شوند. رقابت و فشار این مسیر، بر دوستی و انتخاب‌های آینده‌شان هم اثر می‌گذارد.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt14392248/"
       }
     },
     {
@@ -8395,29 +8394,9 @@
       }
     },
     {
-      "id": "tt30263074",
-      "type": "tv",
-      "rank": 137,
-      "title": "Sapne Vs Everyone",
-      "year": 2023,
-      "rating": 9.2,
-      "poster": "./posters/tt30263074.jpg",
-      "genres": [
-        "Drama"
-      ],
-      "runtime": 60,
-      "fa": "ساپنه در مقابل همه",
-      "summary": "دو جوان در کار فروش املاک به‌دنبال آرزوهایشان هستند؛ یکی می‌خواهد بازیگر شود و دیگری ثروتمند. فشار کار و اطرافیان، آن‌ها را به تصمیم‌های سخت می‌کشاند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "mymemory",
-        "faUrl": "https://www.imdb.com/title/tt30263074/"
-      }
-    },
-    {
       "id": "tt0106179",
       "type": "tv",
-      "rank": 138,
+      "rank": 137,
       "title": "The X-Files",
       "year": 1993,
       "rating": 8.6,
@@ -8434,6 +8413,26 @@
       "fa": "پرونده‌های ایکس",
       "summary": "مولدر به پدیده‌های فراطبیعی باور دارد و اسکالی دنبال توضیح علمی است. این دو مأمور اف‌بی‌آی، با وجود مخالفت نیروهای پنهان، پرونده‌های عجیب را بررسی می‌کنند.",
       "summaryLanguage": "fa"
+    },
+    {
+      "id": "tt30263074",
+      "type": "tv",
+      "rank": 138,
+      "title": "Sapne Vs Everyone",
+      "year": 2023,
+      "rating": 9.2,
+      "poster": "./posters/tt30263074.jpg",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": 60,
+      "fa": "ساپنه در مقابل همه",
+      "summary": "دو جوان در کار فروش املاک به‌دنبال آرزوهایشان هستند؛ یکی می‌خواهد بازیگر شود و دیگری ثروتمند. فشار کار و اطرافیان، آن‌ها را به تصمیم‌های سخت می‌کشاند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "mymemory",
+        "faUrl": "https://www.imdb.com/title/tt30263074/"
+      }
     },
     {
       "id": "tt1266020",
@@ -8779,9 +8778,30 @@
       }
     },
     {
-      "id": "tt10332508",
+      "id": "tt4063800",
       "type": "tv",
       "rank": 155,
+      "title": "The Bureau",
+      "year": 2015,
+      "rating": 8.7,
+      "poster": "./posters/tt4063800.jpg",
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "runtime": 50,
+      "fa": "دفتر",
+      "summary": "مأمور اطلاعات فرانسه پس از شش سال فعالیت مخفی در سوریه به خانه بازمی‌گردد؛ او باید از هویت پوششی‌اش فاصله بگیرد، نیروی تازه‌ای آموزش دهد و ناپدیدشدن همکارش را بررسی کند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q19593743"
+      }
+    },
+    {
+      "id": "tt10332508",
+      "type": "tv",
+      "rank": 156,
       "title": "Primal",
       "year": 2019,
       "rating": 8.6,
@@ -8801,27 +8821,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q70106936"
-      }
-    },
-    {
-      "id": "tt4063800",
-      "type": "tv",
-      "rank": 156,
-      "title": "The Bureau",
-      "year": 2015,
-      "rating": 8.7,
-      "poster": "./posters/tt4063800.jpg",
-      "genres": [
-        "Drama",
-        "Thriller"
-      ],
-      "runtime": 50,
-      "fa": "دفتر",
-      "summary": "مأمور اطلاعات فرانسه پس از شش سال فعالیت مخفی در سوریه به خانه بازمی‌گردد؛ او باید از هویت پوششی‌اش فاصله بگیرد، نیروی تازه‌ای آموزش دهد و ناپدیدشدن همکارش را بررسی کند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q19593743"
       }
     },
     {
@@ -9004,9 +9003,29 @@
       }
     },
     {
-      "id": "tt27497448",
+      "id": "tt7562112",
       "type": "tv",
       "rank": 165,
+      "title": "Pose",
+      "year": 2018,
+      "rating": 8.6,
+      "poster": "./posters/tt7562112.jpg",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": 60,
+      "fa": "ژست",
+      "summary": "در نیویورک دههٔ ۱۹۸۰، اعضای جامعهٔ بال‌روم در رقابت‌های رقص و نمایش شرکت می‌کنند و برای خودشان خانواده‌ای انتخابی می‌سازند؛ در کنار تلاش برای عشق، پذیرش و گذران زندگی.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q30603704"
+      }
+    },
+    {
+      "id": "tt27497448",
+      "type": "tv",
+      "rank": 166,
       "title": "A Knight of the Seven Kingdoms",
       "year": 2026,
       "rating": 8.6,
@@ -9023,26 +9042,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q120277524"
-      }
-    },
-    {
-      "id": "tt7562112",
-      "type": "tv",
-      "rank": 166,
-      "title": "Pose",
-      "year": 2018,
-      "rating": 8.6,
-      "poster": "./posters/tt7562112.jpg",
-      "genres": [
-        "Drama"
-      ],
-      "runtime": 60,
-      "fa": "ژست",
-      "summary": "در نیویورک دههٔ ۱۹۸۰، اعضای جامعهٔ بال‌روم در رقابت‌های رقص و نمایش شرکت می‌کنند و برای خودشان خانواده‌ای انتخابی می‌سازند؛ در کنار تلاش برای عشق، پذیرش و گذران زندگی.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q30603704"
       }
     },
     {
@@ -9501,34 +9500,9 @@
       }
     },
     {
-      "id": "tt4574334",
-      "type": "tv",
-      "rank": 188,
-      "title": "Stranger Things",
-      "year": 2016,
-      "rating": 8.6,
-      "poster": "./posters/tt4574334.jpg",
-      "genres": [
-        "Drama",
-        "Fantasy",
-        "Horror",
-        "Mystery",
-        "Sci-Fi",
-        "Thriller"
-      ],
-      "runtime": 60,
-      "fa": "چیزهای عجیب",
-      "summary": "پس از ناپدیدشدن پسربچه‌ای، مادرش، رئیس پلیس و دوستان او برای بازگرداندنش با نیروهای فراطبیعی هولناک روبه‌رو می‌شوند.",
-      "summaryLanguage": "fa",
-      "aliases": [
-        "چیزهای عجیب استرنجر تینگز",
-        "استرنجر تینگز"
-      ]
-    },
-    {
       "id": "tt1710308",
       "type": "tv",
-      "rank": 189,
+      "rank": 188,
       "title": "Regular Show",
       "year": 2010,
       "rating": 8.6,
@@ -9551,6 +9525,31 @@
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q82617"
       }
+    },
+    {
+      "id": "tt4574334",
+      "type": "tv",
+      "rank": 189,
+      "title": "Stranger Things",
+      "year": 2016,
+      "rating": 8.6,
+      "poster": "./posters/tt4574334.jpg",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Horror",
+        "Mystery",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "runtime": 60,
+      "fa": "چیزهای عجیب",
+      "summary": "پس از ناپدیدشدن پسربچه‌ای، مادرش، رئیس پلیس و دوستان او برای بازگرداندنش با نیروهای فراطبیعی هولناک روبه‌رو می‌شوند.",
+      "summaryLanguage": "fa",
+      "aliases": [
+        "چیزهای عجیب استرنجر تینگز",
+        "استرنجر تینگز"
+      ]
     },
     {
       "id": "tt0314979",
@@ -9995,9 +9994,29 @@
       }
     },
     {
-      "id": "tt35495073",
+      "id": "tt7120662",
       "type": "tv",
       "rank": 209,
+      "title": "Derry Girls",
+      "year": 2018,
+      "rating": 8.5,
+      "poster": "./posters/tt7120662.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 30,
+      "fa": "دختران دری",
+      "summary": "دختری نوجوان و دوستانش در ایرلند شمالیِ دههٔ ۱۹۹۰، در سایهٔ تنش‌های سیاسی بزرگ می‌شوند؛ اما دغدغه‌های مدرسه، خانواده و دوستی همچنان ماجراهای خنده‌دار روزمره‌شان را می‌سازند.",
+      "summaryLanguage": "fa",
+      "localization": {
+        "faSource": "wikidata",
+        "faUrl": "https://www.wikidata.org/entity/Q47090557"
+      }
+    },
+    {
+      "id": "tt35495073",
+      "type": "tv",
+      "rank": 210,
       "title": "Heated Rivalry",
       "year": 2025,
       "rating": 8.7,
@@ -10014,26 +10033,6 @@
       "localization": {
         "faSource": "wikidata",
         "faUrl": "https://www.wikidata.org/entity/Q136813219"
-      }
-    },
-    {
-      "id": "tt7120662",
-      "type": "tv",
-      "rank": 210,
-      "title": "Derry Girls",
-      "year": 2018,
-      "rating": 8.5,
-      "poster": "./posters/tt7120662.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 30,
-      "fa": "دختران دری",
-      "summary": "دختری نوجوان و دوستانش در ایرلند شمالیِ دههٔ ۱۹۹۰، در سایهٔ تنش‌های سیاسی بزرگ می‌شوند؛ اما دغدغه‌های مدرسه، خانواده و دوستی همچنان ماجراهای خنده‌دار روزمره‌شان را می‌سازند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q47090557"
       }
     },
     {
@@ -11222,29 +11221,6 @@
       }
     },
     {
-      "id": "tt7019842",
-      "type": "movie",
-      "rank": null,
-      "title": "96",
-      "year": 2018,
-      "rating": 8.4,
-      "poster": "https://m.media-amazon.com/images/M/MV5BZjVkNWRjOGQtNzMyNy00N2VlLTg5OTctMzNiMjU4NjA1NzBhXkEyXkFqcGc@._V1_.jpg",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "runtime": 158,
-      "fa": "۹۶ (فیلم)",
-      "summary": "۹۶ (به تامیلی: 96) فیلمی محصول سال ۲۰۱۸ و به کارگردانی سی. پریمکومار است. در این فیلم بازیگرانی همچون ویجی ستوپاتی، تریشا، دوادارشینی و وارشا بولامما ایفای نقش کرده‌اند.",
-      "summaryLanguage": "fa",
-      "localization": {
-        "faSource": "wikidata",
-        "faUrl": "https://www.wikidata.org/entity/Q30597974",
-        "summarySource": "wikipedia-fa",
-        "summaryUrl": "https://fa.wikipedia.org/w/index.php?title=%DB%B9%DB%B6+%28%D9%81%DB%8C%D9%84%D9%85%29&oldid=43504139"
-      }
-    },
-    {
       "id": "tt0203082",
       "type": "tv",
       "rank": null,
@@ -11290,6 +11266,24 @@
         "دره سیلیکون",
         "درهٔ سیلیکون"
       ]
+    },
+    {
+      "id": "tt1954470",
+      "type": "movie",
+      "rank": null,
+      "title": "Gangs of Wasseypur",
+      "year": 2012,
+      "rating": 8.2,
+      "poster": "./posters/tt1954470.jpg",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "runtime": 321,
+      "fa": "",
+      "summary": "درگیری سلطان و شاهد خان به اخراج خان از واسپور می‌انجامد و دشمنی خونینی را شعله‌ور می‌کند که سه نسل ادامه می‌یابد.",
+      "summaryLanguage": "fa"
     }
   ]
 }
